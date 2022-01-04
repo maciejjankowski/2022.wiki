@@ -1,5 +1,6 @@
 worth checking:
 
+* [✧ witchcraft.computer ✧](https://witchcraft.computer/)
 * [Ask HN: How do I deal with not being able to build products | Hacker News](https://news.ycombinator.com/item?id=29795558)
 * [(Saving...) Ask HN: How do you deal with the powerlessness feeling of coding? | Hacker News](https://news.ycombinator.com/item?id=29793673)
 * [How can introverts become comfortable in social situations | Hacker News](https://news.ycombinator.com/item?id=29794978)
