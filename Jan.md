@@ -1,5 +1,6 @@
 worth checking:
 
+* [How can introverts become comfortable in social situations | Hacker News](https://news.ycombinator.com/item?id=29794978)
 * [Tips for making writing more fun](https://davnicwil.com/tips-for-making-writing-more-fun/)
 * [Tell HN: My Microstartups make $500/day while I'm sleeping | Hacker News](https://news.ycombinator.com/item?id=29790964)
 * [Speaking in Tongues](https://coqui.ai/)
