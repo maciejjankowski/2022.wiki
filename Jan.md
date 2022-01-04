@@ -1,5 +1,6 @@
 worth checking:
 
+* [Tell HN: My Microstartups make $500/day while I'm sleeping | Hacker News](https://news.ycombinator.com/item?id=29790964)
 * [Speaking in Tongues](https://coqui.ai/)
 
 * [Building Generative Glitch Art Tools](https://adamfuhrer.com/building-generative-glitch-art-tools)
