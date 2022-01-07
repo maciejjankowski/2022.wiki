@@ -1,5 +1,6 @@
 worth checking:
 
+* [the openwheel - a diy onewheel xr self balancing skateboard](https://www.bytesizedengineering.com/projects/openwheel)
 * [Show HN: I Launched a “Fun” Web App for Developers | Hacker News](https://news.ycombinator.com/item?id=29798077)
 * [Ask HN: Which software jobs involve time outdoors? | Hacker News](https://news.ycombinator.com/item?id=29806628)
 * [Insider guide to tech interviews](https://bartwronski.com/2022/01/04/insider-guide-to-tech-interviews/)
