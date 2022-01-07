@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: My boss doesn't think I'm doing good work, how to proceed? | Hacker News](https://news.ycombinator.com/item?id=29830770)
 * [This Keyboard Lets People Type So Fast It’s Banned From Typing Competitions](https://www.vice.com/en/article/3abavv/this-keyboard-lets-people-type-so-fast-its-banned-from-typing-competitions)
 * [✧ witchcraft.computer ✧](https://witchcraft.computer/)
 * [Ask HN: How do I deal with not being able to build products | Hacker News](https://news.ycombinator.com/item?id=29795558)
