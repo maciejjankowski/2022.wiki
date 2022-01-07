@@ -1,5 +1,6 @@
 worth checking:
 
+* [Leetcode has taught me that I'm a bad engineer | Hacker News](https://news.ycombinator.com/item?id=29804607)
 * [Real-life Rupees: How to Grow Green Potassium Ferrioxalate Crystals From Iron Rust](https://crystalverse.com/potassium-ferrioxalate-crystals/) [[fun]]
 * [the openwheel - a diy onewheel xr self balancing skateboard](https://www.bytesizedengineering.com/projects/openwheel)
 * [Show HN: I Launched a “Fun” Web App for Developers | Hacker News](https://news.ycombinator.com/item?id=29798077)
