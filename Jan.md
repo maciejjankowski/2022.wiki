@@ -1,5 +1,6 @@
 worth checking:
 
+* [Tony Dinh’s Newsletter](https://newsletter.tonydinh.com/issues/i-make-3k-mo-from-a-browser-extension-december-2021-updates-966892)
 * [Neural Network From Scratch](https://sirupsen.com/napkin/neural-net)
 * [ROGÉRIO CHAVES](https://rchaves.app/pragmatic-pragmatic-programmer/)
 * [Leetcode has taught me that I'm a bad engineer | Hacker News](https://news.ycombinator.com/item?id=29804607)
