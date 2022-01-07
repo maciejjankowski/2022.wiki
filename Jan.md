@@ -1,5 +1,6 @@
 worth checking:
 
+* [My Evaluation of SvelteKit for Full-Stack Web App Development](https://cprimozic.net/blog/trying-out-sveltekit/)
 * [Tony Dinh’s Newsletter](https://newsletter.tonydinh.com/issues/i-make-3k-mo-from-a-browser-extension-december-2021-updates-966892)
 * [Neural Network From Scratch](https://sirupsen.com/napkin/neural-net)
 * [ROGÉRIO CHAVES](https://rchaves.app/pragmatic-pragmatic-programmer/)
