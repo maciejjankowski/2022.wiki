@@ -1,5 +1,6 @@
 worth checking:
 
+* [This Keyboard Lets People Type So Fast It’s Banned From Typing Competitions](https://www.vice.com/en/article/3abavv/this-keyboard-lets-people-type-so-fast-its-banned-from-typing-competitions)
 * [✧ witchcraft.computer ✧](https://witchcraft.computer/)
 * [Ask HN: How do I deal with not being able to build products | Hacker News](https://news.ycombinator.com/item?id=29795558)
 * [(Saving...) Ask HN: How do you deal with the powerlessness feeling of coding? | Hacker News](https://news.ycombinator.com/item?id=29793673)
