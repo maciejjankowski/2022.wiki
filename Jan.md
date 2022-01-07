@@ -1,5 +1,6 @@
 worth checking:
 
+* [NoStupidQuestions](https://old.reddit.com/r/NoStupidQuestions/comments/rxtl22/whatsapp_just_downloaded_12k_photos_of_other/)
 * [Ask HN: My boss doesn't think I'm doing good work, how to proceed? | Hacker News](https://news.ycombinator.com/item?id=29830770)
 * [This Keyboard Lets People Type So Fast It’s Banned From Typing Competitions](https://www.vice.com/en/article/3abavv/this-keyboard-lets-people-type-so-fast-its-banned-from-typing-competitions)
 * [✧ witchcraft.computer ✧](https://witchcraft.computer/)
