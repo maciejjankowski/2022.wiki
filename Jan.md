@@ -1,5 +1,6 @@
 worth checking:
 
+* [A (mostly) Marketing and Ideology-Free Guide to Fitness & Nutrition in 2021](https://learnaifromscratch.github.io/getinshape.html)
 * [burnout self care](https://openpunk.com/journal/burnout/)
 * [My Evaluation of SvelteKit for Full-Stack Web App Development](https://cprimozic.net/blog/trying-out-sveltekit/)
 * [Tony Dinh’s Newsletter](https://newsletter.tonydinh.com/issues/i-make-3k-mo-from-a-browser-extension-december-2021-updates-966892)
