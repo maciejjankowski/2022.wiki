@@ -1,5 +1,9 @@
 worth checking:
 
+* [mjrusso
+/
+scoot
+Public](https://github.com/mjrusso/scoot)
 * [Let's start with gravity](https://www.multiplanetary.website/rocketscience)
 * [A (mostly) Marketing and Ideology-Free Guide to Fitness & Nutrition in 2021](https://learnaifromscratch.github.io/getinshape.html)
 * [burnout self care](https://openpunk.com/journal/burnout/)
