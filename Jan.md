@@ -1,5 +1,9 @@
 worth checking:
 
+* [bladecoder
+/
+bladecoder-adventure-engine
+Public](https://github.com/bladecoder/bladecoder-adventure-engine)
 * [mjrusso
 /
 scoot
