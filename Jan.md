@@ -1,5 +1,6 @@
 worth checking:
 
+* [(Saving...) Solving problems by mapping them to other problems that we know how to solve | Hacker News](https://news.ycombinator.com/item?id=29965282)
 * [ideasman42
 /
 nerd-dictation
