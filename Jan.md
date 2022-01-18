@@ -1,5 +1,9 @@
 worth checking:
 
+* [ideasman42
+/
+nerd-dictation
+Public](https://github.com/ideasman42/nerd-dictation) [[speech]]
 * [Mental Models: The Best Way to Make Intelligent Decisions (~100 Models Explained)](https://fs.blog/mental-models/)
 * [bladecoder
 /
