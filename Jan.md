@@ -1,5 +1,9 @@
 worth checking:
 
+* [Control WS2812B and many more types of digital RGB LEDs with an ESP8266 or ESP32 over WiFi! 
+/
+WLED
+Public](https://github.com/Aircoookie/WLED)
 * [(Saving...) Solving problems by mapping them to other problems that we know how to solve | Hacker News](https://news.ycombinator.com/item?id=29965282)
 * [ideasman42
 /
