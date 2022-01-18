@@ -1,5 +1,6 @@
 worth checking:
 
+* [uLisp](http://www.ulisp.com/show?3KN3) [[raspberry pi nano lisp]]
 * [ROCK5 Model B RK3588 single board computer is up for pre-order for $79 and up](https://www.cnx-software.com/2022/01/09/rock5-model-b-rk3588-single-board-computer/) [[buy]]
 * [Control WS2812B and many more types of digital RGB LEDs with an ESP8266 or ESP32 over WiFi! 
 /
