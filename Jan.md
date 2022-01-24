@@ -1,5 +1,6 @@
 worth checking:
 
+* [POTENTIOMETER CLEANING SHOWDOWN](https://hackaday.com/2022/01/19/giving-vintage-synths-new-life-in-a-potentiometer-cleaning-showdown/) [[electronics diy]]
 * [USB dial SETUP MENU USES TEXT EDITOR HACK](https://hackaday.com/2022/01/20/setup-menu-uses-text-editor-hack/#more-516312)
 * [printing silicone](https://hackaday.com/2022/01/22/printing-in-silicone/#more-516668)
 * [IUMA (Internet Underground Music Archive) Collection](https://archive.org/details/iuma-archive)
