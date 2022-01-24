@@ -1,5 +1,6 @@
 worth checking:
 
+* [printing silicone](https://hackaday.com/2022/01/22/printing-in-silicone/#more-516668)
 * [IUMA (Internet Underground Music Archive) Collection](https://archive.org/details/iuma-archive)
  [[music]]
 * [uLisp](http://www.ulisp.com/show?3KN3) [[raspberry pi nano lisp]]
