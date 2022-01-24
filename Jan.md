@@ -1,5 +1,6 @@
 worth checking:
 
+* [USB dial SETUP MENU USES TEXT EDITOR HACK](https://hackaday.com/2022/01/20/setup-menu-uses-text-editor-hack/#more-516312)
 * [printing silicone](https://hackaday.com/2022/01/22/printing-in-silicone/#more-516668)
 * [IUMA (Internet Underground Music Archive) Collection](https://archive.org/details/iuma-archive)
  [[music]]
