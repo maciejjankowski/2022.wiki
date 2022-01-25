@@ -1,5 +1,6 @@
 worth checking:
 
+* [some old buried game ](http://sc2.sourceforge.net/)
 * [ code editor for mac nova
 ®](https://nova.app/)
 * [how-to-optimize-your-workspace-analyze-how-you-work](https://hackaday.com/2022/01/24/how-to-optimize-your-workspace-analyze-how-you-work/)
