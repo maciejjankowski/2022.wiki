@@ -1,5 +1,7 @@
 worth checking:
 
+* [ code editor for mac nova
+®](https://nova.app/)
 * [how-to-optimize-your-workspace-analyze-how-you-work](https://hackaday.com/2022/01/24/how-to-optimize-your-workspace-analyze-how-you-work/)
 * [AI poop detector ](https://www.youtube.com/watch?v=uWZu3rnj-kQ&t=2s) [[AI]]
 * [POTENTIOMETER CLEANING SHOWDOWN](https://hackaday.com/2022/01/19/giving-vintage-synths-new-life-in-a-potentiometer-cleaning-showdown/) [[electronics diy]]
