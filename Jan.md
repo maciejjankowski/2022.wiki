@@ -1,5 +1,9 @@
 worth checking:
 
+* [naimo84
+/
+awesome-nodered
+Public](https://github.com/naimo84/awesome-nodered) [[visual coding]]
 * [some old buried game ](http://sc2.sourceforge.net/)
 * [ code editor for mac nova
 ®](https://nova.app/)
