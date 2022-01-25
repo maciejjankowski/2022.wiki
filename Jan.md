@@ -1,5 +1,6 @@
 worth checking:
 
+* [injection molders](https://hackaday.com/2022/01/24/tiny-homemade-injection-molder/)
 * [naimo84
 /
 awesome-nodered
