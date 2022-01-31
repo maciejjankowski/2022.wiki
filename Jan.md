@@ -1,5 +1,6 @@
 worth checking:
 
+* [How I Discovered Thousands of Open Databases on AWS](https://infosecwriteups.com/how-i-discovered-thousands-of-open-databases-on-aws-764729aa7f32)
 * [Music Reactive Led Matrix](https://aradaelli.com/blog/music-reactive-led-matrix/)
 * [portable-pizza-oven](https://hackaday.com/2022/01/24/portable-pizza-oven-has-temperature-level-over-900/)
 * [injection molders](https://hackaday.com/2022/01/24/tiny-homemade-injection-molder/)
