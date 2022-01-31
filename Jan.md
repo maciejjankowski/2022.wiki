@@ -1,5 +1,6 @@
 worth checking:
 
+* [Jetson Nano Convolution Reverb](https://hackaday.io/project/183681-jetson-nano-convolution-reverb)
 * [prism laser scanner](https://hackaday.io/project/21933-prism-laser-scanner)
 * [harvard-ceramics-program-recreates-art-museums-pieces](https://news.harvard.edu/gazette/story/2021/09/harvard-ceramics-program-recreates-art-museums-pieces/)
 * [How I Discovered Thousands of Open Databases on AWS](https://infosecwriteups.com/how-i-discovered-thousands-of-open-databases-on-aws-764729aa7f32)
