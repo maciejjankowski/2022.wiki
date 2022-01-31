@@ -1,5 +1,6 @@
 worth checking:
 
+* [Music Reactive Led Matrix](https://aradaelli.com/blog/music-reactive-led-matrix/)
 * [portable-pizza-oven](https://hackaday.com/2022/01/24/portable-pizza-oven-has-temperature-level-over-900/)
 * [injection molders](https://hackaday.com/2022/01/24/tiny-homemade-injection-molder/)
 * [naimo84
