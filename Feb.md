@@ -1,5 +1,6 @@
 worth checking:
 
+* [Career Advice Nobody Gave Me: Never ignore a recruiter](https://alexchesser.medium.com/career-advice-nobody-gave-me-never-ignore-a-recruiter-4474eac9556)
 * [How I reversed a NodeJS malware and found the author](https://itnext.io/how-i-reversed-a-nodejs-malware-and-found-the-author-7dd9531b389f)
 
 * https://www.markpollard.net/how-to-explain-an-idea/
