@@ -1,5 +1,6 @@
 worth checking:
 
+* [THE SUMERIAN GAME: THE MOST IMPORTANT VIDEO GAME YOU’VE NEVER HEARD OF](https://www.acriticalhit.com/sumerian-game-most-important-video-game-youve-never-heard/)
 * [Research log: PCB stepper motor](https://kevinlynagh.com/pcb-stepper/)
 * [furiosas-cat-feeder Blondihacks](https://blondihacks.com/furiosas-cat-feeder/)
 * [mmWave radar, you won't see it coming](https://www.joshhorne.com/mmwave-radar-and-ambient-computing/)
