@@ -1,5 +1,6 @@
 worth checking:
 
+* [Research log: PCB stepper motor](https://kevinlynagh.com/pcb-stepper/)
 * [furiosas-cat-feeder Blondihacks](https://blondihacks.com/furiosas-cat-feeder/)
 * [mmWave radar, you won't see it coming](https://www.joshhorne.com/mmwave-radar-and-ambient-computing/)
 * [Career Advice Nobody Gave Me: Never ignore a recruiter](https://alexchesser.medium.com/career-advice-nobody-gave-me-never-ignore-a-recruiter-4474eac9556)
