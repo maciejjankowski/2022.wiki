@@ -1,5 +1,6 @@
 worth checking:
 
+* [music-mode-for-youtube chrome web store](https://chrome.google.com/webstore/detail/music-mode-for-youtube/abbpaepbpakcpipajigmlpnhlnbennna/related)
 * [Announcing GPT-NeoX-20B](https://blog.eleuther.ai/announcing-20b/)
 * [modular](https://patcher.xyz/)
 * [THE SUMERIAN GAME: THE MOST IMPORTANT VIDEO GAME YOU’VE NEVER HEARD OF](https://www.acriticalhit.com/sumerian-game-most-important-video-game-youve-never-heard/)
