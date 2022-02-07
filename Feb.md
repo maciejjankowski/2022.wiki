@@ -1,5 +1,6 @@
 worth checking:
 
+* [AUTOMATED MUSHROOM CULTIVATION YIELDS DELICIOUS FRIED GOODIES](https://hackaday.com/2022/01/09/automated-mushroom-cultivation-yields-delicious-fried-goodies/)
 * [electronic-drum-toy-built-from-scratch/](https://hackaday.com/2022/01/11/electronic-drum-toy-built-from-scratch/)
 * [Ask HN: How do you deal with getting old and feeling lost? | Hacker News](https://news.ycombinator.com/item?id=30230620)
 * [Deskreen](https://deskreen.com/lang-en)
