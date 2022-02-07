@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: How do you deal with getting old and feeling lost? | Hacker News](https://news.ycombinator.com/item?id=30230620)
 * [Deskreen](https://deskreen.com/lang-en)
 * [music-mode-for-youtube chrome web store](https://chrome.google.com/webstore/detail/music-mode-for-youtube/abbpaepbpakcpipajigmlpnhlnbennna/related)
 * [Announcing GPT-NeoX-20B](https://blog.eleuther.ai/announcing-20b/)
