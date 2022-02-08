@@ -1,5 +1,6 @@
 worth checking:
 
+* [INSTALLING AN ALGAE PANEL](https://hackaday.com/2022/02/07/move-aside-solar-were-installing-an-algae-panel/)
 * https://hackaday.com/2022/02/05/camping-for-25-thrift-store-hacks-to-keep-cozy/
 * [lazier-web-scraping-is-better-web-scraping HACKADAY](https://hackaday.com/2022/02/07/lazier-web-scraping-is-better-web-scraping/)
 * [Badass%20Way%20to%20Connect%20Programs%20Together Joe Armstrong - Erlang and other stuff](https://joearms.github.io/#2016-01-28%20A%20Badass%20Way%20to%20Connect%20Programs%20Together)
