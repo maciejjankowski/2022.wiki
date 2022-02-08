@@ -1,5 +1,6 @@
 worth checking:
 
+* adamjhawley.github.io
 * [PLOTTYBOT: A DRAWBOT THAT PLOTS A LOT](https://hackaday.com/2022/02/07/plottybot-a-drawbot-that-plots-a-lot/)
 * [INSTALLING AN ALGAE PANEL](https://hackaday.com/2022/02/07/move-aside-solar-were-installing-an-algae-panel/)
 * https://hackaday.com/2022/02/05/camping-for-25-thrift-store-hacks-to-keep-cozy/
