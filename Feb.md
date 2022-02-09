@@ -1,5 +1,6 @@
 worth checking:
 
+* [a-simple-emf-detector-and-electroscope-you-can-make-from-junk-box-parts](https://hackaday.com/2022/01/10/a-simple-emf-detector-and-electroscope-you-can-make-from-junk-box-parts/)
 * [The Kelly criterion: How to size bets](https://explore.paulbutler.org/bet/)
 * [Artist uses AI to perfectly fake 70s science fiction pulp covers – artwork and titles](https://cdm.link/2022/02/artist-uses-ai-to-perfectly-fake-70s-science-fiction-pulp-covers-artwork-and-titles/)
 * adamjhawley.github.io
