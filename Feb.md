@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Kelly criterion: How to size bets](https://explore.paulbutler.org/bet/)
 * [Artist uses AI to perfectly fake 70s science fiction pulp covers – artwork and titles](https://cdm.link/2022/02/artist-uses-ai-to-perfectly-fake-70s-science-fiction-pulp-covers-artwork-and-titles/)
 * adamjhawley.github.io
 * [PLOTTYBOT: A DRAWBOT THAT PLOTS A LOT](https://hackaday.com/2022/02/07/plottybot-a-drawbot-that-plots-a-lot/)
