@@ -1,5 +1,6 @@
 worth checking:
 
+* [raspberry-pi-pico-gets-a-tiny-keyboard-on-its-back](https://hackaday.com/2022/01/10/raspberry-pi-pico-gets-a-tiny-keyboard-on-its-back/)
 * [two-key-keyboard-build-log-starts-small-but-thinks-big](https://hackaday.com/2021/01/23/two-key-keyboard-build-log-starts-small-but-thinks-big/) [[todo]]
 * [portable-pi-powered-music-player](https://hackaday.com/2022/01/09/portable-pi-powered-music-player/)
 * [a-simple-emf-detector-and-electroscope-you-can-make-from-junk-box-parts](https://hackaday.com/2022/01/10/a-simple-emf-detector-and-electroscope-you-can-make-from-junk-box-parts/)
