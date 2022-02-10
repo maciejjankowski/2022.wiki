@@ -1,5 +1,6 @@
 worth checking:
 
+* [UX Make me think!](https://ralphammer.com/make-me-think/) [[UX]]
 * [Announcing our Pay Later Program: Don’t pay for mock interviews until you get a job](https://blog.interviewing.io/announcing-our-pay-later-program-dont-pay-for-mock-interviews-until-you-get-a-job/)
 * [raspberry-pi-pico-gets-a-tiny-keyboard-on-its-back](https://hackaday.com/2022/01/10/raspberry-pi-pico-gets-a-tiny-keyboard-on-its-back/)
 * [two-key-keyboard-build-log-starts-small-but-thinks-big](https://hackaday.com/2021/01/23/two-key-keyboard-build-log-starts-small-but-thinks-big/) [[todo]]
