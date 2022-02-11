@@ -1,5 +1,6 @@
 worth checking:
 
+* [New plant-derived composite is tough as bone and hard as aluminum](https://news.mit.edu/2022/plant-derived-composite-0210) [[nano]] [[manufacturing]] [[3d printing]]
 * [Ask HN: What is your “I don't care if this succeeds” project? | Hacker News](https://news.ycombinator.com/item?id=30283264) [[fighting corruption]] [[hacktivism]]
 * [Top 10 web hacking techniques of 2021](https://portswigger.net/research/top-10-web-hacking-techniques-of-2021) [[security]] [[hacking]]
 * [UX Make me think!](https://ralphammer.com/make-me-think/) [[UX]]
