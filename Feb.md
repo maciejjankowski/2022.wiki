@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What is your “I don't care if this succeeds” project? | Hacker News](https://news.ycombinator.com/item?id=30283264) [[fighting corruption]] [[hacktivism]]
 * [Top 10 web hacking techniques of 2021](https://portswigger.net/research/top-10-web-hacking-techniques-of-2021) [[security]] [[hacking]]
 * [UX Make me think!](https://ralphammer.com/make-me-think/) [[UX]]
 * [Announcing our Pay Later Program: Don’t pay for mock interviews until you get a job](https://blog.interviewing.io/announcing-our-pay-later-program-dont-pay-for-mock-interviews-until-you-get-a-job/)
