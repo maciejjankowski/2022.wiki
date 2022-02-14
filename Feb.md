@@ -1,5 +1,9 @@
 worth checking:
 
+* [Arduino-IRremote
+/
+Arduino-IRremote
+Public](https://github.com/Arduino-IRremote/Arduino-IRremote)
 * [My Approach to Automatic Musical Composition](https://flujoo.github.io/en/my-approach-to-automatic-musical-composition/)
 * [ch-robinson-internal
 /
