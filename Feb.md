@@ -1,5 +1,6 @@
 worth checking:
 
+* [PPP - Palm IIIx](http://www.pspilot.de/ppppiiix/ppppiiix.html)
 * [palm internals](https://www.ele.uva.es/~jesus/iiix/iiix.pdf) [[palm]]
 * [Palm Pilot LCD screen pinout in progress](https://www.chiefdelphi.com/t/palm-pilot-lcd-screen-pinout-in-progress/99545)
 * [PalmOrb](http://palmorb.sourceforge.net/) [[palm]]
