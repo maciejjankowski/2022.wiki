@@ -1,5 +1,6 @@
 worth checking:
 
+* [My Approach to Automatic Musical Composition](https://flujoo.github.io/en/my-approach-to-automatic-musical-composition/)
 * [ch-robinson-internal
 /
 HatCHRy
