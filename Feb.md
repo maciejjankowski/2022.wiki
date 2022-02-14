@@ -1,5 +1,6 @@
 worth checking:
 
+* [Palm Pilot LCD screen pinout in progress](https://www.chiefdelphi.com/t/palm-pilot-lcd-screen-pinout-in-progress/99545)
 * [PalmOrb](http://palmorb.sourceforge.net/) [[palm]]
 * [How to design an LCD driver? I've got two ideas.](https://www.reddit.com/r/FPGA/comments/jcsfr9/how_to_design_an_lcd_driver_ive_got_two_ideas/)
 * [Arduino-IRremote
