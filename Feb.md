@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to write an effective Product Brief](https://rosemarshproduct.medium.com/how-to-write-an-effective-product-brief-6caadb5d010a)
 * [Ask HN: What made your business take off that you wish you'd done much earlier? | Hacker News](https://news.ycombinator.com/item?id=30329762)
 * [penkesu](http://penkesu.computer/) [[pocket computing]]
 * [PPP - Palm IIIx](http://www.pspilot.de/ppppiiix/ppppiiix.html)
