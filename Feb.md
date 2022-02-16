@@ -1,5 +1,6 @@
 worth checking:
 
+* [pitch tracker crepe 0.0.12](https://pypi.org/project/crepe/) [[music]]
 * [A Non-Hallucinogenic Psychedelic Analog with Therapeutic Potential](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7874389/)
 * [Building an iPod for 2022](https://ellie.wtf/ipod/)
 * [USB host/device implementation using PIO of raspberry pi pico (RP2040). sekigon-gonnoc
