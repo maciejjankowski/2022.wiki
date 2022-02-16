@@ -1,5 +1,6 @@
 worth checking:
 
+* [Unlocking Live Health Applications with MoveNet](https://blog.tensorflow.org/2021/05/next-generation-pose-detection-with-movenet-and-tensorflowjs.html) [[ai]] [[music]]
 * [YOU CAN SEND MIDI OVER I2C IF YOU REALLY NEED TO](https://hackaday.com/2022/02/15/you-can-send-midi-over-i2c-if-you-really-need-to/)
 * [Ask HN: What's the best way to monetize actual programming? | Hacker News](https://news.ycombinator.com/item?id=30358555)
 * [music-theory-for-nerds ](https://eev.ee/blog/2016/09/15/music-theory-for-nerds/)
