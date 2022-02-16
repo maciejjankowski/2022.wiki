@@ -1,5 +1,6 @@
 worth checking:
 
+* [Semantic segmentation](https://coral.ai/models/semantic-segmentation/) [[ai]] [[music]]
 * [project-bodypix google-coral
 /
 project-bodypix
