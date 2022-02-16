@@ -1,5 +1,6 @@
 worth checking:
 
+* [music-theory-for-nerds ](https://eev.ee/blog/2016/09/15/music-theory-for-nerds/)
 * [pitch tracker crepe 0.0.12](https://pypi.org/project/crepe/) [[music]]
 * [A Non-Hallucinogenic Psychedelic Analog with Therapeutic Potential](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7874389/)
 * [Building an iPod for 2022](https://ellie.wtf/ipod/)
