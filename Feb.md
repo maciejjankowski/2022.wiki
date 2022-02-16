@@ -1,5 +1,9 @@
 worth checking:
 
+* [USB host/device implementation using PIO of raspberry pi pico (RP2040). sekigon-gonnoc
+/
+Pico-PIO-USB
+Public](https://github.com/sekigon-gonnoc/Pico-PIO-USB)
 * [Streamline Icons](https://app.streamlinehq.com/icons)
 * [How to write an effective Product Brief](https://rosemarshproduct.medium.com/how-to-write-an-effective-product-brief-6caadb5d010a)
 * [Ask HN: What made your business take off that you wish you'd done much earlier? | Hacker News](https://news.ycombinator.com/item?id=30329762)
