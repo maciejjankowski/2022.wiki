@@ -1,5 +1,6 @@
 worth checking:
 
+* [Have you ever thought about re-training the model... #9](https://githubmemory.com/index.php/repo/wb666greene/AI-Person-Detector/issues/9)
 * [How to put machine learning models into production](https://stackoverflow.blog/2020/10/12/how-to-put-machine-learning-models-into-production/) [[ai]] [[music]]
 * [Pose estimation](https://coral.ai/models/pose-estimation/) [[ai]] [[music]]
 * [Semantic segmentation](https://coral.ai/models/semantic-segmentation/) [[ai]] [[music]]
