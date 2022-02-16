@@ -1,5 +1,6 @@
 worth checking:
 
+* [Building an iPod for 2022](https://ellie.wtf/ipod/)
 * [USB host/device implementation using PIO of raspberry pi pico (RP2040). sekigon-gonnoc
 /
 Pico-PIO-USB
