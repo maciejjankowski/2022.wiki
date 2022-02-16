@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to put machine learning models into production](https://stackoverflow.blog/2020/10/12/how-to-put-machine-learning-models-into-production/) [[ai]] [[music]]
 * [Pose estimation](https://coral.ai/models/pose-estimation/) [[ai]] [[music]]
 * [Semantic segmentation](https://coral.ai/models/semantic-segmentation/) [[ai]] [[music]]
 * [project-bodypix google-coral
