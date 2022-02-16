@@ -1,5 +1,6 @@
 worth checking:
 
+* [Pose estimation](https://coral.ai/models/pose-estimation/) [[ai]] [[music]]
 * [Semantic segmentation](https://coral.ai/models/semantic-segmentation/) [[ai]] [[music]]
 * [project-bodypix google-coral
 /
