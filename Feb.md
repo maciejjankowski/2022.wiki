@@ -1,5 +1,6 @@
 worth checking:
 
+* [The-Eye | Mystic Mirror](https://mystic.the-eye.eu/) [[ai]]
 * [Selfie Segmentation](https://developers.google.com/ml-kit/vision/selfie-segmentation) [[ai]]
 * [Object Detection and Tracking ](https://developers.google.com/ml-kit/vision/object-detection) [[ai]]
 * [Speech recognition](https://coral.ai/models/speech-recognition/) [[music]] [[ai]]
