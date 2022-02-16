@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What's the best way to monetize actual programming? | Hacker News](https://news.ycombinator.com/item?id=30358555)
 * [music-theory-for-nerds ](https://eev.ee/blog/2016/09/15/music-theory-for-nerds/)
 * [pitch tracker crepe 0.0.12](https://pypi.org/project/crepe/) [[music]]
 * [A Non-Hallucinogenic Psychedelic Analog with Therapeutic Potential](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7874389/)
