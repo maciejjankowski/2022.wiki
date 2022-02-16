@@ -1,5 +1,9 @@
 worth checking:
 
+* [project-bodypix google-coral
+/
+project-bodypix
+Public](https://github.com/google-coral/project-bodypix) [[ai]] [[music]]
 * [Pose estimation](https://www.tensorflow.org/lite/examples/pose_estimation/overview) [[pose estimation]] [[ai]] [[music]]
 * [Unlocking Live Health Applications with MoveNet](https://blog.tensorflow.org/2021/05/next-generation-pose-detection-with-movenet-and-tensorflowjs.html) [[ai]] [[music]]
 * [YOU CAN SEND MIDI OVER I2C IF YOU REALLY NEED TO](https://hackaday.com/2022/02/15/you-can-send-midi-over-i2c-if-you-really-need-to/)
