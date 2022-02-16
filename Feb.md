@@ -1,5 +1,6 @@
 worth checking:
 
+* [Object Detection and Tracking ](https://developers.google.com/ml-kit/vision/object-detection) [[ai]]
 * [Speech recognition](https://coral.ai/models/speech-recognition/) [[music]] [[ai]]
 * [Models for Google Coral Edge TPU - Gravitylink](https://supera.quora.com/Models-for-Google-Coral-Edge-TPU?ch=1&share=a732e4cb)
 * [Have you ever thought about re-training the model... #9](https://githubmemory.com/index.php/repo/wb666greene/AI-Person-Detector/issues/9)
