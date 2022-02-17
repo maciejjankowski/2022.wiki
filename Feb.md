@@ -1,5 +1,6 @@
 worth checking:
 
+* [HIGH-POWER LASER SALVAGED FROM HEADLIGHTS](https://hackaday.com/2022/02/17/high-power-laser-salvaged-from-headlights/)
 * [Artistic Style Transfer with TensorFlow Lite 
 /
 tensorflow
