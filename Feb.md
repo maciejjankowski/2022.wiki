@@ -1,5 +1,9 @@
 worth checking:
 
+* [Artistic Style Transfer with TensorFlow Lite 
+/
+tensorflow
+Public](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/lite/g3doc/examples/style_transfer/overview.ipynb)
 * [AI infrastructure](https://goose.ai/)[[AI]]
 * [Getting Started with DeepSpeed for Inferencing Transformer based Models](https://www.deepspeed.ai/tutorials/inference-tutorial/) [[ai]]
 * [The-Eye | Mystic Mirror](https://mystic.the-eye.eu/) [[ai]]
