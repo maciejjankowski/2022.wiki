@@ -1,5 +1,6 @@
 worth checking:
 
+* [Getting Started with DeepSpeed for Inferencing Transformer based Models](https://www.deepspeed.ai/tutorials/inference-tutorial/) [[ai]]
 * [The-Eye | Mystic Mirror](https://mystic.the-eye.eu/) [[ai]]
 * [Selfie Segmentation](https://developers.google.com/ml-kit/vision/selfie-segmentation) [[ai]]
 * [Object Detection and Tracking ](https://developers.google.com/ml-kit/vision/object-detection) [[ai]]
