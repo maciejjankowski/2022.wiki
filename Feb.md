@@ -1,5 +1,6 @@
 worth checking:
 
+* [dune game](https://www.dunegames.com/)
 * [simple way to break a habit](https://www.youtube.com/watch?v=-moW9jvvMr4&list=PL79A8suCuHLCNk_WNP9EuKROeWg5QwPOP&index=16)
 * [smart-response-xe](https://hackaday.com/tag/smart-response-xe/)
 * [Raspberry Pi Pico and LED Arcade Button MIDI Controller](https://learn.adafruit.com/raspberry-pi-pico-led-arcade-button-midi-controller-fighter)
