@@ -1,5 +1,6 @@
 worth checking:
 
+* [simple way to break a habit](https://www.youtube.com/watch?v=-moW9jvvMr4&list=PL79A8suCuHLCNk_WNP9EuKROeWg5QwPOP&index=16)
 * [smart-response-xe](https://hackaday.com/tag/smart-response-xe/)
 * [Raspberry Pi Pico and LED Arcade Button MIDI Controller](https://learn.adafruit.com/raspberry-pi-pico-led-arcade-button-midi-controller-fighter)
 * [SENDING MIDI WIRELESSLY WITH THE NRF24L01](https://hackaday.com/2022/02/17/sending-midi-wirelessly-with-the-nrf24l01/)
