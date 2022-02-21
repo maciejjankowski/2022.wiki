@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: How do I develop skills to comfort people and offer compassion? | Hacker News](https://news.ycombinator.com/item?id=30412165)
 * [htb-devoop Dev](https://kaizoku.dev/htb-devoops)
 * [things-that-used-to-be-hard-and-are-now-easy Evans](https://jvns.ca/blog/2022/02/20/things-that-used-to-be-hard-and-are-now-easy/)
 * [dune game](https://www.dunegames.com/)
