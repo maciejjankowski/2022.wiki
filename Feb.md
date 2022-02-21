@@ -1,5 +1,6 @@
 worth checking:
 
+* [things-that-used-to-be-hard-and-are-now-easy Evans](https://jvns.ca/blog/2022/02/20/things-that-used-to-be-hard-and-are-now-easy/)
 * [dune game](https://www.dunegames.com/)
 * [simple way to break a habit](https://www.youtube.com/watch?v=-moW9jvvMr4&list=PL79A8suCuHLCNk_WNP9EuKROeWg5QwPOP&index=16)
 * [smart-response-xe](https://hackaday.com/tag/smart-response-xe/)
