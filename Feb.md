@@ -1,5 +1,6 @@
 worth checking:
 
+* [five-things-you-notice-when-you-quit-the-news ](https://www.raptitude.com/2016/12/five-things-you-notice-when-you-quit-the-news/)
 * [Free Your Thoughts note taking ](https://supernotes.app/?ref=hn)
 * [Ask HN: How do I develop skills to comfort people and offer compassion? | Hacker News](https://news.ycombinator.com/item?id=30412165)
 * [htb-devoop Dev](https://kaizoku.dev/htb-devoops)
