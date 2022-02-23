@@ -1,5 +1,6 @@
 worth checking:
 
+* [Show HN: Elestio – Managed platform for over 150 open-source software stacks | Hacker News](https://news.ycombinator.com/item?id=30440486)
 * [five-things-you-notice-when-you-quit-the-news ](https://www.raptitude.com/2016/12/five-things-you-notice-when-you-quit-the-news/)
 * [Free Your Thoughts note taking ](https://supernotes.app/?ref=hn)
 * [Ask HN: How do I develop skills to comfort people and offer compassion? | Hacker News](https://news.ycombinator.com/item?id=30412165)
