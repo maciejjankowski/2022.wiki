@@ -1,5 +1,6 @@
 worth checking:
 
+* [A guide to IPFS connectivity in web browsers](https://blog.ipfs.io/2021-06-10-guide-to-ipfs-connectivity-in-browsers/)
 * [COIN CELL ELIMINATOR DOES MORE THAN SAVE BATTERIES](https://hackaday.com/2022/02/23/coin-cell-eliminator-does-more-than-save-batteries/)
 * [e-bike Sphere](https://endless-sphere.com/forums/viewtopic.php?f=6&t=115176&p=1703136#p1703136)
 * [Show HN: Elestio – Managed platform for over 150 open-source software stacks | Hacker News](https://news.ycombinator.com/item?id=30440486)
