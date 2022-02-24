@@ -1,5 +1,6 @@
 worth checking:
 
+* [COIN CELL ELIMINATOR DOES MORE THAN SAVE BATTERIES](https://hackaday.com/2022/02/23/coin-cell-eliminator-does-more-than-save-batteries/)
 * [e-bike Sphere](https://endless-sphere.com/forums/viewtopic.php?f=6&t=115176&p=1703136#p1703136)
 * [Show HN: Elestio – Managed platform for over 150 open-source software stacks | Hacker News](https://news.ycombinator.com/item?id=30440486)
 * [five-things-you-notice-when-you-quit-the-news ](https://www.raptitude.com/2016/12/five-things-you-notice-when-you-quit-the-news/)
