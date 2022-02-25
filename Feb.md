@@ -1,5 +1,6 @@
 worth checking:
 
+https://news.ycombinator.com/item?id=30467384
 * [Ink/Stitch](https://inkstitch.org/)
 * [A guide to IPFS connectivity in web browsers](https://blog.ipfs.io/2021-06-10-guide-to-ipfs-connectivity-in-browsers/)
 * [COIN CELL ELIMINATOR DOES MORE THAN SAVE BATTERIES](https://hackaday.com/2022/02/23/coin-cell-eliminator-does-more-than-save-batteries/)
