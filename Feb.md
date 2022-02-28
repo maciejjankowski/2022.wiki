@@ -1,5 +1,6 @@
 worth checking:
 
+* [TEACHING YOU EVERYTHING YOU MIGHT HAVE MISSED ABOUT ADDRESSABLE LEDS](https://hackaday.com/2022/02/27/teaching-you-everything-you-might-have-missed-about-addressable-leds/)
 * [How to Build a Lumenator](https://www.lesswrong.com/posts/hC2NFsuf5anuGadFm/how-to-build-a-lumenator)
 https://news.ycombinator.com/item?id=30467384
 * [Ink/Stitch](https://inkstitch.org/)
