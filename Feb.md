@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Difference Between Addressable RGBIC LED Strip WS2811, WS2812B, WS2813, WS2815, SK6812, SK9822](https://www.derunledlights.com/the-difference-between-addressable-rgb-led-strip-ws2811-ws2812b-ws2813-ws2815-sk6812-sk9822/)
 * [TEACHING YOU EVERYTHING YOU MIGHT HAVE MISSED ABOUT ADDRESSABLE LEDS](https://hackaday.com/2022/02/27/teaching-you-everything-you-might-have-missed-about-addressable-leds/)
 * [How to Build a Lumenator](https://www.lesswrong.com/posts/hC2NFsuf5anuGadFm/how-to-build-a-lumenator)
 https://news.ycombinator.com/item?id=30467384
