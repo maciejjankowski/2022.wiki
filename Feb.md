@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Build a Lumenator](https://www.lesswrong.com/posts/hC2NFsuf5anuGadFm/how-to-build-a-lumenator)
 https://news.ycombinator.com/item?id=30467384
 * [Ink/Stitch](https://inkstitch.org/)
 * [A guide to IPFS connectivity in web browsers](https://blog.ipfs.io/2021-06-10-guide-to-ipfs-connectivity-in-browsers/)
