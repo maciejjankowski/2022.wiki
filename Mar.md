@@ -1,5 +1,6 @@
 worth checking:
 
+* [inkycal-build-v1](https://www.tindie.com/products/aceisace4444/inkycal-build-v1/)
 * [armachat-lora-messenger-with-raspberry-pi-pico](https://www.tindie.com/products/bobricius/armachat-lora-messenger-with-raspberry-pi-pico/?utm_source=hackaday&utm_medium=link&utm_campaign=fromstore)
 * [Interesting Things](https://bengtan.com/interesting-things/)
 * [Ask HN: Single-person creations that have stood the test of time? | Hacker News](https://news.ycombinator.com/item?id=30500188)
