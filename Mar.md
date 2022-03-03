@@ -1,5 +1,6 @@
 worth checking:
 
+* [DevTerm | ClockworkPi](https://www.clockworkpi.com/devterm) [[tiny computer]]
 * [job interview](https://twitter.com/catballar/status/1499036814044286977)
 * [degoogle](https://degoogle.jmoore.dev/)
 * [LESSMILK | GAME: ALMOST PONG](https://www.lessmilk.com/almost-pong/)
