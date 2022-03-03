@@ -1,5 +1,6 @@
 worth checking:
 
+* [job interview](https://twitter.com/catballar/status/1499036814044286977)
 * [degoogle](https://degoogle.jmoore.dev/)
 * [LESSMILK | GAME: ALMOST PONG](https://www.lessmilk.com/almost-pong/)
 * [inkycal-build-v1](https://www.tindie.com/products/aceisace4444/inkycal-build-v1/)
