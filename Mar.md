@@ -1,5 +1,9 @@
 worth checking:
 
+* [Flow-based visual scripting for Python leon-thomm
+/
+Ryven
+Public](https://github.com/leon-thomm/Ryven)
 * [DevTerm | ClockworkPi](https://www.clockworkpi.com/devterm) [[tiny computer]]
 * [job interview](https://twitter.com/catballar/status/1499036814044286977)
 * [degoogle](https://degoogle.jmoore.dev/)
