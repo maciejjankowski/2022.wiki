@@ -1,5 +1,6 @@
 worth checking:
 
+* [Tuple's Pair Programming Guide](https://tuple.app/pair-programming-guide/antipatterns)
 * [Ask HN: Are there “regular” SWE jobs that pay $200k+? | Hacker News](https://news.ycombinator.com/item?id=30583030)
 * [Flow-based visual scripting for Python leon-thomm
 /
