@@ -1,5 +1,6 @@
 worth checking:
 
+* [How To Make (almost) Anything HTMAA 2020](https://fab.cba.mit.edu/classes/863.20/)
 * [led lighting adventures](https://blog.plover.com/tech/corn-bulbs.html)
 * [Tuple's Pair Programming Guide](https://tuple.app/pair-programming-guide/antipatterns)
 * [Ask HN: Are there “regular” SWE jobs that pay $200k+? | Hacker News](https://news.ycombinator.com/item?id=30583030)
