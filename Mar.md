@@ -1,5 +1,6 @@
 worth checking:
 
+* [Your own digital voice-assistant S.E.P.I.A.](https://sepia-framework.github.io/)
 * [Smile detection with OpenCV, Keras, and TensorFlow](https://pyimagesearch.com/2021/07/14/smile-detection-with-opencv-keras-and-tensorflow/)
 * [Generative Flow Networks](https://yoshuabengio.org/2022/03/05/generative-flow-networks/)
 * [How To Make (almost) Anything HTMAA 2020](https://fab.cba.mit.edu/classes/863.20/)
