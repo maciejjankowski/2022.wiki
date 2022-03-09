@@ -1,5 +1,7 @@
 worth checking:
 
+* [Learn how to build a profitable microstartup
+as a solo developer](https://microfounder.com/join)
 * [How to get the most out of your 1:1s](https://erik.wiffin.com/posts/how-to-get-the-most-out-of-your-11s/)
 * [Your own digital voice-assistant S.E.P.I.A.](https://sepia-framework.github.io/)
 * [Smile detection with OpenCV, Keras, and TensorFlow](https://pyimagesearch.com/2021/07/14/smile-detection-with-opencv-keras-and-tensorflow/)
