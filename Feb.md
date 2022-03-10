@@ -103,3 +103,6 @@ Internal](https://github.com/ch-robinson-internal/HatCHRy/blob/master/content/fr
 * https://www.markpollard.net/how-to-explain-an-idea/
 * https://www.youtube.com/watch?v=ZSRHeXYDLko
 * www.nolific.com
+
+
+### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
