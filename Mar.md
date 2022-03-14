@@ -1,5 +1,6 @@
 worth checking:
 
+* [(Saving...) Ask HN: How can I prepare for hard economic times | Hacker News](https://news.ycombinator.com/item?id=30670110)
 * [kindleServer edgartaor
 /
 kindleServer
