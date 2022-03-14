@@ -1,5 +1,9 @@
 worth checking:
 
+* [kindleServer edgartaor
+/
+kindleServer
+Public](https://github.com/edgartaor/kindleServer)
 * [Ask HN: Any weird tips for weight loss? | Hacker News](https://news.ycombinator.com/item?id=30617118)
 * [Learn how to build a profitable microstartup
 as a solo developer](https://microfounder.com/join)
