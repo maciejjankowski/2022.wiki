@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: How can I prepare for hard economic times | Hacker News](https://news.ycombinator.com/item?id=30670110)
 * [The Light Herder](https://www.thelightherder.com/)
 * [New GPT-3 Capabilities:
 Edit & Insert](https://openai.com/blog/gpt-3-edit-insert/)
