@@ -1,5 +1,6 @@
 worth checking:
 
+* [GoodVids - Find your next favorite video](https://www.goodvids.so/)
 * [Find More Ways to Be an Outsider](https://www.theatlantic.com/family/archive/2022/03/being-an-outsider-benefits-third-culture-kids/627011/)
 * [Ask the Expert: What Are the Basics of Pricing?](https://www.workshopmag.com/pricing-basics/)
 * [Ask HN: How are you preparing yourself for a recession? | Hacker News](https://news.ycombinator.com/item?id=22527383)
