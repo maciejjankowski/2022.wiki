@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask the Expert: What Are the Basics of Pricing?](https://www.workshopmag.com/pricing-basics/)
 * [Ask HN: How are you preparing yourself for a recession? | Hacker News](https://news.ycombinator.com/item?id=22527383)
 * [Ask HN: What tips do you have for weathering a recession? | Hacker News](https://news.ycombinator.com/item?id=15798401)
 * [Ask HN: How can I prepare for hard economic times | Hacker News](https://news.ycombinator.com/item?id=30670110)
