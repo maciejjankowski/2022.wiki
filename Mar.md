@@ -1,5 +1,6 @@
 worth checking:
 
+* [Driving TFEL with RP2040: Offloading the CPU step by step](https://www.zephray.me/post/rpi_pico_driving_el/)
 * [GoodVids - Find your next favorite video](https://www.goodvids.so/)
 * [Find More Ways to Be an Outsider](https://www.theatlantic.com/family/archive/2022/03/being-an-outsider-benefits-third-culture-kids/627011/)
 * [Ask the Expert: What Are the Basics of Pricing?](https://www.workshopmag.com/pricing-basics/)
