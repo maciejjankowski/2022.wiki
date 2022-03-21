@@ -1,5 +1,6 @@
 worth checking:
 
+* [A Better Way to Divide the Pie ](https://insights.som.yale.edu/insights/better-way-to-divide-the-pie)
 * [mitmproxy is a free and open source interactive HTTPS proxy.](https://mitmproxy.org/)
 * [Keyboard-controlled music sequencer, sampler, and synth kofigumbs
 /
