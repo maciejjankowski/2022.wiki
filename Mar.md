@@ -1,5 +1,9 @@
 worth checking:
 
+* [Keyboard-controlled music sequencer, sampler, and synth kofigumbs
+/
+typebeat
+Public](https://github.com/kofigumbs/typebeat)
 * [Melrōse, a language to program and play music](http://ernestmicklei.com/melrose/introduction_melrose/)
 * [GLICOL computer music language](https://glicol.org/)
 [[music]]
