@@ -1,5 +1,6 @@
 worth checking:
 
+* [Melrōse, a language to program and play music](http://ernestmicklei.com/melrose/introduction_melrose/)
 * [GLICOL computer music language](https://glicol.org/)
 [[music]]
 * [
