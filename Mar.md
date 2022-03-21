@@ -1,5 +1,7 @@
 worth checking:
 
+* [GLICOL computer music language](https://glicol.org/)
+[[music]]
 * [
 nerf defense system](https://www.youtube.com/watch?v=wF-f_AdCxl0)
 * [Driving TFEL with RP2040: Offloading the CPU step by step](https://www.zephray.me/post/rpi_pico_driving_el/)
