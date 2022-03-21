@@ -1,5 +1,6 @@
 worth checking:
 
+* [A SWEET MINI DESKTOP ROBOT THAT TICKS ALL THE BOXES](https://hackaday.com/2022/03/20/__trashed-6/)
 * [THERMOCHROMIC FOIL](https://hackaday.com/2022/03/21/celebrating-the-infinity-of-pi-day-with-thermochromic-foil/)
 * [A Better Way to Divide the Pie ](https://insights.som.yale.edu/insights/better-way-to-divide-the-pie)
 * [mitmproxy is a free and open source interactive HTTPS proxy.](https://mitmproxy.org/)
