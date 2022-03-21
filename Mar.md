@@ -1,5 +1,6 @@
 worth checking:
 
+* [mitmproxy is a free and open source interactive HTTPS proxy.](https://mitmproxy.org/)
 * [Keyboard-controlled music sequencer, sampler, and synth kofigumbs
 /
 typebeat
