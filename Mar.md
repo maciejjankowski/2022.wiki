@@ -1,5 +1,6 @@
 worth checking:
 
+* [Literate programming is much more than commenting code](https://justinmeiners.github.io/literate-programming/)
 * [My guiding principles after 20 years of programming](https://alexewerlof.medium.com/my-guiding-principles-after-20-years-of-programming-a087dc55596c)
 * [LEARN ALL ABOUT WRITING A PUBLISHED TECHNICAL BOOK, FROM IDEA TO PRINT](https://hackaday.com/2022/03/19/learn-all-about-writing-a-published-technical-book-from-idea-to-print/)
 * [A SWEET MINI DESKTOP ROBOT THAT TICKS ALL THE BOXES](https://hackaday.com/2022/03/20/__trashed-6/)
