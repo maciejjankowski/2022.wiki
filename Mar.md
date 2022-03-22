@@ -1,5 +1,6 @@
 worth checking:
 
+* [My guiding principles after 20 years of programming](https://alexewerlof.medium.com/my-guiding-principles-after-20-years-of-programming-a087dc55596c)
 * [LEARN ALL ABOUT WRITING A PUBLISHED TECHNICAL BOOK, FROM IDEA TO PRINT](https://hackaday.com/2022/03/19/learn-all-about-writing-a-published-technical-book-from-idea-to-print/)
 * [A SWEET MINI DESKTOP ROBOT THAT TICKS ALL THE BOXES](https://hackaday.com/2022/03/20/__trashed-6/)
 * [THERMOCHROMIC FOIL](https://hackaday.com/2022/03/21/celebrating-the-infinity-of-pi-day-with-thermochromic-foil/)
