@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Why are some soundtracks of movies so powerful? | Hacker News](https://news.ycombinator.com/item?id=30773294)
 * [Detecting pitch with the Web Audio API and autocorrelation](https://alexanderell.is/posts/tuner/)
 * [Literate programming is much more than commenting code](https://justinmeiners.github.io/literate-programming/)
 * [My guiding principles after 20 years of programming](https://alexewerlof.medium.com/my-guiding-principles-after-20-years-of-programming-a087dc55596c)
