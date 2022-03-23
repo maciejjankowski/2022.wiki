@@ -1,5 +1,6 @@
 worth checking:
 
+* [e-ink calendar](https://www.engineersneedart.com/systemsix/systemsix.html) [[eink]][[epaper]]
 * [OLD PRINTER BECOMES DIRECT LASER LITHOGRAPHY MACHINE](https://hackaday.com/2022/03/22/old-printer-becomes-direct-laser-lithography-machine/)
 * [Ask HN: Why are some soundtracks of movies so powerful? | Hacker News](https://news.ycombinator.com/item?id=30773294)
 * [Detecting pitch with the Web Audio API and autocorrelation](https://alexanderell.is/posts/tuner/)
