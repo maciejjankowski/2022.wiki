@@ -1,5 +1,6 @@
 worth checking:
 
+* [All The Music: the Megamix](https://www.royvanrijn.com/blog/2022/03/all-the-music-megamix/)
 * [Cooking For Engineers®](http://www.cookingforengineers.com/)
 * [Micro startups for sale Microns 🚀](https://www.microns.io//)
 * [So, you want to be a darknet drug lord...](https://pastebin.com/raw/GrV3uYh5)
