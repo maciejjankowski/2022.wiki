@@ -1,5 +1,6 @@
 worth checking:
 
+* [So, you want to be a darknet drug lord...](https://pastebin.com/raw/GrV3uYh5)
 * [Building a No-Code Toxicity Classifier — by Chatting with GitHub Copilot](https://www.surgehq.ai/blog/building-a-no-code-toxicity-classifier-by-talking-to-copilot)
 * [e-ink calendar](https://www.engineersneedart.com/systemsix/systemsix.html) [[eink]][[epaper]]
 * [OLD PRINTER BECOMES DIRECT LASER LITHOGRAPHY MACHINE](https://hackaday.com/2022/03/22/old-printer-becomes-direct-laser-lithography-machine/)
