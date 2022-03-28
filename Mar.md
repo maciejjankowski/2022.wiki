@@ -1,5 +1,6 @@
 worth checking:
 
+* [I built a receipt printer for GitHub issues](https://aschmelyun.com/blog/i-built-a-receipt-printer-for-github-issues/)
 * [Out of Context!](https://www.outofcontext.party/lobby/ld9j)
 * [All The Music: the Megamix](https://www.royvanrijn.com/blog/2022/03/all-the-music-megamix/)
 * [Cooking For Engineers®](http://www.cookingforengineers.com/)
