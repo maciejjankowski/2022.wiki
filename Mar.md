@@ -1,5 +1,6 @@
 worth checking:
 
+* [🎭 The Tragedy of the Logitech Squeezebox](https://tylercipriani.com/blog/2022/03/27/my-home-assistant-music-cube/)
 * [I built a receipt printer for GitHub issues](https://aschmelyun.com/blog/i-built-a-receipt-printer-for-github-issues/)
 * [Out of Context!](https://www.outofcontext.party/lobby/ld9j)
 * [All The Music: the Megamix](https://www.royvanrijn.com/blog/2022/03/all-the-music-megamix/)
