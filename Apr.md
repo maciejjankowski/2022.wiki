@@ -1,5 +1,6 @@
 worth checking:
 
+* [a-new-wrinkle-on-wooden-ribbon-microphones(https://hackaday.com/2022/03/30/a-new-wrinkle-on-wooden-ribbon-microphones/)
 * [Selfhosted tech starter pack for development of new project or startup tldr-devops
 /
 startpack
