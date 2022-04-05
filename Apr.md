@@ -1,5 +1,7 @@
 worth checking:
 
+* [Xanadu Hypertext Documents
+1b](https://sentido-labs.com/en/library/201904240732/Xanadu%20Hypertext%20Documents.html)
 * [x86matthew - AudioTransmit - Transmitting data between computers using audio](https://www.x86matthew.com/view_post?id=audio_transmit)
 * [Refusing to apologize can have psychological benefits (and we issue no mea culpa for this research finding)](https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.1901)
 * [Mataroa blog engine](https://mataroa.blog/)
