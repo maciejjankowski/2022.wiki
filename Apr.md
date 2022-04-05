@@ -1,5 +1,6 @@
 worth checking:
 
+* [x86matthew - AudioTransmit - Transmitting data between computers using audio](https://www.x86matthew.com/view_post?id=audio_transmit)
 * [Refusing to apologize can have psychological benefits (and we issue no mea culpa for this research finding)](https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.1901)
 * [Mataroa blog engine](https://mataroa.blog/)
 * [a-new-wrinkle-on-wooden-ribbon-microphones](https://hackaday.com/2022/03/30/a-new-wrinkle-on-wooden-ribbon-microphones/)
