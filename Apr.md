@@ -4,7 +4,7 @@ worth checking:
 * [The Open Graph Viz Platform](https://gephi.org/)
 * [Cascade is a live-coding environment](https://raphaelbastide.com/cascade/)
 * [Tell HN: I run a Google Colab clone in my Basement, and it's great for AI :) | Hacker News](https://news.ycombinator.com/item?id=30909178)
-* [Musical MIDI Accompaniment](https://www.mellowood.ca/mma/)
+* [Musical MIDI Accompaniment](https://www.mellowood.ca/mma/) [[music]]
 * [Xanadu Hypertext Documents
 1b](https://sentido-labs.com/en/library/201904240732/Xanadu%20Hypertext%20Documents.html)
 * [x86matthew - AudioTransmit - Transmitting data between computers using audio](https://www.x86matthew.com/view_post?id=audio_transmit)
