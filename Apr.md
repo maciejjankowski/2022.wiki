@@ -1,7 +1,7 @@
 worth checking:
 
 
-*  Congratulations on completing the HatCHRy!
+* video-diffusion.github.io
 * [LEVITATE THE NE555 WAY](https://hackaday.com/2022/04/04/levitate-the-ne555-way/)
 * [The Open Graph Viz Platform](https://gephi.org/)
 * [Cascade is a live-coding environment](https://raphaelbastide.com/cascade/)
