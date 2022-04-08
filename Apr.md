@@ -1,5 +1,6 @@
 worth checking:
 
+* [PiGlass v2](https://learn.adafruit.com/piglass-v2-wearable-raspberry-pi-computer?view=all)
 
 * video-diffusion.github.io
 * [LEVITATE THE NE555 WAY](https://hackaday.com/2022/04/04/levitate-the-ne555-way/)
