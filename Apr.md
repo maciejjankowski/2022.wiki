@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: How to identify niche fields that would flourish with the aid of tech? | Hacker News](https://news.ycombinator.com/item?id=30984690)
 * [PiGlass v2](https://learn.adafruit.com/piglass-v2-wearable-raspberry-pi-computer?view=all)
 
 * video-diffusion.github.io
