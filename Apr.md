@@ -1,5 +1,6 @@
 worth checking:
 
+* [Setting up the Raspberry Pi for Pd (1) – allocate more RAM to CPU](https://guitarextended.wordpress.com/2012/09/11/setting-up-the-raspberry-pi-for-pd-1-allocate-more-ram-to-cpu/)
 * [
 raspberry pi to guitar ](https://www.youtube.com/watch?v=Fu0Qsz2h3HE)
 * [Getting Started neurosymbolic language ](https://scallop-lang.github.io/tutorial.html#section-0)
