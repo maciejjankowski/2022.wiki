@@ -1,5 +1,6 @@
 worth checking:
 
+* [Software Developer Recruitment From Hell](https://agex.co.zw/software-developer-recruitment-from-hell/)
 * [How to Write More Clearly,
 Think More Clearly, and
 Learn Complex Material More Easily](http://www.covingtoninnovations.com/mc/WriteThinkLearn.pdf)
