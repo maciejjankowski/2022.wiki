@@ -1,5 +1,7 @@
 worth checking:
 
+* [Introducing a16z START](https://a16z.com/2022/04/18/introducing-a6z-start/)
+ [[startup]]
 * [Download Spotify tracks to Ogg Vorbis (with a premium account)](https://github.com/pisto/oggify)
 * [NINJAM is open source (GPL) software to allow people to make real music together via the Internet](https://www.cockos.com/ninjam/)
 * [Ask HN: How to identify niche fields that would flourish with the aid of tech? | Hacker News](https://news.ycombinator.com/item?id=30984690)
