@@ -1,5 +1,6 @@
 worth checking:
 
+* [Download Spotify tracks to Ogg Vorbis (with a premium account)](https://github.com/pisto/oggify)
 * [NINJAM is open source (GPL) software to allow people to make real music together via the Internet](https://www.cockos.com/ninjam/)
 * [Ask HN: How to identify niche fields that would flourish with the aid of tech? | Hacker News](https://news.ycombinator.com/item?id=30984690)
 * [PiGlass v2](https://learn.adafruit.com/piglass-v2-wearable-raspberry-pi-computer?view=all)
