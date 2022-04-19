@@ -1,5 +1,8 @@
 worth checking:
 
+* [How to Write More Clearly,
+Think More Clearly, and
+Learn Complex Material More Easily](http://www.covingtoninnovations.com/mc/WriteThinkLearn.pdf)
 * [Introducing a16z START](https://a16z.com/2022/04/18/introducing-a6z-start/)
  [[startup]]
 * [Download Spotify tracks to Ogg Vorbis (with a premium account)](https://github.com/pisto/oggify)
