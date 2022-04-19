@@ -1,5 +1,7 @@
 worth checking:
 
+* [
+raspberry pi to guitar ](https://www.youtube.com/watch?v=Fu0Qsz2h3HE)
 * [Getting Started neurosymbolic language ](https://scallop-lang.github.io/tutorial.html#section-0)
 [[programming]]
 * [Software Developer Recruitment From Hell](https://agex.co.zw/software-developer-recruitment-from-hell/)
