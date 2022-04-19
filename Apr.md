@@ -1,5 +1,7 @@
 worth checking:
 
+* [Getting Started neurosymbolic language ](https://scallop-lang.github.io/tutorial.html#section-0)
+[[programming]]
 * [Software Developer Recruitment From Hell](https://agex.co.zw/software-developer-recruitment-from-hell/)
 * [How to Write More Clearly,
 Think More Clearly, and
