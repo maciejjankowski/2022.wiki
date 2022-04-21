@@ -1,5 +1,6 @@
 worth checking:
 
+* [Psilocybin study enrolls clinicians with COVID-linked blues](https://newsroom.uw.edu/news/psilocybin-study-enrolls-clinicians-covid-linked-blues)
 * [Setting up the Raspberry Pi for Pd (1) – allocate more RAM to CPU](https://guitarextended.wordpress.com/2012/09/11/setting-up-the-raspberry-pi-for-pd-1-allocate-more-ram-to-cpu/)
 * [
 raspberry pi to guitar ](https://www.youtube.com/watch?v=Fu0Qsz2h3HE)
