@@ -1,5 +1,6 @@
 worth checking:
 
+* [Art of Teams Maturity Scan](https://community.artofteams.net/c/resources/art-of-teams-maturity-scan)
 * [The art of teams book](https://www.amazon.com/dp/9082868822)[[books]]
 * [Why Is Inflammation a Dangerous Necessity?](https://www.quantamagazine.org/why-is-inflammation-a-dangerous-necessity-20220420/)
 * [Caleb sponsorware or make money on software](https://calebporzio.com/i-just-hit-dollar-100000yr-on-github-sponsors-heres-how-i-did-it)
