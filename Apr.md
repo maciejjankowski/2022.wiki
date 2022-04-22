@@ -1,5 +1,6 @@
 worth checking:
 
+* [Why Is Inflammation a Dangerous Necessity?](https://www.quantamagazine.org/why-is-inflammation-a-dangerous-necessity-20220420/)
 * [Caleb sponsorware or make money on software](https://calebporzio.com/i-just-hit-dollar-100000yr-on-github-sponsors-heres-how-i-did-it)
 * [useful websites {](https://www.insanelyusefulwebsites.com/)
 * [Psilocybin study enrolls clinicians with COVID-linked blues](https://newsroom.uw.edu/news/psilocybin-study-enrolls-clinicians-covid-linked-blues)
