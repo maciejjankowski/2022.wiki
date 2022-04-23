@@ -1,5 +1,6 @@
 worth checking:
 
+* [app for restaurant food ready beeper](./ideas.md)
 * [Art of the Teams Maturity Scan](https://www.artofteams.net/art-of-teams-maturity-scan/)
 * [Art of Teams Maturity Scan](https://community.artofteams.net/c/resources/art-of-teams-maturity-scan)
 * [The art of teams book](https://www.amazon.com/dp/9082868822)[[books]]
