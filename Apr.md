@@ -1,5 +1,6 @@
 worth checking:
 
+* [A simple knob element for react](https://reactjsexample.com/a-simple-knob-element-for-react/)
 * [Beginners Guide to 0day/CVE AppSec Research](https://0xboku.com/2021/09/14/0dayappsecBeginnerGuide.html) [[hacking]]
 * [Electronics Explained](https://www.sciencedirect.com/book/9780128116418/electronics-explained)
 * [app for restaurant food ready beeper](./ideas.md)
