@@ -1,5 +1,6 @@
 worth checking:
 
+* [Electronics Explained](https://www.sciencedirect.com/book/9780128116418/electronics-explained)
 * [app for restaurant food ready beeper](./ideas.md)
 * [Art of the Teams Maturity Scan](https://www.artofteams.net/art-of-teams-maturity-scan/)
 * [Art of Teams Maturity Scan](https://community.artofteams.net/c/resources/art-of-teams-maturity-scan)
