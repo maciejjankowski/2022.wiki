@@ -1,5 +1,6 @@
 worth checking:
 
+* [Playground for GPT text generation engine](https://textsynth.com/playground.html)
 * [Learning SQL for greater good](https://www.craigkerstiens.com/2019/02/12/sql-one-of-the-most-valuable-skills/)
 * [hexells animation](https://znah.net/hexells/#5)
 * [A simple knob element for react](https://reactjsexample.com/a-simple-knob-element-for-react/) [[nd2]]
