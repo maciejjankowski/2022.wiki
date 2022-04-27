@@ -1,5 +1,6 @@
 worth checking:
 
+* [Google Scanned Objects: A High-Quality Dataset of 3D Scanned Household Items Week!](https://arxiv.org/abs/2204.11918)
 * [Playground for GPT text generation engine](https://textsynth.com/playground.html)
 * [Learning SQL for greater good](https://www.craigkerstiens.com/2019/02/12/sql-one-of-the-most-valuable-skills/)
 * [hexells animation](https://znah.net/hexells/#5)
