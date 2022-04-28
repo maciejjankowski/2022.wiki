@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Which small video editor do you use? | Hacker News](https://news.ycombinator.com/item?id=31179678)
 * [learning JQ](https://www.youtube.com/results?search_query=szymon+jq)
 * [zq](https://zed.brimdata.io/docs/commands/zq/)
 * [who's  a new public forum for curious, intriguing, and spirited conversation. ?](https://sqwok.im/)
