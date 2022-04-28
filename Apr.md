@@ -1,5 +1,6 @@
 worth checking:
 
+* [Be careful with that thing, it’s a confidential coffee maker](https://devblogs.microsoft.com/oldnewthing/20220426-00/?p=106528)
 * [Researchers develop a paper-thin loudspeaker](https://news.mit.edu/2022/low-power-thin-loudspeaker-0426)
 * [Coordination Headwind - How Organizations Are Like Slime Molds](https://komoroske.com/slime-mold/)
 * [Ask HN: Which small video editor do you use? | Hacker News](https://news.ycombinator.com/item?id=31179678)
