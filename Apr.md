@@ -1,5 +1,6 @@
 worth checking:
 
+* [~rabbits/noton](https://git.sr.ht/~rabbits/noton)
 * [VELES New open source tool for binary data analysis](https://codisec.com/veles/)
 * [It Took Me 10 Years to Understand Entropy, Here is What I Learned.](https://www.cantorsparadise.com/it-took-me-10-years-to-understand-entropy-here-is-what-i-learned-b2d51e8ccd4c)
 * [How I Earned $160,000 in Passive Income from Writing Non-fiction Books](https://greglim81.medium.com/how-i-earned-160-000-in-passion-income-from-writing-non-fiction-books-8ce26b6e2635)
