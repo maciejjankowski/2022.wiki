@@ -1,6 +1,6 @@
 worth checking:
 
-* [Ribs](https://hvoyaaudio.itch.io/ribs)
+* [Ribs](https://hvoyaaudio.itch.io/ribs) [[audio]] [[music]]
 * [~rabbits/noton](https://git.sr.ht/~rabbits/noton)
 * [VELES New open source tool for binary data analysis](https://codisec.com/veles/)
 * [It Took Me 10 Years to Understand Entropy, Here is What I Learned.](https://www.cantorsparadise.com/it-took-me-10-years-to-understand-entropy-here-is-what-i-learned-b2d51e8ccd4c)
