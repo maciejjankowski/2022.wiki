@@ -1,5 +1,6 @@
 worth checking:
 
+* [How I Earned $160,000 in Passive Income from Writing Non-fiction Books](https://greglim81.medium.com/how-i-earned-160-000-in-passion-income-from-writing-non-fiction-books-8ce26b6e2635)
 * [Be careful with that thing, it’s a confidential coffee maker](https://devblogs.microsoft.com/oldnewthing/20220426-00/?p=106528)
 * [Researchers develop a paper-thin loudspeaker](https://news.mit.edu/2022/low-power-thin-loudspeaker-0426)
 * [Coordination Headwind - How Organizations Are Like Slime Molds](https://komoroske.com/slime-mold/)
