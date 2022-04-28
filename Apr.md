@@ -1,5 +1,6 @@
 worth checking:
 
+* [It Took Me 10 Years to Understand Entropy, Here is What I Learned.](https://www.cantorsparadise.com/it-took-me-10-years-to-understand-entropy-here-is-what-i-learned-b2d51e8ccd4c)
 * [How I Earned $160,000 in Passive Income from Writing Non-fiction Books](https://greglim81.medium.com/how-i-earned-160-000-in-passion-income-from-writing-non-fiction-books-8ce26b6e2635)
 * [Be careful with that thing, it’s a confidential coffee maker](https://devblogs.microsoft.com/oldnewthing/20220426-00/?p=106528)
 * [Researchers develop a paper-thin loudspeaker](https://news.mit.edu/2022/low-power-thin-loudspeaker-0426)
