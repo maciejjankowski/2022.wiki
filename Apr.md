@@ -1,5 +1,6 @@
 worth checking:
 
+* [Coordination Headwind - How Organizations Are Like Slime Molds](https://komoroske.com/slime-mold/)
 * [Ask HN: Which small video editor do you use? | Hacker News](https://news.ycombinator.com/item?id=31179678)
 * [learning JQ](https://www.youtube.com/results?search_query=szymon+jq)
 * [zq](https://zed.brimdata.io/docs/commands/zq/)
