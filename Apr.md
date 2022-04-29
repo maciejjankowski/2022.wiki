@@ -1,5 +1,6 @@
 worth checking:
 
+* [Cool Things People Do With Their Blogs](https://brainbaking.com/post/2022/04/cool-things-people-do-with-their-blogs/)
 * [Ribs](https://hvoyaaudio.itch.io/ribs) [[audio]] [[music]]
 * [~rabbits/noton](https://git.sr.ht/~rabbits/noton)
 * [VELES New open source tool for binary data analysis](https://codisec.com/veles/)
