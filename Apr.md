@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Dealing with Career Mistakes | Hacker News](https://news.ycombinator.com/item?id=31203186)
 * [Bowden's Hobby Circuits](http://www.bowdenshobbycircuits.info/)
 * [Cool Things People Do With Their Blogs](https://brainbaking.com/post/2022/04/cool-things-people-do-with-their-blogs/)
 * [Ribs](https://hvoyaaudio.itch.io/ribs) [[audio]] [[music]]
