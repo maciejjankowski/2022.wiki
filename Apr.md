@@ -1,5 +1,6 @@
 worth checking:
 
+* [A w 2022 chciałbym…](https://michalguzowski.pl/chcialbym/)
 * [12 lekcji które pozwoliły mi być ultra produktywnym i lepiej zarządzać swoimi priorytetami](https://zaprojektujswojezycie.pl/12-lekcji/)
 * [
 zaprojektuj swoje życie](https://www.youtube.com/watch?v=tm48faxbb_w)
