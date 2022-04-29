@@ -1,5 +1,7 @@
 worth checking:
 
+* [
+zaprojektuj swoje życie](https://www.youtube.com/watch?v=tm48faxbb_w)
 * [Od zera do startupu generującego ponad milion złotych miesięcznie – Dietly.pl](https://zaprojektujswojbiznes.pl/kategoria/zaprojektuj-swoje-zycie/)
 * [Ask HN: Dealing with Career Mistakes | Hacker News](https://news.ycombinator.com/item?id=31203186)
 * [Bowden's Hobby Circuits](http://www.bowdenshobbycircuits.info/)
