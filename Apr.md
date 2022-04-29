@@ -1,39 +1,6 @@
 worth checking:
 
-* [Bowden's Hobby Circuits
-
-A small collection of electronic circuits for the hobbyist or student. Site includes 100+ circuit diagrams with text descriptions, several electronic calculators, links to related sites, commercial kits and projects, newsgroups, and educational areas.
-
-Most of the circuits can be built using common components available from Radio Shack, Digikey, Jameco, Mouser, Allied electronics, or salvaged from scrap electronic equipment. Most circuits have been built, tested, and believed to perform as described, however possible mistakes may be found.
-
-
-What's New Here? (09/15/16)
-
-
-
-Digital/Computer
-16 Bit PC Serial Port Receiver (CMOS)
-24 bit ISA card Installs into your computer. Parts, plans, schematics and programmng available. Also may be purchased as a kit.
-32 Bit Serial Receiver (57.6 K Baud TTL & CMOS)
-Parallel Port Relay Interface Circuit
-Reading Data From The Parallel Port
-1 Second Time Base From Crystal Osc.
-32.768 KHz Oscillator Using A Common Watch Cryst...x Express - Components and test equipment for schools, colleges and industry. Very nice site.
-Bill's Surplus Parts For Sale- Resistors, capacitors, semiconductors and a few other items. I don't have a large inventory, just more than I need.
-
-Go to top
-For help with circuits not listed here, please post a message with details to one of the electronic newsgroups, either sci.electronics.basics or sci.electronics.design Many readers of those groups will offer ideas and a few specifics at no charge.
-
-For help with specific circuits on this site, or some minor modification, please email the details and I will try to resolve it. I can also build completed circuits shown here for a small fee depending on time involved.
-
-Please do not attach large files over 200K to email messages. I still use a dial-up connection with minimal bandwidth, and cannot download large files over 200KB.
-
-email - Bill Bowden
-
-
-web counter
-Copyright 1996 - 2016 (Bill Bowden)
-](http://www.bowdenshobbycircuits.info/)
+* [Bowden's Hobby Circuits](http://www.bowdenshobbycircuits.info/)
 * [Cool Things People Do With Their Blogs](https://brainbaking.com/post/2022/04/cool-things-people-do-with-their-blogs/)
 * [Ribs](https://hvoyaaudio.itch.io/ribs) [[audio]] [[music]]
 * [~rabbits/noton](https://git.sr.ht/~rabbits/noton)
