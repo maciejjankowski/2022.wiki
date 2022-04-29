@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to measure motivation and work flow?](https://forum.quantifiedself.com/t/how-to-measure-motivation-and-work-flow/5719/4)
 * [Dwie rzeczy niezbędne do osiągnięcia sukcesu](https://michalguzowski.pl/sukces/)
 * [A w 2022 chciałbym…](https://michalguzowski.pl/chcialbym/)
 * [12 lekcji które pozwoliły mi być ultra produktywnym i lepiej zarządzać swoimi priorytetami](https://zaprojektujswojezycie.pl/12-lekcji/)
