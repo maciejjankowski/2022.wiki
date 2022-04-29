@@ -1,5 +1,6 @@
 worth checking:
 
+* [12 lekcji które pozwoliły mi być ultra produktywnym i lepiej zarządzać swoimi priorytetami](https://zaprojektujswojezycie.pl/12-lekcji/)
 * [
 zaprojektuj swoje życie](https://www.youtube.com/watch?v=tm48faxbb_w)
 * [Od zera do startupu generującego ponad milion złotych miesięcznie – Dietly.pl](https://zaprojektujswojbiznes.pl/kategoria/zaprojektuj-swoje-zycie/)
