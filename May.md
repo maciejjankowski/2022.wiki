@@ -1,5 +1,6 @@
 worth checking:
 
+* [Experimental History](https://experimentalhistory.substack.com/p/pop-culture-has-become-an-oligopoly?s=r)
 * [mending clothes](https://www3.nhk.or.jp/nhkworld/en/ondemand/video/5003184/)
 * [The olfactive pyramid](https://www.sylvaine-delacourte.com/en-int/guide/the-olfactive-pyramid)
 * [WORLD'S GREATEST CON](https://worldsgreatestcon.fireside.fm/)
