@@ -1,5 +1,6 @@
 worth checking:
 
+* [mending clothes](https://www3.nhk.or.jp/nhkworld/en/ondemand/video/5003184/)
 * [The olfactive pyramid](https://www.sylvaine-delacourte.com/en-int/guide/the-olfactive-pyramid)
 * [WORLD'S GREATEST CON](https://worldsgreatestcon.fireside.fm/)
 * [Tutorial WatchThis - Software Jailbreak for any Kindle <= 5.14.1 - MobileRead Forums](https://www.mobileread.com/forums/showthread.php?t=346037)
