@@ -1,5 +1,6 @@
 worth checking:
 
+* [Htmx in a Nutshell](https://htmx.org/docs/#extensions)
 * [high power tools for HTML](https://htmx.org/)
 * [§
 hyperscript is an easy & approachable language designed for modern front-end web development](https://hyperscript.org/)
