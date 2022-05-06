@@ -1,5 +1,7 @@
 worth checking:
 
+* [§
+hyperscript is an easy & approachable language designed for modern front-end web development](https://hyperscript.org/)
 * [Your new, lightweight, JavaScript framework.](https://alpinejs.dev/)
 * [The unobtrusive JavaScript framework
 for server-side web applications](https://unpoly.com/)
