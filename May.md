@@ -1,5 +1,6 @@
 worth checking:
 
+* [Simple and powerful voice changer for Linux, written in GTK 3.](https://github.com/lyrebird-voice-changer/lyrebird)
 * [Topline Resumes](https://www.toplineresumes.com/)
 * [how I learned to program](https://alexcwatt.com/learning-to-program/)
 * [Resumes generated using the GitHub informations](https://github.com/resume/resume.github.com)
