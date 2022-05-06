@@ -1,5 +1,6 @@
 worth checking:
 
+* [Resumes generated using the GitHub informations](https://github.com/resume/resume.github.com)
 * [Composable HTML components in Golang](https://github.com/stevelacy/daz)
 * [Tailwind CSS vs Pico CSS](https://edofic.com/posts/2022-01-18-tailwind-vs-pico/)
 * [informative animated beutiful explanations in html/js](https://ciechanow.ski/archives/)
