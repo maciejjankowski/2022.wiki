@@ -1,5 +1,6 @@
 worth checking:
 
+* [YOU MIGHT NOT NEED JAVASCRIPT](http://youmightnotneedjs.com/)
 * [Best Raspberry Pi Projects](https://www.tomshardware.com/features/best-raspberry-pi-projects)
 * [Experimental History](https://experimentalhistory.substack.com/p/pop-culture-has-become-an-oligopoly?s=r)
 * [mending clothes](https://www3.nhk.or.jp/nhkworld/en/ondemand/video/5003184/)
