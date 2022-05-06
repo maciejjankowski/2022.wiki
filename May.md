@@ -1,5 +1,6 @@
 worth checking:
 
+* [high power tools for HTML](https://htmx.org/)
 * [§
 hyperscript is an easy & approachable language designed for modern front-end web development](https://hyperscript.org/)
 * [Your new, lightweight, JavaScript framework.](https://alpinejs.dev/)
