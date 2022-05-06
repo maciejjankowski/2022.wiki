@@ -1,5 +1,6 @@
 worth checking:
 
+* [Play with amplitude and pitch](https://learningsynths.ableton.com/en/making-changes/play-with-amplitude-and-pitch)
 * [Simple and powerful voice changer for Linux, written in GTK 3.](https://github.com/lyrebird-voice-changer/lyrebird)
 * [Topline Resumes](https://www.toplineresumes.com/)
 * [how I learned to program](https://alexcwatt.com/learning-to-program/)
