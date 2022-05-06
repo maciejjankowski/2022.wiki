@@ -1,5 +1,6 @@
 worth checking:
 
+* [Your new, lightweight, JavaScript framework.](https://alpinejs.dev/)
 * [The unobtrusive JavaScript framework
 for server-side web applications](https://unpoly.com/)
 * [YOU MIGHT NOT NEED JAVASCRIPT](http://youmightnotneedjs.com/)
