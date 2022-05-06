@@ -1,5 +1,6 @@
 worth checking:
 
+* [Tailwind CSS vs Pico CSS](https://edofic.com/posts/2022-01-18-tailwind-vs-pico/)
 * [informative animated beutiful explanations in html/js](https://ciechanow.ski/archives/)
 * [Htmx in a Nutshell](https://htmx.org/docs/#extensions)
 * [high power tools for HTML](https://htmx.org/)
