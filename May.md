@@ -1,5 +1,6 @@
 worth checking:
 
+* [When Negotiating a Price, Never Bid with a Round Number](https://hbswk.hbs.edu/item/when-negotiating-a-price-never-bid-with-a-round-number)
 * [
  jpeg explained  ](https://www.youtube.com/watch?v=0me3guauqOU)
 * [Mono no aware](https://en.wikipedia.org/wiki/Mono_no_aware)
