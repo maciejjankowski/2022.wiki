@@ -1,5 +1,6 @@
 worth checking:
 
+* [engine of joy](https://mikelevins.github.io/tags/stoicism/page/2/)
 * [When Negotiating a Price, Never Bid with a Round Number](https://hbswk.hbs.edu/item/when-negotiating-a-price-never-bid-with-a-round-number)
 * [
  jpeg explained  ](https://www.youtube.com/watch?v=0me3guauqOU)
