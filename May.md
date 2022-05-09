@@ -1,5 +1,7 @@
 worth checking:
 
+* [
+ jpeg explained  ](https://www.youtube.com/watch?v=0me3guauqOU)
 * [Mono no aware](https://en.wikipedia.org/wiki/Mono_no_aware)
 * [Play with amplitude and pitch](https://learningsynths.ableton.com/en/making-changes/play-with-amplitude-and-pitch)
 * [Simple and powerful voice changer for Linux, written in GTK 3.](https://github.com/lyrebird-voice-changer/lyrebird)
