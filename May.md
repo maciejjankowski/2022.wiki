@@ -1,5 +1,6 @@
 worth checking:
 
+* [A CEO's Guide to Emacs](https://www.fugue.co/blog/2015-11-11-guide-to-emacs.html)
 * [engine of joy](https://mikelevins.github.io/tags/stoicism/page/2/)
 * [When Negotiating a Price, Never Bid with a Round Number](https://hbswk.hbs.edu/item/when-negotiating-a-price-never-bid-with-a-round-number)
 * [
