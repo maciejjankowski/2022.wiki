@@ -1,5 +1,6 @@
 worth checking:
 
+* [We Need A Middle Class For Startups](https://neilthanedar.com/we-need-a-middle-class-for-startups/)
 * [Live Visualization Studio](https://viz.intelligence.rocks/)
 * [Channel/ofer fit instead of product market fit](https://jakobgreenfeld.com/channel-offer-fit)
 * [Remote companies](https://himalayas.app/companies)
