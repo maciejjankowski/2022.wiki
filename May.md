@@ -1,5 +1,6 @@
 worth checking:
 
+* [Live Visualization Studio](https://viz.intelligence.rocks/)
 * [Channel/ofer fit instead of product market fit](https://jakobgreenfeld.com/channel-offer-fit)
 * [Remote companies](https://himalayas.app/companies)
 * [A CEO's Guide to Emacs](https://www.fugue.co/blog/2015-11-11-guide-to-emacs.html)
