@@ -1,5 +1,6 @@
 worth checking:
 
+* [Earn $200K by fuzzing for a weekend: Part 1](https://secret.club/2022/05/11/fuzzing-solana.html)
 * [Modernizing AWK, a 45-year old language, by adding CSV support](https://benhoyt.com/writings/goawk-csv/?m)
 * [Your app,
 ‍Enterprise Ready.](https://workos.com/)
