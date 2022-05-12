@@ -1,5 +1,6 @@
 worth checking:
 
+* [Modernizing AWK, a 45-year old language, by adding CSV support](https://benhoyt.com/writings/goawk-csv/?m)
 * [Your app,
 ‍Enterprise Ready.](https://workos.com/)
 * [Swimlanes for Trello](https://www.bluecatreports.com/swimlanes/)
