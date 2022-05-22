@@ -1,5 +1,6 @@
 worth checking:
 
+* [Install and debug iPhone apps from the command line, without using Xcode ](https://github.com/unprompted/fruitstrap)
 * [How do you get in touch with VCs in SV or other serious ecosystems? | Hacker News](https://news.ycombinator.com/item?id=31350852)
 * [Sell digital
 products the
