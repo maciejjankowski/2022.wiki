@@ -1,5 +1,6 @@
 worth checking:
 
+* [shared element transitions ](https://github.com/WICG/shared-element-transitions/)
 * [Back/forward cache](https://web.dev/bfcache/)
 * [RThe balance has shifted away from SPAs ead the Tea Leaves
 SOFTWARE AND OTHER DARK ARTS, BY NOLAN LAWSON](https://nolanlawson.com/2022/05/21/the-balance-has-shifted-away-from-spas/)
