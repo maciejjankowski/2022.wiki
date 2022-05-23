@@ -1,5 +1,6 @@
 worth checking:
 
+* [collection of Navy Training Courses NAVPERS Collection](https://archive.org/details/navpers)
 * [Locality of Behaviour (LoB)](https://htmx.org/essays/locality-of-behaviour/)
 * [Adaptive cards - Getting started - JavaScript](https://docs.microsoft.com/en-us/adaptive-cards/sdk/rendering-cards/javascript/getting-started)
 * [shared element transitions ](https://github.com/WICG/shared-element-transitions/)
