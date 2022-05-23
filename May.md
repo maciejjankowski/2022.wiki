@@ -1,5 +1,6 @@
 worth checking:
 
+* [Back/forward cache](https://web.dev/bfcache/)
 * [RThe balance has shifted away from SPAs ead the Tea Leaves
 SOFTWARE AND OTHER DARK ARTS, BY NOLAN LAWSON](https://nolanlawson.com/2022/05/21/the-balance-has-shifted-away-from-spas/)
 * [Install and debug iPhone apps from the command line, without using Xcode ](https://github.com/unprompted/fruitstrap)
