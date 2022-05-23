@@ -1,5 +1,6 @@
 worth checking:
 
+* [Locality of Behaviour (LoB)](https://htmx.org/essays/locality-of-behaviour/)
 * [Adaptive cards - Getting started - JavaScript](https://docs.microsoft.com/en-us/adaptive-cards/sdk/rendering-cards/javascript/getting-started)
 * [shared element transitions ](https://github.com/WICG/shared-element-transitions/)
 * [Back/forward cache](https://web.dev/bfcache/)
