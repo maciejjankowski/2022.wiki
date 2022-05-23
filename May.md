@@ -1,5 +1,7 @@
 worth checking:
 
+* [RThe balance has shifted away from SPAs ead the Tea Leaves
+SOFTWARE AND OTHER DARK ARTS, BY NOLAN LAWSON](https://nolanlawson.com/2022/05/21/the-balance-has-shifted-away-from-spas/)
 * [Install and debug iPhone apps from the command line, without using Xcode ](https://github.com/unprompted/fruitstrap)
 * [How do you get in touch with VCs in SV or other serious ecosystems? | Hacker News](https://news.ycombinator.com/item?id=31350852)
 * [Sell digital
