@@ -1,5 +1,6 @@
 worth checking:
 
+* [THIS ELECTRIC GUITAR IS A MIDI CONTROLLER THAT TURNS YOU INTO A MUSIC WIZARD](https://www.yankodesign.com/2022/05/09/this-electric-guitar-is-a-midi-controller-that-turns-you-into-a-music-wizard/)
 * [feather wiki knowledge management system](https://feather.wiki/)
 * [collection of Navy Training Courses NAVPERS Collection](https://archive.org/details/navpers)
 * [Locality of Behaviour (LoB)](https://htmx.org/essays/locality-of-behaviour/)
