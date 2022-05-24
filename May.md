@@ -1,5 +1,6 @@
 worth checking:
 
+* [#5: Review: Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/)
 * [Irish coast sounds](https://mynoise.net/NoiseMachines/windSeaRainNoiseGenerator.php)
 * [hardcode gardening](https://www.unprepared.life/p/how-one-woman-grows-food-in-hard?s=r)
 * [Visual explanations of core machine learning concepts-EXPLAIN](https://mlu-explain.github.io/)
