@@ -1,5 +1,6 @@
 worth checking:
 
+* [hardcode gardening](https://www.unprepared.life/p/how-one-woman-grows-food-in-hard?s=r)
 * [Visual explanations of core machine learning concepts-EXPLAIN](https://mlu-explain.github.io/)
 * [THIS ELECTRIC GUITAR IS A MIDI CONTROLLER THAT TURNS YOU INTO A MUSIC WIZARD](https://www.yankodesign.com/2022/05/09/this-electric-guitar-is-a-midi-controller-that-turns-you-into-a-music-wizard/)
 * [feather wiki knowledge management system](https://feather.wiki/)
