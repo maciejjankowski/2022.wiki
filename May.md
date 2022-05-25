@@ -1,5 +1,6 @@
 worth checking:
 
+* [Stripe App Marketplace](https://marketplace.stripe.com/)
 * [Life Monitor](https://kevinkle.in/posts/2022-05-21-life_monitor/)
 * [Scrapism](https://scrapism.lav.io/)
 * [#5: Review: Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/)
