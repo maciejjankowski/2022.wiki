@@ -1,5 +1,6 @@
 worth checking:
 
+* [Nootropics](https://astralcodexten.substack.com/p/link-troof-on-nootropics?s=r)
 * [The forgotten benefits of “low tech” user interfaces](https://uxdesign.cc/the-forgotten-benefits-of-low-tech-user-interfaces-57fdbb6ac83)
 * [The Story of ARP Instruments](https://www.youtube.com/watch?v=l31RXiVSI9s)
 * [Quite a different way to make an app](https://jasonette.com/)
