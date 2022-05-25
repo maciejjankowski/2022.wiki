@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Story of ARP Instruments](https://www.youtube.com/watch?v=l31RXiVSI9s)
 * [Quite a different way to make an app](https://jasonette.com/)
 * [Stripe App Marketplace](https://marketplace.stripe.com/)
 * [Life Monitor](https://kevinkle.in/posts/2022-05-21-life_monitor/)
