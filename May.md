@@ -1,5 +1,6 @@
 worth checking:
 
+* [Learnings from 5 years of tech startup code audits](https://kenkantzer.com/learnings-from-5-years-of-tech-startup-code-audits/)
 * [Nootropics](https://astralcodexten.substack.com/p/link-troof-on-nootropics?s=r)
 * [The forgotten benefits of “low tech” user interfaces](https://uxdesign.cc/the-forgotten-benefits-of-low-tech-user-interfaces-57fdbb6ac83)
 * [The Story of ARP Instruments](https://www.youtube.com/watch?v=l31RXiVSI9s)
