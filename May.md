@@ -1,8 +1,9 @@
 worth checking:
-** [Stepper POC4 ](https://www.youtube.com/watch?v=-X5VyPOTz5s)
+
+* [Stepper POC4 ](https://www.youtube.com/watch?v=-X5VyPOTz5s)
 * [plotter from scrap dvd](https://hackaday.com/2019/04/29/build-a-plotter-using-scrap-dvd-drives/)
 * [Firefly personal finance manager](https://www.firefly-iii.org/)
- www.wowto.ai
+* www.wowto.ai
 * [Implementation of Imagen, Google's Text-to-Image Neural Network, in Pytorch](https://github.com/lucidrains/imagen-pytorch)
 * [Learnings from 5 years of tech startup code audits](https://kenkantzer.com/learnings-from-5-years-of-tech-startup-code-audits/)
 * [Nootropics](https://astralcodexten.substack.com/p/link-troof-on-nootropics?s=r)
