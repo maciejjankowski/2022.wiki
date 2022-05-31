@@ -1,5 +1,6 @@
 worth checking:
-** [plotter from scrap dvd](https://hackaday.com/2019/04/29/build-a-plotter-using-scrap-dvd-drives/)
+** [Stepper POC4 ](https://www.youtube.com/watch?v=-X5VyPOTz5s)
+* [plotter from scrap dvd](https://hackaday.com/2019/04/29/build-a-plotter-using-scrap-dvd-drives/)
 * [Firefly personal finance manager](https://www.firefly-iii.org/)
  www.wowto.ai
 * [Implementation of Imagen, Google's Text-to-Image Neural Network, in Pytorch](https://github.com/lucidrains/imagen-pytorch)
