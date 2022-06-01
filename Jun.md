@@ -1,5 +1,6 @@
 worth checking:
 
+* [soma fm](https://somafm.com/)
 * [Monado's hand tracking: hand-waving our way towards a first attempt](https://www.collabora.com/news-and-blog/blog/2022/05/31/monado-hand-tracking-hand-waving-our-way-towards-a-first-attempt/)
 
 
