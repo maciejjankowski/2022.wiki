@@ -1,5 +1,6 @@
 worth checking:
 
+* [Fixed Strokes](https://www.streamlinehq.com/elements/sketch-elements-brushes)
 * www.opensourcealternative.to
 
 * [An open source, markdown-based, self-hosted note taking webapp.](https://github.com/git-noter/gitnoter)
