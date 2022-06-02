@@ -1,5 +1,6 @@
 worth checking:
 
+* [An open source, markdown-based, self-hosted note taking webapp.](https://github.com/git-noter/gitnoter)
 * [Notkia hackable phone](https://www.hackster.io/reimunotmoe/notkia-f6e772)
 * [soma fm](https://somafm.com/)
 * [Monado's hand tracking: hand-waving our way towards a first attempt](https://www.collabora.com/news-and-blog/blog/2022/05/31/monado-hand-tracking-hand-waving-our-way-towards-a-first-attempt/)
