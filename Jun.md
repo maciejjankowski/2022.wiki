@@ -1,5 +1,7 @@
 worth checking:
 
+* www.opensourcealternative.to
+
 * [An open source, markdown-based, self-hosted note taking webapp.](https://github.com/git-noter/gitnoter)
 * [Notkia hackable phone](https://www.hackster.io/reimunotmoe/notkia-f6e772)
 * [soma fm](https://somafm.com/)
