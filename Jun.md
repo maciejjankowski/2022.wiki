@@ -1,5 +1,6 @@
 worth checking:
 
+* [A Better LoRa QWERTY Messenger](https://www.hackster.io/scottpowell69/a-better-lora-qwerty-messenger-b6e853)
 
 
 * [LoRa messenger](https://www.msglab.co/project/lo-ra-msg)
