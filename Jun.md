@@ -1,6 +1,7 @@
 worth checking:
 
-* [Racket for e-commerce](https://defn.io/2019/08/20/racket-ecommerce/)
+
+* [Interview Warmup](https://grow.google/certificates/interview-warmup/)
 * [Racket for e-commerce](https://defn.io/2019/08/20/racket-ecommerce/)
 * [brag documents](https://jvns.ca/blog/brag-documents/)
 * [Fixed Strokes](https://www.streamlinehq.com/elements/sketch-elements-brushes)
