@@ -1,5 +1,6 @@
 worth checking:
 
+* [7 Absolute Truths I Unlearned as Junior Developer](https://monicalent.com/blog/2019/06/03/absolute-truths-unlearned-as-junior-developer/)
 * [A Better LoRa QWERTY Messenger](https://www.hackster.io/scottpowell69/a-better-lora-qwerty-messenger-b6e853)
 
 
