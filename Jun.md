@@ -1,6 +1,7 @@
 worth checking:
 
-* [We help high performers position for top jobs.](https://briefcasecoach.com/)
+
+* [Ask HN: Best alternative jobs for “outdated” skills with small websites/apps? | Hacker News](https://news.ycombinator.com/item?id=31660869)
 * [We help high performers position for top jobs.](https://briefcasecoach.com/)
 * [Twitch.JS](https://twitch.js.org/)
 * [Tools for better thinking](https://untools.co/)
