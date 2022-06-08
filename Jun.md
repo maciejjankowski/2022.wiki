@@ -1,5 +1,6 @@
 worth checking:
 
+* [Wieś Horodek nad Soliną. Wyjątkowe miejsce dla fanów mrocznych krajobrazów](https://www.msn.com/pl-pl/styl-zycia/moda-i-uroda/wakacje-nad-solin%C4%85-2022-te-opuszczone-wioski-i-miejscowo%C5%9Bci-warto-odwiedzi%C4%87-podczas-urlopu/ar-AAYbJft?ocid=entnewsntp&cvid=9379f07938c24bc2bfd4a3817b7e1576)
 * [The Deepfake Offensive Toolkit](https://github.com/sensity-ai/dot)
 * [online web-baed rhythm game - What is Bemuse?](https://bemuse.ninja/)
 * [What is a programmable programming language?](https://hiphish.github.io/blog/2019/06/22/what-is-a-programmable-programming-language/)
