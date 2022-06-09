@@ -1,5 +1,6 @@
 worth checking:
 
+
 * [Simple Sabotage Field Manual by United States. Office of Strategic Services](https://www.gutenberg.org/ebooks/26184)
 * hexwords.netlify.app
 * [Ask HN: Best alternative jobs for “outdated” skills with small websites/apps? | Hacker News](https://news.ycombinator.com/item?id=31660869)
