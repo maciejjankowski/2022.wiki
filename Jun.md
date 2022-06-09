@@ -1,5 +1,6 @@
 worth checking:
 
+* [Researchers Achieve ‘Absurdly Fast’ Algorithm for Network Flow](https://www.quantamagazine.org/researchers-achieve-absurdly-fast-algorithm-for-network-flow-20220608/)
 
 
 * [Simple forum software for building great communities.](https://github.com/flarum/flarum)
