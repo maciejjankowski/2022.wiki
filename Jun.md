@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to Do a Handstand: Get Your First Handstand in 30 Days](https://www.nerdfitness.com/blog/a-beginners-guide-to-handstands/)
 * [The Hustle Daily Show](https://link.chtbl.com/qiD92YA8)
 * [Researchers Achieve ‘Absurdly Fast’ Algorithm for Network Flow](https://www.quantamagazine.org/researchers-achieve-absurdly-fast-algorithm-for-network-flow-20220608/)
 
