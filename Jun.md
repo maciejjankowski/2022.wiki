@@ -1,5 +1,6 @@
 worth checking:
 
+* [My Side Project Rocks!](https://mysideproject.rocks/)
 * [Human Attention has become a Marxist commodity](https://mebassett.info/human-attention-commodity)
 * [Found: the ‘how to draw’ books Pablo Picasso created for his daughter](https://www.theguardian.com/artanddesign/2022/jun/11/found-the-how-to-draw-books-pablo-picasso-created-for-his-daughter)
 * [How to Do a Handstand: Get Your First Handstand in 30 Days](https://www.nerdfitness.com/blog/a-beginners-guide-to-handstands/)
