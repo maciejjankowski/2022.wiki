@@ -1,5 +1,6 @@
 worth checking:
 
+* [JS engine - MICROVIUM IS VERY SMALL](https://coder-mike.com/blog/2022/06/11/microvium-is-very-small/)
 * www.copywritingprompts.com
 * [How to create a dashboard in Python with Jupyter Notebook?](https://mljar.com/blog/dashboard-python-jupyter-notebook/)
 * [My Side Project Rocks!](https://mysideproject.rocks/)
