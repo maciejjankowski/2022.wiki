@@ -1,5 +1,6 @@
 worth checking:
 
+* www.copywritingprompts.com
 * [How to create a dashboard in Python with Jupyter Notebook?](https://mljar.com/blog/dashboard-python-jupyter-notebook/)
 * [My Side Project Rocks!](https://mysideproject.rocks/)
 * [Human Attention has become a Marxist commodity](https://mebassett.info/human-attention-commodity)
