@@ -1,5 +1,6 @@
 worth checking:
 
+* [traktor controller](https://hackaday.com/2018/04/21/tracktorino-shields-you-from-poor-interfaces/)
 * [Luck Surface Area: How to Get Lucky In Life](https://fronterablog.com/luck-surface-area/)
 * [JS engine - MICROVIUM IS VERY SMALL](https://coder-mike.com/blog/2022/06/11/microvium-is-very-small/)
 * www.copywritingprompts.com
