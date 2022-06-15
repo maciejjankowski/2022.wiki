@@ -1,5 +1,6 @@
 worth checking:
 
+* [Thank HN: Five months ago, I was feeling like a loser, now I am opposite | Hacker News](https://news.ycombinator.com/item?id=31732048)
 * [LMN-3: PUTTING THE ‘OP’ IN OPEN SOURCE SYNTHESIZERS](https://hackaday.com/2022/06/14/lmn-3-putting-the-op-in-open-source-synthesizers/)
 * [traktor controller](https://hackaday.com/2018/04/21/tracktorino-shields-you-from-poor-interfaces/)
 * [Luck Surface Area: How to Get Lucky In Life](https://fronterablog.com/luck-surface-area/)
