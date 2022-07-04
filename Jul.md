@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Which book would you pick to re-read for the rest of your life? | Hacker News](https://news.ycombinator.com/item?id=31968169)
 * [The Feynman Technique 2.0: How to Take Your Learning to the Next Level](https://themindcollection.com/the-feynman-technique/)
 * [Steelmanning: How to Discover the Truth by Helping Your Opponent](https://themindcollection.com/steelmanning-how-to-discover-the-truth-by-helping-your-opponent/)
 
