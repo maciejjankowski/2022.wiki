@@ -1,5 +1,6 @@
 worth checking:
 
+* [how to know everything](https://markgreville.ie/2022/06/22/book-summary-how-to-know-everything-by-elke-wiss/)
 * [high intensity training ](https://statmodeling.stat.columbia.edu/2022/06/23/high-intensity-exercise-some-new-news/)
 * [Layover or nonstop? UCLA Health research says unique pattern of connectivity lets highly creative people’s brains take road less traveled to their destination](https://www.uclahealth.org/news/CreativeBrain2022)
 * [3 tribes of programming](https://josephg.com/blog/3-tribes/)
