@@ -1,5 +1,6 @@
 worth checking:
 
+* [An automated system for learning complex skills](https://github.com/trane-project/trane)
 * [Export your OneNote note collection to plain text](https://github.com/alopezrivera/owo)
 * [delayed messages iphone - A New Calendar](http://caleb.software/posts/ios-delayed-messages.html)
 * [Ask HN: Which book would you pick to re-read for the rest of your life? | Hacker News](https://news.ycombinator.com/item?id=31968169)
