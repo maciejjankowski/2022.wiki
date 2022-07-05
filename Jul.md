@@ -1,5 +1,6 @@
 worth checking:
 
+* [how normal AI](https://www.hownormalami.eu/)
 * [An automated system for learning complex skills](https://github.com/trane-project/trane)
 * [Export your OneNote note collection to plain text](https://github.com/alopezrivera/owo)
 * [delayed messages iphone - A New Calendar](http://caleb.software/posts/ios-delayed-messages.html)
