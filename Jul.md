@@ -1,5 +1,6 @@
 worth checking:
 
+* [Export your OneNote note collection to plain text](https://github.com/alopezrivera/owo)
 * [delayed messages iphone - A New Calendar](http://caleb.software/posts/ios-delayed-messages.html)
 * [Ask HN: Which book would you pick to re-read for the rest of your life? | Hacker News](https://news.ycombinator.com/item?id=31968169)
 * [The Feynman Technique 2.0: How to Take Your Learning to the Next Level](https://themindcollection.com/the-feynman-technique/)
