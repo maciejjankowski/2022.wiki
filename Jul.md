@@ -1,5 +1,6 @@
 worth checking:
 
+* [3 tribes of programming](https://josephg.com/blog/3-tribes/)
 * [how normal AI](https://www.hownormalami.eu/)
 * [An automated system for learning complex skills](https://github.com/trane-project/trane)
 * [Export your OneNote note collection to plain text](https://github.com/alopezrivera/owo)
