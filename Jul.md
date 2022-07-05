@@ -1,5 +1,6 @@
 worth checking:
 
+* [Layover or nonstop? UCLA Health research says unique pattern of connectivity lets highly creative people’s brains take road less traveled to their destination](https://www.uclahealth.org/news/CreativeBrain2022)
 * [3 tribes of programming](https://josephg.com/blog/3-tribes/)
 * [how normal AI](https://www.hownormalami.eu/)
 * [An automated system for learning complex skills](https://github.com/trane-project/trane)
