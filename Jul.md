@@ -1,5 +1,6 @@
 worth checking:
 
+* [Astrofox is a motion graphics program that lets you turn audio into amazing videos.](https://github.com/astrofox-io/astrofox)
 * [macintoshpi](https://github.com/jaromaz/MacintoshPi)
 * [how to know everything](https://markgreville.ie/2022/06/22/book-summary-how-to-know-everything-by-elke-wiss/)
 * [high intensity training ](https://statmodeling.stat.columbia.edu/2022/06/23/high-intensity-exercise-some-new-news/)
