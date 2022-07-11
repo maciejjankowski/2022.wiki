@@ -1,5 +1,6 @@
 worth checking:
 
+* [Project Naptha automatically applies state-of-the-art computer vision algorithms on every image you see while browsing the web. The result is a seamless and intuitive experience, where you can highlight as well as copy and paste and even edit and translate the text formerly trapped within an image.](https://projectnaptha.com/)
 * [Turn audio into amazing videos](https://astrofox.io/)
 * [Ask HN: What's is your go to toolset for simple front end development? | Hacker News](https://news.ycombinator.com/item?id=32011439)
 * [Why Walking on Legos Hurts More Than Walking on Fire or Ice](https://www.smithsonianmag.com/science-nature/why-walking-legos-hurts-more-walking-fire-or-ice-180970784/)
