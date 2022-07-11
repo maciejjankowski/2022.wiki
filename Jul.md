@@ -1,5 +1,6 @@
 worth checking:
 
+* [Water integrator computer](https://en.wikipedia.org/wiki/Water_integrator)
 * [Esential hardware tools](https://www.youtube.com/watch?v=xI3mB0x24x0)
 * [Project Naptha automatically applies state-of-the-art computer vision algorithms on every image you see while browsing the web. The result is a seamless and intuitive experience, where you can highlight as well as copy and paste and even edit and translate the text formerly trapped within an image.](https://projectnaptha.com/)
 * [Turn audio into amazing videos](https://astrofox.io/)
