@@ -1,5 +1,7 @@
 worth checking:
 
+* [
+A simple way to break a bad habit | Judson Brewer](https://www.youtube.com/watch?v=-moW9jvvMr4&list=PL79A8suCuHLCNk_WNP9EuKROeWg5QwPOP)
 * [Dharma Talk and Meditation Podcast](https://www.againstthestream.com/dharma-talk-and-meditation-podcast)
 * [12 Books That Changed How I Hear Music - The Honest Broker](https://tedgioia.substack.com/p/12-books-that-changed-how-i-heard)
 * [Water integrator computer](https://en.wikipedia.org/wiki/Water_integrator)
