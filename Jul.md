@@ -1,5 +1,6 @@
 worth checking:
 
+* [Dharma Talk and Meditation Podcast](https://www.againstthestream.com/dharma-talk-and-meditation-podcast)
 * [12 Books That Changed How I Hear Music - The Honest Broker](https://tedgioia.substack.com/p/12-books-that-changed-how-i-heard)
 * [Water integrator computer](https://en.wikipedia.org/wiki/Water_integrator)
 * [Esential hardware tools](https://www.youtube.com/watch?v=xI3mB0x24x0)
