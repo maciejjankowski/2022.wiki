@@ -1,5 +1,6 @@
 worth checking:
 
+* [meditation for corporations](https://www.guernicamag.com/carolyn-chen-buddhism-has-found-a-new-institutional-home-in-the-west-the-corporation/)
 * [comparison of OCR Tools](https://source.opennews.org/articles/so-many-ocr-options/)
 * [
 A simple way to break a bad habit | Judson Brewer](https://www.youtube.com/watch?v=-moW9jvvMr4&list=PL79A8suCuHLCNk_WNP9EuKROeWg5QwPOP)
