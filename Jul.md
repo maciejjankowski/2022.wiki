@@ -1,5 +1,6 @@
 worth checking:
 
+* [Pointer Pointer](https://pointerpointer.com/)
 * [Functional programming is finally going mainstream](https://github.com/readme/featured/functional-programming)
 * [meditation for corporations](https://www.guernicamag.com/carolyn-chen-buddhism-has-found-a-new-institutional-home-in-the-west-the-corporation/)
 * [comparison of OCR Tools](https://source.opennews.org/articles/so-many-ocr-options/)
