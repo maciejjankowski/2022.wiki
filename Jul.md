@@ -1,5 +1,6 @@
 worth checking:
 
+* [Lisp in 99 lines of C and how to write one yourself](https://github.com/Robert-van-Engelen/tinylisp)
 
 * [#blog - *From idea to paying customer*](https://www.linen.dev/s/linen-community/t/545988/from-idea-to-paying-customers)
 * [OVERWHELMED BY ODD INPUTS: THE CONTEST WINNERS AND MORE](https://hackaday.com/2022/07/13/overwhelmed-by-odd-inputs-the-contest-winners-and-more/)
