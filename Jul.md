@@ -1,5 +1,6 @@
 worth checking:
 
+* [Scorched Earth](http://www.whicken.com/scorch/)
 * [Lisp in 99 lines of C and how to write one yourself](https://github.com/Robert-van-Engelen/tinylisp)
 
 * [#blog - *From idea to paying customer*](https://www.linen.dev/s/linen-community/t/545988/from-idea-to-paying-customers)
