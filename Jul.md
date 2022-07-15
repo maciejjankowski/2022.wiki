@@ -1,5 +1,6 @@
 worth checking:
-* [OVERWHELMED BY ODD INPUTS: THE CONTEST WINNERS AND MORE](https://hackaday.com/2022/07/13/overwhelmed-by-odd-inputs-the-contest-winners-and-more/)
+** [#blog - *From idea to paying customer*](https://www.linen.dev/s/linen-community/t/545988/from-idea-to-paying-customers)
+ [OVERWHELMED BY ODD INPUTS: THE CONTEST WINNERS AND MORE](https://hackaday.com/2022/07/13/overwhelmed-by-odd-inputs-the-contest-winners-and-more/)
 * [Pointer Pointer](https://pointerpointer.com/)
 * [Functional programming is finally going mainstream](https://github.com/readme/featured/functional-programming)
 * [meditation for corporations](https://www.guernicamag.com/carolyn-chen-buddhism-has-found-a-new-institutional-home-in-the-west-the-corporation/)
