@@ -1,5 +1,6 @@
 worth checking:
 
+* [Longevity study Blue Zones](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6125071/)
 * [Ask HN: What can you realistically manufacture in your garage? | Hacker News](https://news.ycombinator.com/item?id=32141962)
 * [Mostly printed CNC](https://shop.v1engineering.com/)
 * [Scorched Earth](http://www.whicken.com/scorch/)
