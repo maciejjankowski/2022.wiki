@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What can you realistically manufacture in your garage? | Hacker News](https://news.ycombinator.com/item?id=32141962)
 * [Mostly printed CNC](https://shop.v1engineering.com/)
 * [Scorched Earth](http://www.whicken.com/scorch/)
 * [Lisp in 99 lines of C and how to write one yourself](https://github.com/Robert-van-Engelen/tinylisp)
