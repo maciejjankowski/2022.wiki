@@ -1,5 +1,6 @@
 worth checking:
 
+* [Master programming by recreating your favorite technologies from scratch.](https://github.com/codecrafters-io/build-your-own-x)
 * [A complete Midi-based framework for automatic backing tracks generation.](https://github.com/jjazzboss/JJazzLab-X)
 * [Longevity study Blue Zones](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6125071/)
 * [Ask HN: What can you realistically manufacture in your garage? | Hacker News](https://news.ycombinator.com/item?id=32141962)
