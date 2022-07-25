@@ -1,5 +1,6 @@
 worth checking:
 
+* [does past still exist?](http://backreaction.blogspot.com/2022/07/does-past-still-exist.html)
 * [Browse FREE Ebooks](https://standardebooks.org/ebooks)
 * [Hexaflexagon Series](https://www.youtube.com/watch?v=VIVIegSt81k&list=PLaNzoFtkQ7rbt5ac9qdi76iNKuqZWQkB3)
 * [Top 10 web hacking techniques of 2021](https://portswigger.net/research/top-10-web-hacking-techniques-of-2021)
