@@ -1,5 +1,6 @@
 worth checking:
 
+* [Browse FREE Ebooks](https://standardebooks.org/ebooks)
 * [Hexaflexagon Series](https://www.youtube.com/watch?v=VIVIegSt81k&list=PLaNzoFtkQ7rbt5ac9qdi76iNKuqZWQkB3)
 * [Top 10 web hacking techniques of 2021](https://portswigger.net/research/top-10-web-hacking-techniques-of-2021)
 * [How Much Money Do Indie Hackers Products Make?](https://scrapingfish.com/blog/indie-hackers-revenue)
