@@ -1,5 +1,6 @@
 worth checking:
 
+* [STM32 Emulator for 3d printers](https://github.com/nviennot/stm32-emulator)
 * [The Easiest
 Behavioural Email Tool](https://www.useplunk.com/)
 * [La Melonne a-visit-to-emmaus](https://lamelonne.substack.com/p/a-visit-to-emmaus)
