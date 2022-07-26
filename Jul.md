@@ -1,5 +1,6 @@
 worth checking:
 
+* https://nadia.xyz
 * [Becoming a Full-Time Creator as a Software Engineer: Controversial Advice](https://blog.pragmaticengineer.com/how-to-become-a-full-time-creator/)
 * https://weekly-geekly.imtqy.com
 * [orbital how they control stuff](https://www.youtube.com/watch?v=avO75HITKTE)
