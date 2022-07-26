@@ -1,5 +1,6 @@
 worth checking:
 
+* [La Melonne a-visit-to-emmaus](https://lamelonne.substack.com/p/a-visit-to-emmaus)
 * https://nadia.xyz
 * [Becoming a Full-Time Creator as a Software Engineer: Controversial Advice](https://blog.pragmaticengineer.com/how-to-become-a-full-time-creator/)
 * https://weekly-geekly.imtqy.com
