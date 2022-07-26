@@ -1,5 +1,5 @@
 worth checking:
-
+* [AUTOMATED HOTEND SWAPPING FOR LESS WASTEFUL MULTICOLOR PRINTING](https://hackaday.com/2022/07/24/automated-hotend-swapping-for-less-wasteful-multicolor-printing/) [[3d printing]] [[3d]]
 * [STM32 Emulator for 3d printers](https://github.com/nviennot/stm32-emulator)
 * [The Easiest
 Behavioural Email Tool](https://www.useplunk.com/)
