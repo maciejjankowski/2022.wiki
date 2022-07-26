@@ -1,5 +1,6 @@
 worth checking:
 
+* https://weekly-geekly.imtqy.com
 * [orbital how they control stuff](https://www.youtube.com/watch?v=avO75HITKTE)
 * [does past still exist?](http://backreaction.blogspot.com/2022/07/does-past-still-exist.html)
 * [Browse FREE Ebooks](https://standardebooks.org/ebooks)
