@@ -1,6 +1,6 @@
 worth checking:
-** [Making PCBs with 3D printed stencil and UV paint](https://hackaday.io/project/186467-making-pcbs-with-3d-printed-stencil-and-uv-paint)
- [AUTOMATED HOTEND SWAPPING FOR LESS WASTEFUL MULTICOLOR PRINTING](https://hackaday.com/2022/07/24/automated-hotend-swapping-for-less-wasteful-multicolor-printing/) [[3d printing]] [[3d]]
+* [Making PCBs with 3D printed stencil and UV paint](https://hackaday.io/project/186467-making-pcbs-with-3d-printed-stencil-and-uv-paint)
+* [AUTOMATED HOTEND SWAPPING FOR LESS WASTEFUL MULTICOLOR PRINTING](https://hackaday.com/2022/07/24/automated-hotend-swapping-for-less-wasteful-multicolor-printing/) [[3d printing]] [[3d]]
 * [STM32 Emulator for 3d printers](https://github.com/nviennot/stm32-emulator)
 * [The Easiest
 Behavioural Email Tool](https://www.useplunk.com/)
