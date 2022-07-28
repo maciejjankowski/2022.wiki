@@ -1,5 +1,6 @@
 worth checking:
 
+* [Making podcasts from Project Gutenberg e-books](https://www.charlieharrington.com/flow-and-creative-computing/)
 * [Want to start hacking? Here's how to quickly dive in](https://about.gitlab.com/blog/2022/07/27/cracking-our-bug-bounty-top-10/) [[hacking]] [[security]]
 * https://forum.audiob.us/discussion/36556/any-apps-like-ndlr
 * https://forum.audiob.us/discussion/35160/is-there-an-ios-sequencer-app-that-comes-close-to-what-ndlr-does
