@@ -1,5 +1,6 @@
 worth checking:
 
+* [Want to start hacking? Here's how to quickly dive in](https://about.gitlab.com/blog/2022/07/27/cracking-our-bug-bounty-top-10/) [[hacking]] [[security]]
 * https://forum.audiob.us/discussion/36556/any-apps-like-ndlr
 * https://forum.audiob.us/discussion/35160/is-there-an-ios-sequencer-app-that-comes-close-to-what-ndlr-does
 * https://gearspace.com/board/electronic-music-instruments-and-electronic-music-production/1307983-software-alternatives-ndlr.html
