@@ -1,5 +1,6 @@
 worth checking:
 
+* [?](notes.ghed.in)
 
 
 * [Warp, a Python based music-theory aware MIDI sequencer](https://news.ycombinator.com/item?id=24090959) [[music]]
