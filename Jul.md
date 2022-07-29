@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to create an online course: The insanely complete guide](https://schoolmaker.com/course-creation-guide)
 * [?](notes.ghed.in)
 
 
