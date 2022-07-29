@@ -1,5 +1,6 @@
 worth checking:
 
+* [Seven megatrends that will shape the next 20 years](https://www.csiro.au/en/news/news-releases/2022/seven-megatrends-that-will-shape-the-next-20-years)
 * [How to create an online course: The insanely complete guide](https://schoolmaker.com/course-creation-guide)
 * [?](notes.ghed.in)
 
