@@ -1,5 +1,6 @@
 worth checking:
 
+* [My newsletter is making $2k per month with 7k subscribers – AMA | Hacker News](https://news.ycombinator.com/item?id=32265223)
 * [Applying the hacker / engineering mindset to Spirituality | Hacker News](https://news.ycombinator.com/item?id=32273711)
 * [Seven megatrends that will shape the next 20 years](https://www.csiro.au/en/news/news-releases/2022/seven-megatrends-that-will-shape-the-next-20-years)
 * [How to create an online course: The insanely complete guide](https://schoolmaker.com/course-creation-guide)
