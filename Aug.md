@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What is a sustainable methodology for taking notes of your learning? | Hacker News](https://news.ycombinator.com/item?id=32211734)
 * [Ask HN: Which book would you pick to re-read for the rest of your life? | Hacker News](https://news.ycombinator.com/item?id=31968169)
 * [Ask HN: AI-Generated Music? | Hacker News](https://news.ycombinator.com/item?id=31968456)
 * [A daily curated list of jobs that allow working from anywhere.](https://github.com/Nithur-M/work-from-anywhere)
