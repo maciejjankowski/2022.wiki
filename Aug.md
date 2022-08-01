@@ -1,5 +1,6 @@
 worth checking:
 
+* [ADDING PERLIN NOISE TO 3D PRINTED PARTS, WITH PYTHON](https://hackaday.com/2022/07/31/adding-perlin-noise-to-3d-printed-parts-with-python/)
 null
 * [How to do dopamine detox the right way](https://www.deprocrastination.co/blog/how-to-do-dopamine-detox-the-right-way)
 * [
