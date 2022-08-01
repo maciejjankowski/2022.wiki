@@ -1,5 +1,6 @@
 worth checking:
 
+null
 * [How to do dopamine detox the right way](https://www.deprocrastination.co/blog/how-to-do-dopamine-detox-the-right-way)
 * [
 The Operating System of You ](https://www.youtube.com/watch?v=D-Sj6jo4o1I)
