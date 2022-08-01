@@ -1,5 +1,6 @@
 worth checking:
 
+* [A daily curated list of jobs that allow working from anywhere.](https://github.com/Nithur-M/work-from-anywhere)
 * [ten-things-to-do-after-installing-freebsd](https://bastillebsd.org/blog/2022/07/14/ten-things-to-do-after-installing-freebsd/)
 
 
