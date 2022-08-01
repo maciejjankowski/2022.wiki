@@ -1,10 +1,8 @@
 worth checking:
 
 * [ADDING PERLIN NOISE TO 3D PRINTED PARTS, WITH PYTHON](https://hackaday.com/2022/07/31/adding-perlin-noise-to-3d-printed-parts-with-python/)
-null
 * [How to do dopamine detox the right way](https://www.deprocrastination.co/blog/how-to-do-dopamine-detox-the-right-way)
-* [
-The Operating System of You ](https://www.youtube.com/watch?v=D-Sj6jo4o1I)
+* [The Operating System of You ](https://www.youtube.com/watch?v=D-Sj6jo4o1I)
 * [Ask HN: Can I see your cheatsheet? | Hacker News](https://news.ycombinator.com/item?id=31928736)
 * [Ask HN: What is a sustainable methodology for taking notes of your learning? | Hacker News](https://news.ycombinator.com/item?id=32211734)
 * [Ask HN: Which book would you pick to re-read for the rest of your life? | Hacker News](https://news.ycombinator.com/item?id=31968169)
