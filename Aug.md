@@ -1,5 +1,7 @@
 worth checking:
 
+* [
+The Operating System of You ](https://www.youtube.com/watch?v=D-Sj6jo4o1I)
 * [Ask HN: Can I see your cheatsheet? | Hacker News](https://news.ycombinator.com/item?id=31928736)
 * [Ask HN: What is a sustainable methodology for taking notes of your learning? | Hacker News](https://news.ycombinator.com/item?id=32211734)
 * [Ask HN: Which book would you pick to re-read for the rest of your life? | Hacker News](https://news.ycombinator.com/item?id=31968169)
