@@ -1,5 +1,6 @@
 worth checking:
 
+* [ten-things-to-do-after-installing-freebsd](https://bastillebsd.org/blog/2022/07/14/ten-things-to-do-after-installing-freebsd/)
 
 
 ### [[Home]] || [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
