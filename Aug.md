@@ -1,5 +1,6 @@
 worth checking:
 
+* [Daisy-chaining-multiple-electronic-shelf-labels.](https://rbaron.net/blog/2022/07/29/Daisy-chaining-multiple-electronic-shelf-labels.html)
 * [How I regained concentration and focus](https://www.innoq.com/en/blog/wie-ich-meine-konzentration-wiederfand/)
 * [The Optimal iPhone Settings and Best Apps for Productivity, Focus, and Health](https://betterhumans.pub/how-to-set-up-your-iphone-for-productivity-focus-and-your-own-longevity-bb27a68cc3d8)
 * [tiny shell for Pico, with Vi and C compiler](https://github.com/lurk101/pshell)
