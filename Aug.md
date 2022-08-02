@@ -1,5 +1,6 @@
 worth checking:
 
+* [How I regained concentration and focus](https://www.innoq.com/en/blog/wie-ich-meine-konzentration-wiederfand/)
 * [The Optimal iPhone Settings and Best Apps for Productivity, Focus, and Health](https://betterhumans.pub/how-to-set-up-your-iphone-for-productivity-focus-and-your-own-longevity-bb27a68cc3d8)
 * [tiny shell for Pico, with Vi and C compiler](https://github.com/lurk101/pshell)
 * [ADDING PERLIN NOISE TO 3D PRINTED PARTS, WITH PYTHON](https://hackaday.com/2022/07/31/adding-perlin-noise-to-3d-printed-parts-with-python/)
