@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Meal Planning App? | Hacker News](https://news.ycombinator.com/item?id=32316604)
 * [Tiny. Private. Personal. Introducing the PiBox](https://pibox.io/)
 * [Coding as a greybeard | Hacker News](https://news.ycombinator.com/item?id=32317441)
 * [Daisy-chaining-multiple-electronic-shelf-labels.](https://rbaron.net/blog/2022/07/29/Daisy-chaining-multiple-electronic-shelf-labels.html)
