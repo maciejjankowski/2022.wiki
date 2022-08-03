@@ -1,5 +1,6 @@
 worth checking:
 
+* [3d-Printer firmware](https://www.klipper3d.org/)
 * [Ask HN: Meal Planning App? | Hacker News](https://news.ycombinator.com/item?id=32316604)
 * [Tiny. Private. Personal. Introducing the PiBox](https://pibox.io/)
 * [Coding as a greybeard | Hacker News](https://news.ycombinator.com/item?id=32317441)
