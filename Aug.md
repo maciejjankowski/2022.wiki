@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to add multitasking to Arduino?](https://blog.arduino.cc/2022/08/02/introducing-multitasking-to-arduino/)
 * [3d-Printer firmware](https://www.klipper3d.org/)
 * [Ask HN: Meal Planning App? | Hacker News](https://news.ycombinator.com/item?id=32316604)
 * [Tiny. Private. Personal. Introducing the PiBox](https://pibox.io/)
