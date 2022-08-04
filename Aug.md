@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What skills have given you a 10x return? | Hacker News](https://news.ycombinator.com/item?id=32339219)
 * [Unhook - Remove YouTube Recommended Videos](https://microsoftedge.microsoft.com/addons/detail/unhook-remove-youtube-r/hebpjnnclppdnfghdnmhgdljmjpfhggk)
 * [How to add multitasking to Arduino?](https://blog.arduino.cc/2022/08/02/introducing-multitasking-to-arduino/)
 * [3d-Printer firmware](https://www.klipper3d.org/)
