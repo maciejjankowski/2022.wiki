@@ -1,5 +1,6 @@
 worth checking:
 
+* [Isolate vocals, drums, bass, and other instrumental stems from any song](https://github.com/stemrollerapp/stemroller)
 * [accurate, fast, and easy-to-use extraction suite](https://unblob.org/)
 * [Ask HN: Where should I move to meet interesting tech people? | Hacker News](https://news.ycombinator.com/item?id=32377084)
 * [how-to-stop-being-terminally-online](https://nights.bearblog.dev/how-to-stop-being-terminally-online/)
