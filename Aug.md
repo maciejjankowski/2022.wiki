@@ -1,5 +1,6 @@
 worth checking:
 
+* [how-kells-came-to-be](https://kellsgame.com/how-kells-came-to-be/)
 * [Making quieter technology](https://nicolasbouliane.com/blog/silence)
 * [3D Printed Bluetooth Headphones](https://homebrewheadphones.com/3d-printed-bluetooth-headphones/)
 * [GNU datamash](https://www.gnu.org/software/datamash/)
