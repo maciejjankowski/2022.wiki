@@ -1,5 +1,6 @@
 worth checking:
 
+* [Midjourney](https://www.midjourney.com/home/?callbackUrl=https%3A%2F%2Fwww.midjourney.com%2Faccount%2F%3FcallbackUrl%3D%252Fpub%252Ffeed%252F%253FcallbackUrl%253D%25252Fapp%25252F) [[ai]]
 * [bigscience
 /
 bloom 
