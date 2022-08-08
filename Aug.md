@@ -1,5 +1,6 @@
 worth checking:
 
+* [Electronics are built with death dates. Let’s not keep them a secret.](https://www.washingtonpost.com/technology/2022/08/02/why-gadgets-die/)
 * [How to pick a starter project that'll make someone quit](https://amir.rachum.com/blog/2022/08/07/starter-project/)
 * [Isolate vocals, drums, bass, and other instrumental stems from any song](https://github.com/stemrollerapp/stemroller)
 * [accurate, fast, and easy-to-use extraction suite](https://unblob.org/)
