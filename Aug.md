@@ -1,5 +1,6 @@
 worth checking:
 
+* [Arbitrary Style Transfer in the Browser](https://reiinakano.com/arbitrary-image-stylization-tfjs/)
 * [Neural style transfer](https://www.tensorflow.org/tutorials/generative/style_transfer)
 * [Style transfer online](https://anytools.pro/en/img/editor/styling)
 * [Photo to Painting with Neural Style Transfer Online & Free | Makeoptim](https://style-transfer.makeoptim.com/)
