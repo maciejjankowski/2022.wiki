@@ -1,5 +1,7 @@
 worth checking:
 
+* [TensorFire](https://tenso.rs/#wat)
+ [[AI]]
 * [Arbitrary Style Transfer in the Browser](https://reiinakano.com/arbitrary-image-stylization-tfjs/)
 * [Neural style transfer](https://www.tensorflow.org/tutorials/generative/style_transfer)
 * [Style transfer online](https://anytools.pro/en/img/editor/styling)
