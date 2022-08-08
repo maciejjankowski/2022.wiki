@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Where should I move to meet interesting tech people? | Hacker News](https://news.ycombinator.com/item?id=32377084)
 * [how-to-stop-being-terminally-online](https://nights.bearblog.dev/how-to-stop-being-terminally-online/)
 * [HOW TO VISUALIZE SOUNDS](http://earbirding.com/blog/specs)
 * [Charles Petzold](https://www.charlespetzold.com/blog/2022/08/Code-2nd-Edition-Now-Available.html)
