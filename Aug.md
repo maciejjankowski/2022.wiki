@@ -1,5 +1,6 @@
 worth checking:
 
+* [PZ1 6502 laptop](https://hackaday.io/project/171471-pz1-6502-laptop)
 * [I built a violin with a reverb tank inside of it](https://www.youtube.com/watch?v=eD9x-gUxaac&t=1s)
 * [how-kells-came-to-be](https://kellsgame.com/how-kells-came-to-be/)
 * [Making quieter technology](https://nicolasbouliane.com/blog/silence)
