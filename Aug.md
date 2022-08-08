@@ -1,5 +1,6 @@
 worth checking:
 
+* [I built a violin with a reverb tank inside of it](https://www.youtube.com/watch?v=eD9x-gUxaac&t=1s)
 * [how-kells-came-to-be](https://kellsgame.com/how-kells-came-to-be/)
 * [Making quieter technology](https://nicolasbouliane.com/blog/silence)
 * [3D Printed Bluetooth Headphones](https://homebrewheadphones.com/3d-printed-bluetooth-headphones/)
