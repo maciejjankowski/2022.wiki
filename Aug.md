@@ -1,5 +1,6 @@
 worth checking:
 
+* [Style transfer online](https://anytools.pro/en/img/editor/styling)
 * [Photo to Painting with Neural Style Transfer Online & Free | Makeoptim](https://style-transfer.makeoptim.com/)
 * [Ask HN: What skills have given you a 10x return? | Hacker News](https://news.ycombinator.com/item?id=32339219)
 * [Unhook - Remove YouTube Recommended Videos](https://microsoftedge.microsoft.com/addons/detail/unhook-remove-youtube-r/hebpjnnclppdnfghdnmhgdljmjpfhggk)
