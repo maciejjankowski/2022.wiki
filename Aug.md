@@ -1,5 +1,6 @@
 worth checking:
 
+* [Charles Petzold](https://www.charlespetzold.com/blog/2022/08/Code-2nd-Edition-Now-Available.html)
 * [deep learning toolkit for Text-to-Speech, battle-tested in research and production](https://github.com/coqui-ai/TTS)
 * [Futuristic tank game. Pure JavaScript with ThreeJS. Open Source](https://github.com/brianrisk/SYNTHBLAST)
 * [Midjourney](https://www.midjourney.com/home/?callbackUrl=https%3A%2F%2Fwww.midjourney.com%2Faccount%2F%3FcallbackUrl%3D%252Fpub%252Ffeed%252F%253FcallbackUrl%253D%25252Fapp%25252F) [[ai]]
