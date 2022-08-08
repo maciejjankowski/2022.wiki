@@ -1,5 +1,6 @@
 worth checking:
 
+* [3D Printed Bluetooth Headphones](https://homebrewheadphones.com/3d-printed-bluetooth-headphones/)
 * [GNU datamash](https://www.gnu.org/software/datamash/)
 * [Electronics are built with death dates. Let’s not keep them a secret.](https://www.washingtonpost.com/technology/2022/08/02/why-gadgets-die/)
 * [How to pick a starter project that'll make someone quit](https://amir.rachum.com/blog/2022/08/07/starter-project/)
