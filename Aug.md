@@ -1,5 +1,6 @@
 worth checking:
 
+* [HOW TO VISUALIZE SOUNDS](http://earbirding.com/blog/specs)
 * [Charles Petzold](https://www.charlespetzold.com/blog/2022/08/Code-2nd-Edition-Now-Available.html)
 * [deep learning toolkit for Text-to-Speech, battle-tested in research and production](https://github.com/coqui-ai/TTS)
 * [Futuristic tank game. Pure JavaScript with ThreeJS. Open Source](https://github.com/brianrisk/SYNTHBLAST)
