@@ -1,5 +1,9 @@
 worth checking:
 
+* [bigscience
+/
+bloom 
+model text generation](https://huggingface.co/bigscience/bloom/tree/main) [[AI]]
 * [TensorFire](https://tenso.rs/#wat)
  [[AI]]
 * [Arbitrary Style Transfer in the Browser](https://reiinakano.com/arbitrary-image-stylization-tfjs/)
