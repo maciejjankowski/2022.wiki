@@ -1,5 +1,6 @@
 worth checking:
 
+* [Neural style transfer](https://www.tensorflow.org/tutorials/generative/style_transfer)
 * [Style transfer online](https://anytools.pro/en/img/editor/styling)
 * [Photo to Painting with Neural Style Transfer Online & Free | Makeoptim](https://style-transfer.makeoptim.com/)
 * [Ask HN: What skills have given you a 10x return? | Hacker News](https://news.ycombinator.com/item?id=32339219)
