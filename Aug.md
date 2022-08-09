@@ -1,5 +1,6 @@
 worth checking:
 
+* [iPad Pro + Raspberry Pi for Data Science Part 2: Setting Up the Hardline Connection!](https://towardsdatascience.com/ipad-pro-raspberry-pi-for-data-science-part-2-setting-up-the-hardline-connection-555f939c29c2)
 * [News](https://www.raspberrypi.com/news/connect-your-raspberry-pi-4-to-an-ipad-pro/)
 * [Can you Use an iPad as a Raspberry Pi Monitor?](https://raspberrytips.com/ipad-as-raspberry-pi-monitor/)
 * [Run Linux on Electric Objects EO1 Wall Computer](https://charlieharrington.com/run-linux-on-electric-objects-eo1-wall-computer/)
