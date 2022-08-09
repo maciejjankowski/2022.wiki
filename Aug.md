@@ -1,5 +1,6 @@
 worth checking:
 
+* [Raspberry Pi: the Best Accessory for the iPad Pro?](https://itigic.com/raspberry-pi-best-accessory-for-ipad-pro/)
 * [Setting up a Raspberry Pi 4 as an development machine for your iPad Pro](https://medium.com/sausheong/setting-up-a-raspberry-pi-4-as-an-development-machine-for-your-ipad-pro-3813f872fccc)
 * [Raspberry Pi & iPad Pro](https://danmunoz.com/raspberry-pi-ipad-pro/)
 * [iPad Pro + Raspberry Pi for Data Science Part 1: First Time OS Initialization](https://towardsdatascience.com/ipad-pro-raspberry-pi-for-data-science-part-1-first-time-os-initialization-854371dc9201)
