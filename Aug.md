@@ -1,5 +1,6 @@
 worth checking:
 
+* [iPad Pro + Raspberry Pi for Data Science Part 1: First Time OS Initialization](https://towardsdatascience.com/ipad-pro-raspberry-pi-for-data-science-part-1-first-time-os-initialization-854371dc9201)
 * [smittytone messes with micros](https://blog.smittytone.net/2020/02/29/how-to-access-rpi-desktop-on-ipad/)
 * [iPad Pro + Raspberry Pi for Data Science Part 2: Setting Up the Hardline Connection!](https://towardsdatascience.com/ipad-pro-raspberry-pi-for-data-science-part-2-setting-up-the-hardline-connection-555f939c29c2)
 * [News](https://www.raspberrypi.com/news/connect-your-raspberry-pi-4-to-an-ipad-pro/)
