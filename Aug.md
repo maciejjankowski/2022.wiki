@@ -1,5 +1,6 @@
 worth checking:
 
+* [AirPlay 2 Receiver - Python implementation](https://github.com/openairplay/airplay2-receiver)
 * [The Hardware Hacking Handbook](https://nostarch.com/hardwarehacking)
 * [PZ1 6502 laptop](https://hackaday.io/project/171471-pz1-6502-laptop)
 * [I built a violin with a reverb tank inside of it](https://www.youtube.com/watch?v=eD9x-gUxaac&t=1s)
