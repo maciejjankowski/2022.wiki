@@ -1,5 +1,6 @@
 worth checking:
 
+* [We've all faced rejection.](https://rejected.us/)
 * [Ikea Symfonisk Gen2 Amp Modification Guide - A much cheaper Sonos Amp](https://www.thetylergibson.com/ikea-symfonisk-gen2-amp-modification-guide-a-much-cheaper-sonos-amp/)
 * [AirPlay 2 Receiver - Python implementation](https://github.com/openairplay/airplay2-receiver)
 * [The Hardware Hacking Handbook](https://nostarch.com/hardwarehacking)
