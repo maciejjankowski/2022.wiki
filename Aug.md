@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ikea Symfonisk Gen2 Amp Modification Guide - A much cheaper Sonos Amp](https://www.thetylergibson.com/ikea-symfonisk-gen2-amp-modification-guide-a-much-cheaper-sonos-amp/)
 * [AirPlay 2 Receiver - Python implementation](https://github.com/openairplay/airplay2-receiver)
 * [The Hardware Hacking Handbook](https://nostarch.com/hardwarehacking)
 * [PZ1 6502 laptop](https://hackaday.io/project/171471-pz1-6502-laptop)
