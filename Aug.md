@@ -1,5 +1,6 @@
 worth checking:
 
+* [Can you Use an iPad as a Raspberry Pi Monitor?](https://raspberrytips.com/ipad-as-raspberry-pi-monitor/)
 * [Run Linux on Electric Objects EO1 Wall Computer](https://charlieharrington.com/run-linux-on-electric-objects-eo1-wall-computer/)
 * [We've all faced rejection.](https://rejected.us/)
 * [Ikea Symfonisk Gen2 Amp Modification Guide - A much cheaper Sonos Amp](https://www.thetylergibson.com/ikea-symfonisk-gen2-amp-modification-guide-a-much-cheaper-sonos-amp/)
