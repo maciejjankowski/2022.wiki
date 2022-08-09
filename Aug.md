@@ -1,5 +1,6 @@
 worth checking:
 
+* [News](https://www.raspberrypi.com/news/connect-your-raspberry-pi-4-to-an-ipad-pro/)
 * [Can you Use an iPad as a Raspberry Pi Monitor?](https://raspberrytips.com/ipad-as-raspberry-pi-monitor/)
 * [Run Linux on Electric Objects EO1 Wall Computer](https://charlieharrington.com/run-linux-on-electric-objects-eo1-wall-computer/)
 * [We've all faced rejection.](https://rejected.us/)
