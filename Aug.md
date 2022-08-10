@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What are the best tools for web scraping in 2022? | Hacker News](https://news.ycombinator.com/item?id=32409632)
 * [Portable Hacking Machine using Raspberry Pi 4 and iPad Pro](https://medium.com/azkrath/portable-hacking-machine-using-raspberry-pi-4-and-ipad-pro-bcc0f127d0b9)
 * [Raspberry Pi: the Best Accessory for the iPad Pro?](https://itigic.com/raspberry-pi-best-accessory-for-ipad-pro/)
 * [Setting up a Raspberry Pi 4 as an development machine for your iPad Pro](https://medium.com/sausheong/setting-up-a-raspberry-pi-4-as-an-development-machine-for-your-ipad-pro-3813f872fccc)
