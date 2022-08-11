@@ -1,5 +1,6 @@
 worth checking:
 
+* https://github.com/openairplay/airplay2-receiver
 * https://google.github.io/mediapipe/
 * https://github.com/google/mediapipe/blob/master/mediapipe/examples/coral/README.md coral [[AI]]
 * [Hydroponics: Growing an Appreciation for Plants](https://www.bunniestudios.com/blog/?p=6481)
