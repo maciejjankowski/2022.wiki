@@ -1,5 +1,6 @@
 worth checking:
 
+* https://google.github.io/mediapipe/
 * https://github.com/google/mediapipe/blob/master/mediapipe/examples/coral/README.md coral [[AI]]
 * [Hydroponics: Growing an Appreciation for Plants](https://www.bunniestudios.com/blog/?p=6481)
 * [Ask HN: What are the best tools for web scraping in 2022? | Hacker News](https://news.ycombinator.com/item?id=32409632)
