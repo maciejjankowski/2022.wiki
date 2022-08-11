@@ -1,5 +1,6 @@
 worth checking:
 
+* [How to present to executives.](https://lethain.com/present-to-executives/)
 * https://github.com/openairplay/airplay2-receiver
 * https://google.github.io/mediapipe/
 * https://github.com/google/mediapipe/blob/master/mediapipe/examples/coral/README.md coral [[AI]]
