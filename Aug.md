@@ -1,5 +1,6 @@
 worth checking:
 
+* https://github.com/google/mediapipe/blob/master/mediapipe/examples/coral/README.md coral [[AI]]
 * [Hydroponics: Growing an Appreciation for Plants](https://www.bunniestudios.com/blog/?p=6481)
 * [Ask HN: What are the best tools for web scraping in 2022? | Hacker News](https://news.ycombinator.com/item?id=32409632)
 * [Portable Hacking Machine using Raspberry Pi 4 and iPad Pro](https://medium.com/azkrath/portable-hacking-machine-using-raspberry-pi-4-and-ipad-pro-bcc0f127d0b9)
