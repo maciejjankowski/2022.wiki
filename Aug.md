@@ -1,5 +1,6 @@
 worth checking:
 
+* [Investing in Flow](https://a16z.com/2022/08/15/investing-in-flow/)
 * [A Lightweight Audio Editor - Introducing Teapodo](https://teapodo.com/)
 * [Rules for weird ideas](https://dynomight.net/weird-ideas/)
 * [Download the full collection of Paul Graham essays in EPUB, Kindle & Markdown for easy reading.](https://github.com/ofou/graham-essays)
