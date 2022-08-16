@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Missing Fullstack Toolkit for Next.js](https://blitzjs.com/)
 * [BEST PRACTICES FOR
 FORM DESIGN](http://static.lukew.com/webforms_lukew.pdf)
 * [Milwaukee Tool Raises the Bar with New USA Factory](https://toolguyd.com/milwaukee-tool-new-usa-factory/)
