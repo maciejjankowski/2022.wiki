@@ -1,5 +1,6 @@
 worth checking:
 
+* [Shop | ClockworkPi](https://www.clockworkpi.com/shop)
 * [Cross-platform M8 tracker headless client, modified to run on PiBoy DMG (and Waveshare Game HAT)](https://github.com/rasprague/m8c-piboy)
 * [Activities For Boring Meetings](https://wiki.c2.com/?ActivitiesForBoringMeetings)
 * [Ask HN: What do you watch on YouTube? | Hacker News](https://news.ycombinator.com/item?id=32473303)
