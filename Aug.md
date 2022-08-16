@@ -1,5 +1,6 @@
 worth checking:
 
+* [DIY Gaming Mouse](https://hackaday.io/project/186795-diy-gaming-mouse)
 * [The Missing Fullstack Toolkit for Next.js](https://blitzjs.com/)
 * [BEST PRACTICES FOR
 FORM DESIGN](http://static.lukew.com/webforms_lukew.pdf)
