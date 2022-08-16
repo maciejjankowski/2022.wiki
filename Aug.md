@@ -1,5 +1,6 @@
 worth checking:
 
+* [Activities For Boring Meetings](https://wiki.c2.com/?ActivitiesForBoringMeetings)
 * [Ask HN: What do you watch on YouTube? | Hacker News](https://news.ycombinator.com/item?id=32473303)
 * [The Munger Operating System: How to Live a Life That Really Works](https://fs.blog/munger-operating-system/)
 * [Starlink User Terminal Modchip](https://github.com/KULeuven-COSIC/Starlink-FI)
