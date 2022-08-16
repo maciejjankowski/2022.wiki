@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What is something you built but never marketed? | Hacker News](https://news.ycombinator.com/item?id=32458897)
 * [substudy: A tool for learning languages using TV shows and subtitles](http://www.randomhacks.net/substudy/)
 * [Convert Youtube Transcripts to Anki cards](https://github.com/dobladov/youtube2Anki)
 * [Shop | ClockworkPi](https://www.clockworkpi.com/shop)
