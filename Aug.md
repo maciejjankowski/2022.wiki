@@ -1,5 +1,6 @@
 worth checking:
 
+* [A Beginners Guide To Audio Amplifier Repair](https://www.youtube.com/watch?v=0oWBcTTeMNQ)
 * [Meet a Pro](https://www.meetapro.com/)
 * [DIY Gaming Mouse](https://hackaday.io/project/186795-diy-gaming-mouse)
 * [The Missing Fullstack Toolkit for Next.js](https://blitzjs.com/)
