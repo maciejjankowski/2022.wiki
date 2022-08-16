@@ -1,5 +1,6 @@
 worth checking:
 
+* [Starlink User Terminal Modchip](https://github.com/KULeuven-COSIC/Starlink-FI)
 * [An Introduction to Fault Injection (Part 1/3)](https://research.nccgroup.com/2021/07/07/an-introduction-to-fault-injection-part-1-3/)
 * [21st Century Guidebook to Fungi, SECOND EDITION, by David Moore, Geoffrey D. Robson and Anthony P. J. Trinci](http://www.davidmoore.org.uk/21st_century_guidebook_to_fungi_platinum/Ch17_18.htm)
 * [A Beginners Guide To Audio Amplifier Repair](https://www.youtube.com/watch?v=0oWBcTTeMNQ)
