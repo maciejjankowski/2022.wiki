@@ -1,5 +1,6 @@
 worth checking:
 
+* [Meet a Pro](https://www.meetapro.com/)
 * [DIY Gaming Mouse](https://hackaday.io/project/186795-diy-gaming-mouse)
 * [The Missing Fullstack Toolkit for Next.js](https://blitzjs.com/)
 * [BEST PRACTICES FOR
