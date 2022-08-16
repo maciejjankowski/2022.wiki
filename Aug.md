@@ -1,5 +1,6 @@
 worth checking:
 
+* [Download the full collection of Paul Graham essays in EPUB, Kindle & Markdown for easy reading.](https://github.com/ofou/graham-essays)
 * [Ask HN: Where to meet people who are interested in building a company together? | Hacker News](https://news.ycombinator.com/item?id=32478642)
 * [Second-Order Thinking: What Smart People Use to Outperform](https://fs.blog/second-order-thinking/)
 * [FreeShow is a free and open-source presenter for anyone to use with ease.](https://github.com/vassbo/freeshow)
