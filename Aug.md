@@ -1,5 +1,6 @@
 worth checking:
 
+* [FreeShow is a free and open-source presenter for anyone to use with ease.](https://github.com/vassbo/freeshow)
 * [How to present to executives.](https://lethain.com/present-to-executives/)
 * https://github.com/openairplay/airplay2-receiver
 * https://google.github.io/mediapipe/
