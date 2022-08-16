@@ -1,5 +1,7 @@
 worth checking:
 
+* [BEST PRACTICES FOR
+FORM DESIGN](http://static.lukew.com/webforms_lukew.pdf)
 * [Milwaukee Tool Raises the Bar with New USA Factory](https://toolguyd.com/milwaukee-tool-new-usa-factory/)
 * [Investing in Flow](https://a16z.com/2022/08/15/investing-in-flow/)
 * [A Lightweight Audio Editor - Introducing Teapodo](https://teapodo.com/)
