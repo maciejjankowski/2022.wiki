@@ -1,5 +1,6 @@
 worth checking:
 
+* [21st Century Guidebook to Fungi, SECOND EDITION, by David Moore, Geoffrey D. Robson and Anthony P. J. Trinci](http://www.davidmoore.org.uk/21st_century_guidebook_to_fungi_platinum/Ch17_18.htm)
 * [A Beginners Guide To Audio Amplifier Repair](https://www.youtube.com/watch?v=0oWBcTTeMNQ)
 * [Meet a Pro](https://www.meetapro.com/)
 * [DIY Gaming Mouse](https://hackaday.io/project/186795-diy-gaming-mouse)
