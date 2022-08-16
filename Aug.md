@@ -1,5 +1,6 @@
 worth checking:
 
+* [A Lightweight Audio Editor - Introducing Teapodo](https://teapodo.com/)
 * [Rules for weird ideas](https://dynomight.net/weird-ideas/)
 * [Download the full collection of Paul Graham essays in EPUB, Kindle & Markdown for easy reading.](https://github.com/ofou/graham-essays)
 * [Ask HN: Where to meet people who are interested in building a company together? | Hacker News](https://news.ycombinator.com/item?id=32478642)
