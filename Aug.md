@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What do you watch on YouTube? | Hacker News](https://news.ycombinator.com/item?id=32473303)
 * [The Munger Operating System: How to Live a Life That Really Works](https://fs.blog/munger-operating-system/)
 * [Starlink User Terminal Modchip](https://github.com/KULeuven-COSIC/Starlink-FI)
 * [An Introduction to Fault Injection (Part 1/3)](https://research.nccgroup.com/2021/07/07/an-introduction-to-fault-injection-part-1-3/)
