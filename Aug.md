@@ -1,5 +1,6 @@
 worth checking:
 
+* [Dhclient Bash Environment Variable Injection (Shellshock) - Metasploit](https://www.infosecmatter.com/metasploit-module-library/?mm=exploit/unix/dhcp/bash_environment) [[hacking]] [[hack]]
 * [ZeroPhone](https://www.crowdsupply.com/arsenijs/zerophone)
 * [Skills map for tech passion](https://unschooler.me/skills/)
 * [Ask HN: Can I see your scripts? | Hacker News](https://news.ycombinator.com/item?id=32467957)
