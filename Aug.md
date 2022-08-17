@@ -1,5 +1,6 @@
 worth checking:
 
+* [ONE TAG TO RULE THEM ALL: INTRODUCING THE NEW GOOGLE TAG](https://www.simoahava.com/analytics/one-tag-rule-them-all-introducing-google-tag/)
 * [Defensive Computing Checklist](https://defensivecomputingchecklist.com/)
 * [Ask HN: What is something you built but never marketed? | Hacker News](https://news.ycombinator.com/item?id=32458897)
 * [substudy: A tool for learning languages using TV shows and subtitles](http://www.randomhacks.net/substudy/)
