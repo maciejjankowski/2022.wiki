@@ -1,5 +1,6 @@
 worth checking:
 
+* [Six Thinking Hats](https://en.wikipedia.org/wiki/Six_Thinking_Hats) [[mental]] [[brain]]
 * [Dhclient Bash Environment Variable Injection (Shellshock) - Metasploit](https://www.infosecmatter.com/metasploit-module-library/?mm=exploit/unix/dhcp/bash_environment) [[hacking]] [[hack]]
 * [ZeroPhone](https://www.crowdsupply.com/arsenijs/zerophone)
 * [Skills map for tech passion](https://unschooler.me/skills/)
