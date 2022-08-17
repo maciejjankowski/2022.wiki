@@ -1,5 +1,6 @@
 worth checking:
 
+* [SSH Tips and Tricks](https://carlosbecker.dev/posts/ssh-tips-and-tricks/)
 * [How to Make Fermented Hot Sauce](https://www.seriouseats.com/fermented-hot-sauce-how-to)
 * [Six Thinking Hats](https://en.wikipedia.org/wiki/Six_Thinking_Hats) [[mental]] [[brain]]
 * [Dhclient Bash Environment Variable Injection (Shellshock) - Metasploit](https://www.infosecmatter.com/metasploit-module-library/?mm=exploit/unix/dhcp/bash_environment) [[hacking]] [[hack]]
