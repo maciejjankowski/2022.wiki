@@ -1,5 +1,6 @@
 worth checking:
 
+* [quirky computer books](https://github.com/fogus/thunks/blob/main/reading/quirkeys.org)
 * [ONE TAG TO RULE THEM ALL: INTRODUCING THE NEW GOOGLE TAG](https://www.simoahava.com/analytics/one-tag-rule-them-all-introducing-google-tag/)
 * [Defensive Computing Checklist](https://defensivecomputingchecklist.com/)
 * [Ask HN: What is something you built but never marketed? | Hacker News](https://news.ycombinator.com/item?id=32458897)
