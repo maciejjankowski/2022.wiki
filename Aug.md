@@ -1,5 +1,6 @@
 worth checking:
 
+* [programming-breakthroughs-we-need](https://yoyo-code.com/programming-breakthroughs-we-need/)
 * [Handpicked no-signup tools
 you can use in 10 seconds](https://www.nosignup.tools/)
 * [5.5inch Capacitive Touch AMOLED Display, 1080×1920, HDMI, Toughened Glass Cover](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1/5.5inch-hdmi-amoled.htm) [[buy]]
