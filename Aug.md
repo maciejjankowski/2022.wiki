@@ -1,5 +1,6 @@
 worth checking:
 
+* [10.1inch Capacitive Touch Screen LCD (F) with Case, 1024×600, HDMI, Various Systems & Devices Support](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1/10.1inch-hdmi-lcd-f-with-case.htm) [[buy]]
 * [SSH Tips and Tricks](https://carlosbecker.dev/posts/ssh-tips-and-tricks/)
 * [How to Make Fermented Hot Sauce](https://www.seriouseats.com/fermented-hot-sauce-how-to)
 * [Six Thinking Hats](https://en.wikipedia.org/wiki/Six_Thinking_Hats) [[mental]] [[brain]]
