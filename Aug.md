@@ -1,5 +1,6 @@
 worth checking:
 
+* [ZeroPhone](https://www.crowdsupply.com/arsenijs/zerophone)
 * [Skills map for tech passion](https://unschooler.me/skills/)
 * [Ask HN: Can I see your scripts? | Hacker News](https://news.ycombinator.com/item?id=32467957)
 * [Gadgetbridge - smartwatch software](https://www.gadgetbridge.org/)
