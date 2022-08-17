@@ -1,5 +1,6 @@
 worth checking:
 
+* [Gadgetbridge - smartwatch software](https://www.gadgetbridge.org/)
 * [quirky computer books](https://github.com/fogus/thunks/blob/main/reading/quirkeys.org)
 * [ONE TAG TO RULE THEM ALL: INTRODUCING THE NEW GOOGLE TAG](https://www.simoahava.com/analytics/one-tag-rule-them-all-introducing-google-tag/)
 * [Defensive Computing Checklist](https://defensivecomputingchecklist.com/)
