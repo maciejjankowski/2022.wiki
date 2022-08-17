@@ -1,5 +1,7 @@
 worth checking:
 
+* [Handpicked no-signup tools
+you can use in 10 seconds](https://www.nosignup.tools/)
 * [5.5inch Capacitive Touch AMOLED Display, 1080×1920, HDMI, Toughened Glass Cover](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1/5.5inch-hdmi-amoled.htm) [[buy]]
 * [7inch Universal Portable Touch Monitor, 1080×1920 Full HD, IPS, HDMI, Optical Bonding / AF Coating Screen](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1/7inch-fhd-monitor.htm) [[buy]]
 * [9inch QLED Quantum Dot Display, Capacitive Touch, 1280×720, G+G Toughened Glass Panel, Various Systems Support](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1/9hp-capqled.htm) [[buy]]
