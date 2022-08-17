@@ -1,5 +1,6 @@
 worth checking:
 
+* [7inch Universal Portable Touch Monitor, 1080×1920 Full HD, IPS, HDMI, Optical Bonding / AF Coating Screen](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1/7inch-fhd-monitor.htm) [[buy]]
 * [9inch QLED Quantum Dot Display, Capacitive Touch, 1280×720, G+G Toughened Glass Panel, Various Systems Support](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1/9hp-capqled.htm) [[buy]]
 * [9inch Capacitive Touch Monitor, 2560×1600 2K Resolution, IPS, Mini HDMI, Optical Bonding](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1/9inch-2560x1600-monitor.htm) [[buy]]
 * [10.1inch Capacitive Touch Screen LCD (B) with Case, 1280×800, HDMI, IPS Screen, Low Power](https://www.waveshare.com/10.1inch-HDMI-LCD-B-with-case.htm) [[buy]]
