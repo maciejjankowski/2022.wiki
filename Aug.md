@@ -1,5 +1,6 @@
 worth checking:
 
+* [Applying a rule from Pixar with a camera from 1961](https://news.gregjeanneau.com/pixar-camera-1961/)
 * [programming-breakthroughs-we-need](https://yoyo-code.com/programming-breakthroughs-we-need/)
 * [Handpicked no-signup tools
 you can use in 10 seconds](https://www.nosignup.tools/)
