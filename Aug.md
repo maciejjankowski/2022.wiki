@@ -1,5 +1,6 @@
 worth checking:
 
+null
 * [Scott’s Zilog Z8000 CP/M-8000 Clover Computer](https://www.smbaker.com/scotts-z8000-cp-m-8000-clover-computer)
 * [MIDI sequencer using Raspberry Pi Pico in CircuitPython](https://github.com/todbot/picostepseq)
 * [Hackery, Math & Design](https://acko.net/blog/the-gpu-banana-stand/)
