@@ -1,5 +1,6 @@
 worth checking:
 
+* [Hackery, Math & Design](https://acko.net/blog/the-gpu-banana-stand/)
 * [The fastest way to build Flutter apps in Python](https://flet.dev/)
 * [NYPD forcible entry](https://ia800207.us.archive.org/15/items/FDNYforcibleEntryReferenceGuide/FDNY_Forcible_entry_reference_guide.pdf)
 * [Apple AirTag Reverse Engineering](https://adamcatley.com/AirTag)
