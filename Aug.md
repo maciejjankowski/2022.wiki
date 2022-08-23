@@ -1,5 +1,6 @@
 worth checking:
 
+* [pdp-11-replica-kit-the-pidp](https://www.tindie.com/products/obso/pdp-11-replica-kit-the-pidp-11/?utm_source=hackaday&utm_medium=link&utm_campaign=fromstore)
 *  [owning-a-shortwave-radio-is-once-again-a-subversive-activity/](https://hackaday.com/2022/03/17/owning-a-shortwave-radio-is-once-again-a-subversive-activity/)
 * [Scott’s Zilog Z8000 CP/M-8000 Clover Computer](https://www.smbaker.com/scotts-z8000-cp-m-8000-clover-computer)
 * [MIDI sequencer using Raspberry Pi Pico in CircuitPython](https://github.com/todbot/picostepseq)
