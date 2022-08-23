@@ -1,5 +1,6 @@
 worth checking:
 
+* [Visions](https://www.robinsloan.com/newsletters/visions/#spotify) [[spotify]][[hack]][[music]]
 * [Scanning for AWS Security Issues With Trivy](https://lia.mg/posts/trivy-aws/)
 * [7 Colour E-Ink Display For Raspberry Pi | Inky Impression 5.7" (7 Colour ePaper/eInk HAT)](https://core-electronics.com.au/guides/colour-e-ink-display-raspberry-pi/)
 * [Applying a rule from Pixar with a camera from 1961](https://news.gregjeanneau.com/pixar-camera-1961/)
