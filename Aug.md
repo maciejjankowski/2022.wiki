@@ -1,5 +1,6 @@
 worth checking:
 
+* [MILITARY DRONE SWARMS AND THE OPTIONS TO COMBAT THEM](https://smallwarsjournal.com/jrnl/art/military-drone-swarms-and-options-combat-them)
 * [Debugging Win32 binaries in Ghidra via Wine](https://john-millikin.com/debugging-win32-binaries-in-ghidra-via-wine)
 * [ISAAC Solar Ice Maker](https://www.energy-concepts.com/_pages/app_isaac_solar_ice_maker.htm)
 * [Visions](https://www.robinsloan.com/newsletters/visions/#spotify) [[spotify]][[hack]][[music]]
