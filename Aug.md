@@ -1,5 +1,6 @@
 worth checking:
 
+* [Apple AirTag Reverse Engineering](https://adamcatley.com/AirTag)
 * [World's Hardest Problems - Google Docs](https://docs.google.com/document/d/1Vb8WWbsVyEJzl66_qqtZfFr2uLL07Y7SJH5XKldjDPY/edit)
 * [MILITARY DRONE SWARMS AND THE OPTIONS TO COMBAT THEM](https://smallwarsjournal.com/jrnl/art/military-drone-swarms-and-options-combat-them)
 * [Debugging Win32 binaries in Ghidra via Wine](https://john-millikin.com/debugging-win32-binaries-in-ghidra-via-wine)
