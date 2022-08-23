@@ -1,5 +1,6 @@
 worth checking:
 
+* [Debugging Win32 binaries in Ghidra via Wine](https://john-millikin.com/debugging-win32-binaries-in-ghidra-via-wine)
 * [ISAAC Solar Ice Maker](https://www.energy-concepts.com/_pages/app_isaac_solar_ice_maker.htm)
 * [Visions](https://www.robinsloan.com/newsletters/visions/#spotify) [[spotify]][[hack]][[music]]
 * [Scanning for AWS Security Issues With Trivy](https://lia.mg/posts/trivy-aws/)
