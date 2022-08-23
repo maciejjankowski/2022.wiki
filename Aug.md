@@ -1,5 +1,6 @@
 worth checking:
 
+* [The fastest way to build Flutter apps in Python](https://flet.dev/)
 * [NYPD forcible entry](https://ia800207.us.archive.org/15/items/FDNYforcibleEntryReferenceGuide/FDNY_Forcible_entry_reference_guide.pdf)
 * [Apple AirTag Reverse Engineering](https://adamcatley.com/AirTag)
 * [World's Hardest Problems - Google Docs](https://docs.google.com/document/d/1Vb8WWbsVyEJzl66_qqtZfFr2uLL07Y7SJH5XKldjDPY/edit)
