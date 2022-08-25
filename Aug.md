@@ -1,5 +1,6 @@
 worth checking:
 
+* [AI generated art](https://imagen.research.google/)
 * [
 fantastic flaws music creation](https://www.youtube.com/watch?v=4qXPK-iuEHk)
 * [hubspoke-strategy for creators, high-reach platform-  DX Tips: The DevTools Magazine](https://dx.tips/hubspoke-strategy)
