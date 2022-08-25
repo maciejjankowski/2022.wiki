@@ -1,5 +1,7 @@
 worth checking:
 
+* [
+fantastic flaws music creation](https://www.youtube.com/watch?v=4qXPK-iuEHk)
 * [hubspoke-strategy for creators, high-reach platform-  DX Tips: The DevTools Magazine](https://dx.tips/hubspoke-strategy)
 * [The Handler: My Eight Key Handheld "Dream" Keyboard](https://github.com/trevorjay/Handler)
 * [Atlas of Wonders and Monsters](https://etiennefd.substack.com/p/common-tech-jobs-described-as-cabals)
