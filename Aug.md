@@ -1,5 +1,6 @@
 worth checking:
 
+* [hubspoke-strategy for creators, high-reach platform-  DX Tips: The DevTools Magazine](https://dx.tips/hubspoke-strategy)
 * [The Handler: My Eight Key Handheld "Dream" Keyboard](https://github.com/trevorjay/Handler)
 * [Atlas of Wonders and Monsters](https://etiennefd.substack.com/p/common-tech-jobs-described-as-cabals)
 * [Viral Post Generator](https://viralpostgenerator.com/?target=998942e43ce445e7a8ed43cc51862f42&params=%7B%7D)
