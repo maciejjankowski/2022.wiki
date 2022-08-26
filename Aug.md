@@ -1,5 +1,6 @@
 worth checking:
 
+* [AI And The Limits Of Language](https://www.noemamag.com/ai-and-the-limits-of-language/)
 * [AI generated art](https://imagen.research.google/)
 * [
 fantastic flaws music creation](https://www.youtube.com/watch?v=4qXPK-iuEHk)
