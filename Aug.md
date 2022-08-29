@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: I want to be an expert in many things but my lifetime won't be enough | Hacker News](https://news.ycombinator.com/item?id=32628511)
 * [The RF and reverse engineering framework for everyone](https://github.com/ainfosec/FISSURE)
 * https://techcrunch.com/2022/08/24/gairoscope-air-gap-attack
 * [The Algorithmic Bridge](https://thealgorithmicbridge.substack.com/p/stable-diffusion-is-the-most-important)
