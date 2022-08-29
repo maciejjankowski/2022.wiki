@@ -1,5 +1,7 @@
 worth checking:
 
+* [ODROID-Go Ultra A new Linux handheld game console based on powerful ODROID-N2+](https://forum.odroid.com/viewtopic.php?t=45143)
+[[buy]]
 * [Ask HN: I want to be an expert in many things but my lifetime won't be enough | Hacker News](https://news.ycombinator.com/item?id=32628511)
 * [The RF and reverse engineering framework for everyone](https://github.com/ainfosec/FISSURE)
 * https://techcrunch.com/2022/08/24/gairoscope-air-gap-attack
