@@ -1,5 +1,6 @@
 worth checking:
 
+* [The RF and reverse engineering framework for everyone](https://github.com/ainfosec/FISSURE)
 * https://techcrunch.com/2022/08/24/gairoscope-air-gap-attack
 * [The Algorithmic Bridge](https://thealgorithmicbridge.substack.com/p/stable-diffusion-is-the-most-important)
 * [Open circuits, ciruicts cut in half](https://nostarch.com/download/OpenCircuits_Chapter1.pdf)
