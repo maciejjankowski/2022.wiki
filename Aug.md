@@ -1,5 +1,6 @@
 worth checking:
 
+* [The silent majority](https://vadimkravcenko.com/shorts/the-silent-majority/)
 * [ODROID-Go Ultra A new Linux handheld game console based on powerful ODROID-N2+](https://forum.odroid.com/viewtopic.php?t=45143)
 [[buy]]
 * [Ask HN: I want to be an expert in many things but my lifetime won't be enough | Hacker News](https://news.ycombinator.com/item?id=32628511)
