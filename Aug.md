@@ -1,5 +1,6 @@
 worth checking:
 
+* [Open circuits, ciruicts cut in half](https://nostarch.com/download/OpenCircuits_Chapter1.pdf)
 * [AI And The Limits Of Language](https://www.noemamag.com/ai-and-the-limits-of-language/)
 * [AI generated art](https://imagen.research.google/)
 * [
