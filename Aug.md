@@ -1,5 +1,6 @@
 worth checking:
 
+* https://techcrunch.com/2022/08/24/gairoscope-air-gap-attack/?guccounter=1&guce_referrer=aHR0cHM6Ly9uZXdzLnljb21iaW5hdG9yLmNvbS8&guce_referrer_sig=AQAAAEhbmpsnp7mHEU1X9mXw0mzMCa9RzoPl9rT742RxG_iWPCdEFd9PV_xv-T4M8z71pwFe8clACjmM1XKTVhY6_iMnmg_H0f84n_YWrkUNVy8a4Va6cyDDzj4-yS_WWtVcxtb4BF9NGjRz9EyaGv6Z6Ltzp6mPXcUJjQqtcuAfFxdN
 * [The Algorithmic Bridge](https://thealgorithmicbridge.substack.com/p/stable-diffusion-is-the-most-important)
 * [Open circuits, ciruicts cut in half](https://nostarch.com/download/OpenCircuits_Chapter1.pdf)
 * [AI And The Limits Of Language](https://www.noemamag.com/ai-and-the-limits-of-language/)
