@@ -1,5 +1,6 @@
 worth checking:
 
+* [WIFI DEAUTHENTICATION VS WIFI JAMMING: WHAT IS THE DIFFERENCE?](https://hackaday.com/2017/08/13/wifi-deauthentication-vs-wifi-jamming-what-is-the-difference/)
 * [LineupSupply - Playlist Maker 12+](https://apps.apple.com/us/app/lineupsupply-playlist-maker/id1631703551)
 * [Tips for Developers Who Want to Build a SaaS Startup | Hacker News](https://news.ycombinator.com/item?id=32647091)
 * [Devops: An Idea so Good, No One Admits They Don’t Do It](https://wagslane.dev/posts/no-one-does-devops/)
