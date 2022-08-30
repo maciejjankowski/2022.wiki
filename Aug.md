@@ -1,5 +1,6 @@
 worth checking:
 
+* [Watch MIT’s top 5 lectures of all time](https://medium.com/open-learning/watch-mits-top-5-lectures-of-all-time-fa69f37e22e)
 * [London’s History, Washed Up on the Shores of the Thames](https://hyperallergic.com/731564/londons-history-washed-up-on-the-shores-of-the-thames/)
 * [The silent majority](https://vadimkravcenko.com/shorts/the-silent-majority/)
 * [ODROID-Go Ultra A new Linux handheld game console based on powerful ODROID-N2+](https://forum.odroid.com/viewtopic.php?t=45143)
