@@ -1,5 +1,6 @@
 worth checking:
 
+* [Y Combinator](https://www.youtube.com/watch?v=QuXJ3kXUCiU)
 * [Andy Cloke Shares How He Grew Data Fetcher - a No-Code Tool for Airtable - to $8600 MRR](https://founderbeats.com/andy-cloke-shares-how-he-grew-data-fetcher---a-no-code-tool-for-airtable---to-8600-mrr)
 * [Plans that grow with you](https://recruitee.com/pricing)
 * [WIFI DEAUTHENTICATION VS WIFI JAMMING: WHAT IS THE DIFFERENCE?](https://hackaday.com/2017/08/13/wifi-deauthentication-vs-wifi-jamming-what-is-the-difference/)
