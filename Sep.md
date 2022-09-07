@@ -1,5 +1,6 @@
 worth checking:
 
+* [EURORACK SYNTH MODULE RUNS ON ESP32](https://hackaday.com/2019/05/24/eurorack-synth-module-runs-on-esp32/)
 * [A SIMPLE RP2040-BASED AUDIO DSP BOARD](https://hackaday.com/2022/06/21/a-simple-rp2040-based-audio-dsp-board/)
 * [RP2040 USB Sound Card (Pulse Density Modulated Audio)](https://www.instructables.com/RP2040-USB-Sound-Card-Pulse-Density-Modulated-Audi/)
 * [HACKADAY](https://hackaday.com/2022/04/17/processing-audio-with-the-rp2040/)
