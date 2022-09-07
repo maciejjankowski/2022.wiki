@@ -1,5 +1,6 @@
 worth checking:
 
+* [RP2040 USB Sound Card (Pulse Density Modulated Audio)](https://www.instructables.com/RP2040-USB-Sound-Card-Pulse-Density-Modulated-Audi/)
 * [HACKADAY](https://hackaday.com/2022/04/17/processing-audio-with-the-rp2040/)
 * [can-you-build-an-open-source-pocket-operator](https://hackaday.com/2018/10/20/can-you-build-an-open-source-pocket-operator/)
 * [STABLE DIFFUSION AND WHY IT MATTERS](https://hackaday.com/2022/09/06/stable-diffusion-and-why-it-matters/)
