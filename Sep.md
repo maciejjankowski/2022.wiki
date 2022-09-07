@@ -1,5 +1,6 @@
 worth checking:
 
+* [HACKADAY](https://hackaday.com/2022/04/17/processing-audio-with-the-rp2040/)
 * [can-you-build-an-open-source-pocket-operator](https://hackaday.com/2018/10/20/can-you-build-an-open-source-pocket-operator/)
 * [STABLE DIFFUSION AND WHY IT MATTERS](https://hackaday.com/2022/09/06/stable-diffusion-and-why-it-matters/)
 * [vindarel/Common Lisp VS Racket - testimonies.md](https://gist.github.com/vindarel/c1ef5e043773921e3b11d8f4fe1ca7ac)
