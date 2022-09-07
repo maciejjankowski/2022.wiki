@@ -1,5 +1,6 @@
 worth checking:
 
+* [vindarel/Common Lisp VS Racket - testimonies.md](https://gist.github.com/vindarel/c1ef5e043773921e3b11d8f4fe1ca7ac)
 * [why-are-d-sharp-and-e-flat-considered-to-be-two-different-notes](https://www.ethanhein.com/wp/2022/why-are-d-sharp-and-e-flat-considered-to-be-two-different-notes/)
 * [Using analog computers in today’s largest computational challenge](https://ars.copernicus.org/articles/19/105/2021/ars-19-105-2021.pdf)
 
