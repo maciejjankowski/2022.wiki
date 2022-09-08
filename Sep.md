@@ -1,5 +1,6 @@
 worth checking:
 
+* [THE POCKET265 IS A POCKET-SIZED 6502 SINGLE-BOARD COMPUTER](https://hackaday.com/2022/09/07/the-pocket265-is-a-pocket-sized-6502-single-board-computer/)
 * [TreeSheets](https://strlen.com/treesheets/)
 * [Ask HN: Which startups have the most interesting pivot stories? | Hacker News](https://news.ycombinator.com/item?id=32740486)
 * [Ask HN: SDR Equivalent for Fiber Optic/Light | Hacker News](https://news.ycombinator.com/item?id=32746174)
