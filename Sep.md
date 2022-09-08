@@ -1,5 +1,6 @@
 worth checking:
 
+* [VS Code in the browser](https://github.com/coder/code-server)
 * [PROCESSING AUDIO WITH THE RP2040](https://projects-raspberry.com/processing-audio-with-the-rp2040/)
 * [EURORACK SYNTH MODULE RUNS ON ESP32](https://hackaday.com/2019/05/24/eurorack-synth-module-runs-on-esp32/)
 * [A SIMPLE RP2040-BASED AUDIO DSP BOARD](https://hackaday.com/2022/06/21/a-simple-rp2040-based-audio-dsp-board/)
