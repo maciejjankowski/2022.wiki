@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: SDR Equivalent for Fiber Optic/Light | Hacker News](https://news.ycombinator.com/item?id=32746174)
 * [VS Code in the browser](https://github.com/coder/code-server)
 * [PROCESSING AUDIO WITH THE RP2040](https://projects-raspberry.com/processing-audio-with-the-rp2040/)
 * [EURORACK SYNTH MODULE RUNS ON ESP32](https://hackaday.com/2019/05/24/eurorack-synth-module-runs-on-esp32/)
