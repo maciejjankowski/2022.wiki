@@ -1,5 +1,6 @@
 worth checking:
 
+* [how-to-take-smart-notes-in-obsidian(https://theknowledgeworker.substack.com/p/how-to-take-smart-notes-in-obsidian)
 * [Why Does This Horrifying Woman Keep Appearing in AI-Generated Images?](https://www.vice.com/en/article/g5vjw3/why-does-this-horrifying-woman-keep-appearing-in-ai-generated-images)
 * [Introducing Svelte, and Comparing Svelte with React and Vue](https://joshcollinsworth.com/blog/introducing-svelte-comparing-with-react-vue)
 * [THE POCKET265 IS A POCKET-SIZED 6502 SINGLE-BOARD COMPUTER](https://hackaday.com/2022/09/07/the-pocket265-is-a-pocket-sized-6502-single-board-computer/)
