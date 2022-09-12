@@ -1,5 +1,6 @@
 worth checking:
 
+* [Making your own e-paper dashboard for home from scratch!](https://lengrand.fr/complete-setup-epaper/)
 * [Three Amazing Caffeine Alternatives for Quick, Clean Energy – And the Science Behind Them](https://scitechdaily.com/three-amazing-caffeine-alternatives-for-quick-clean-energy-and-the-science-behind-them/)
 * [how-to-take-smart-notes-in-obsidian](https://theknowledgeworker.substack.com/p/how-to-take-smart-notes-in-obsidian)
 * [Why Does This Horrifying Woman Keep Appearing in AI-Generated Images?](https://www.vice.com/en/article/g5vjw3/why-does-this-horrifying-woman-keep-appearing-in-ai-generated-images)
