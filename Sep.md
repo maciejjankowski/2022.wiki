@@ -1,5 +1,6 @@
 worth checking:
 
+* [What We Learned From Our Five Failed YC Applications and One Successful One](https://www.relate.so/blog/six-applications-y-combinator/)
 null
 * [The CTO Field Guide](https://ctofieldguide.com/)
 * [Fresh 1.1 - automatic JSX, plugins, DevTools, and more](https://deno.com/blog/fresh-1.1)
