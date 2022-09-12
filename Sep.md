@@ -1,5 +1,6 @@
 worth checking:
 
+* [PROJECT](https://stackblitz.com/edit/nextjs-qfk2ta?file=README.md)
 * [intuitive React UI tools](https://mui.com/)
 * [Edge Case Poisoning](https://buttondown.email/hillelwayne/archive/edge-case-poisoning/)
 * [The Projectionist](https://pipewrenchmag.com/the-film-projectionist/)
