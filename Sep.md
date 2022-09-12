@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: How do you find the weird parts of the web? | Hacker News](https://news.ycombinator.com/item?id=32804832)
 * [Making your own e-paper dashboard for home from scratch!](https://lengrand.fr/complete-setup-epaper/)
 * [Three Amazing Caffeine Alternatives for Quick, Clean Energy – And the Science Behind Them](https://scitechdaily.com/three-amazing-caffeine-alternatives-for-quick-clean-energy-and-the-science-behind-them/)
 * [how-to-take-smart-notes-in-obsidian](https://theknowledgeworker.substack.com/p/how-to-take-smart-notes-in-obsidian)
