@@ -1,5 +1,6 @@
 worth checking:
 
+* [Reddit's Favorite Products in One Place](https://looria.com/reddit/overview)
 * [IKEA’s Knowledge Graph and Why It Has Three Layers](https://medium.com/flat-pack-tech/ikeas-knowledge-graph-and-why-it-has-three-layers-a38fca436349)
 * [Explore the world's best AI prompts](https://prompthero.com/)
 * [Increase Focus Space Ambient Synth Study Mix - Beta Isochronic Tones](https://www.youtube.com/watch?v=fmbXN69zTsE)
