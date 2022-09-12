@@ -1,5 +1,6 @@
 worth checking:
 
+* [Increase Focus Space Ambient Synth Study Mix - Beta Isochronic Tones](https://www.youtube.com/watch?v=fmbXN69zTsE)
 * [Choosing Happiness](https://humbledollar.com/2022/09/choosing-happiness/)
 * [Ask HN: How do you find the weird parts of the web? | Hacker News](https://news.ycombinator.com/item?id=32804832)
 * [Making your own e-paper dashboard for home from scratch!](https://lengrand.fr/complete-setup-epaper/)
