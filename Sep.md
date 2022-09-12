@@ -1,5 +1,6 @@
 worth checking:
 
+* [Edge Case Poisoning](https://buttondown.email/hillelwayne/archive/edge-case-poisoning/)
 * [The Projectionist](https://pipewrenchmag.com/the-film-projectionist/)
 * [What We Learned From Our Five Failed YC Applications and One Successful One](https://www.relate.so/blog/six-applications-y-combinator/)
 null
