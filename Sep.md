@@ -1,5 +1,6 @@
 worth checking:
 
+* [big-list-of-naughty-strings)](https://github.com/minimaxir/big-list-of-naughty-strings)
 * [PROJECT](https://stackblitz.com/edit/nextjs-qfk2ta?file=README.md)
 * [intuitive React UI tools](https://mui.com/)
 * [Edge Case Poisoning](https://buttondown.email/hillelwayne/archive/edge-case-poisoning/)
