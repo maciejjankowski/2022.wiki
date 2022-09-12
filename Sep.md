@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Projectionist](https://pipewrenchmag.com/the-film-projectionist/)
 * [What We Learned From Our Five Failed YC Applications and One Successful One](https://www.relate.so/blog/six-applications-y-combinator/)
 null
 * [The CTO Field Guide](https://ctofieldguide.com/)
