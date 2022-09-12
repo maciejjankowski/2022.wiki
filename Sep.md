@@ -1,5 +1,6 @@
 worth checking:
 
+* [The CTO Field Guide](https://ctofieldguide.com/)
 * [Fresh 1.1 - automatic JSX, plugins, DevTools, and more](https://deno.com/blog/fresh-1.1)
 * [Reddit's Favorite Products in One Place](https://looria.com/reddit/overview)
 * [IKEA’s Knowledge Graph and Why It Has Three Layers](https://medium.com/flat-pack-tech/ikeas-knowledge-graph-and-why-it-has-three-layers-a38fca436349)
