@@ -1,5 +1,7 @@
 worth checking:
 
+* [GPT-3 prompt-injection](https://simonwillison.net/2022/Sep/12/prompt-injection/)
+ [[hacking]]
 * gby.kakoku.online
 * [big-list-of-naughty-strings)](https://github.com/minimaxir/big-list-of-naughty-strings)
 * [PROJECT](https://stackblitz.com/edit/nextjs-qfk2ta?file=README.md)
