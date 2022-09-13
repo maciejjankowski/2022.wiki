@@ -1,5 +1,6 @@
 worth checking:
 
+* [Your attention span is being robbed!](https://unstructed.tech/2022/09/07/your-attention-span-is-being-robbed/)
 * [The Follower project](https://driesdepoorter.be/thefollower/)
  [[AI]] [[hacking]] [[art]]
 * [GPT-3 prompt-injection](https://simonwillison.net/2022/Sep/12/prompt-injection/)
