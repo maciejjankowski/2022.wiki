@@ -1,5 +1,6 @@
 worth checking:
 
+* [Widespread misperceptions of long-term attitude change](https://www.pnas.org/doi/10.1073/pnas.2107260119#abstract)
 * [Your attention span is being robbed!](https://unstructed.tech/2022/09/07/your-attention-span-is-being-robbed/)
 * [The Follower project](https://driesdepoorter.be/thefollower/)
  [[AI]] [[hacking]] [[art]]
