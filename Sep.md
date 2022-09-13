@@ -1,5 +1,6 @@
 worth checking:
 
+* [The Strange Behavior of Sound Through Solids](https://www.ias.edu/news/2022/sound-through-solids)
 * [Twine is an open-source tool for telling interactive, nonlinear stories.](https://twinery.org/)
 * [A development process startup founders should use to ship features weirdly fast](https://growing-products.paralect.com/a-development-process-startup-founders-should-use-to-ship-features-weirdly-fast)
 * [Widespread misperceptions of long-term attitude change](https://www.pnas.org/doi/10.1073/pnas.2107260119#abstract)
