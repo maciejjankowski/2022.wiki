@@ -1,5 +1,7 @@
 worth checking:
 
+* [The Follower project](https://driesdepoorter.be/thefollower/)
+ [[AI]] [[hacking]] [[art]]
 * [GPT-3 prompt-injection](https://simonwillison.net/2022/Sep/12/prompt-injection/)
  [[hacking]]
 * gby.kakoku.online
