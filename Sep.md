@@ -1,5 +1,6 @@
 worth checking:
 
+* [Palette - Colorize Photos](https://palette.fm/)
 * [An app can be a home-cooked meal](https://www.robinsloan.com/notes/home-cooked-app/)
 * [this-week-in-security-one-click-upnp-mainframes-and-exploring-the-](https://hackaday.com/2022/09/09/this-week-in-security-one-click-upnp-mainframes-and-exploring-the-fog/#more-551947)
 * [The Strange Behavior of Sound Through Solids](https://www.ias.edu/news/2022/sound-through-solids)
