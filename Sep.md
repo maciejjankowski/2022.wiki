@@ -1,5 +1,6 @@
 worth checking:
 
+* [From Deep Learning Foundations to Stable Diffusion](https://www.fast.ai/posts/part2-2022.html)
 * [Ask HN: What interesting problems are you working on? | Hacker News](https://news.ycombinator.com/item?id=32865428)
 * [One of my hobbies is tax optimisation and finding and exploiting tax loopholes. ... | Hacker News](https://news.ycombinator.com/item?id=32865761)
 * [Ask HN: Name 3-5 books that had the most impact on your career and knowledge? | Hacker News](https://news.ycombinator.com/item?id=32896299)
