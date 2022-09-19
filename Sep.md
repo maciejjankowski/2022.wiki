@@ -1,5 +1,6 @@
 worth checking:
 
+* [COBOL's youth culture](https://techbeacon.com/app-dev-testing/cobols-youth-culture)
 * [Ask HN: How to get out of making CRUD apps? | Hacker News](https://news.ycombinator.com/item?id=32812697)
 * [From Deep Learning Foundations to Stable Diffusion](https://www.fast.ai/posts/part2-2022.html)
 * [Ask HN: What interesting problems are you working on? | Hacker News](https://news.ycombinator.com/item?id=32865428)
