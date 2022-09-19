@@ -1,5 +1,6 @@
 worth checking:
 
+* [SwiftUI Knobs, Sliders, X-Y Pads, and more](https://github.com/AudioKit/Controls?ref=iosexample.com)
 * [I Increased My Productivity 10x - By Turning My Life Into a Game](https://www.youtube.com/watch?v=s6tLGo9yij0)
 * [COBOL's youth culture](https://techbeacon.com/app-dev-testing/cobols-youth-culture)
 * [Ask HN: How to get out of making CRUD apps? | Hacker News](https://news.ycombinator.com/item?id=32812697)
