@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: What interesting problems are you working on? | Hacker News](https://news.ycombinator.com/item?id=32865428)
 * [One of my hobbies is tax optimisation and finding and exploiting tax loopholes. ... | Hacker News](https://news.ycombinator.com/item?id=32865761)
 * [Ask HN: Name 3-5 books that had the most impact on your career and knowledge? | Hacker News](https://news.ycombinator.com/item?id=32896299)
 * [How to Run an Event That Doesn’t Suck](https://karmanivero.us/blog/how-to-run-an-event-that-doesnt-suck/)
