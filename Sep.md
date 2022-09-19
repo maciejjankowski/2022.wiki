@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Name 3-5 books that had the most impact on your career and knowledge? | Hacker News](https://news.ycombinator.com/item?id=32896299)
 * [How to Run an Event That Doesn’t Suck](https://karmanivero.us/blog/how-to-run-an-event-that-doesnt-suck/)
 * [The Negative Space Theory](https://medium.com/@level09/the-negative-space-theory-53ae3028208e)
 * [Flutter Casual Games Toolkit](https://flutter.dev/games?gclid=Cj0KCQjwmouZBhDSARIsALYcouohM2hq-tvDethUGiip5tszD_yYdBwFgAcKbb9-J2CoOVj1pvhtB9caApamEALw_wcB&gclsrc=aw.ds)
