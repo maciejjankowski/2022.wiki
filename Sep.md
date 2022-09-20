@@ -1,5 +1,6 @@
 worth checking:
 
+* [NEWT-01](https://eu.mouser.com/ProductDetail/Phambili/NEWT-01?qs=Li%252BoUPsLEnueTLbjz6GTXQ%3D%3D)
 * [sma-q2-smart-watch-is-completely-hackable](https://hackaday.com/2020/01/30/sma-q2-smart-watch-is-completely-hackable/)
 * [Color Open Source Smartwatch](https://hackaday.io/project/85463-color-open-source-smartwatch)
 * [An Arduino library for the Phambili Newt - a low power smart display](https://github.com/Phambili-Tech/Newt_Display)
