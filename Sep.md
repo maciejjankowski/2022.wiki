@@ -1,5 +1,6 @@
 worth checking:
 
+* [sma-q2-smart-watch-is-completely-hackable](https://hackaday.com/2020/01/30/sma-q2-smart-watch-is-completely-hackable/)
 * [Color Open Source Smartwatch](https://hackaday.io/project/85463-color-open-source-smartwatch)
 * [An Arduino library for the Phambili Newt - a low power smart display](https://github.com/Phambili-Tech/Newt_Display)
 * [SwiftUI Knobs, Sliders, X-Y Pads, and more](https://github.com/AudioKit/Controls?ref=iosexample.com)
