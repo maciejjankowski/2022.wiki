@@ -1,5 +1,6 @@
 worth checking:
 
+* [An Arduino library for the Phambili Newt - a low power smart display](https://github.com/Phambili-Tech/Newt_Display)
 * [SwiftUI Knobs, Sliders, X-Y Pads, and more](https://github.com/AudioKit/Controls?ref=iosexample.com)
 * [I Increased My Productivity 10x - By Turning My Life Into a Game](https://www.youtube.com/watch?v=s6tLGo9yij0)
 * [COBOL's youth culture](https://techbeacon.com/app-dev-testing/cobols-youth-culture)
