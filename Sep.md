@@ -1,5 +1,6 @@
 worth checking:
 
+* [How I’m a Productive Programmer With a Memory of a Fruit Fly](https://hynek.me/articles/productive-fruit-fly-programmer/)
 * [The new standard for interactive graphics](https://rive.app/)
 * [NEWT-01](https://eu.mouser.com/ProductDetail/Phambili/NEWT-01?qs=Li%252BoUPsLEnueTLbjz6GTXQ%3D%3D)
 * [sma-q2-smart-watch-is-completely-hackable](https://hackaday.com/2020/01/30/sma-q2-smart-watch-is-completely-hackable/)
