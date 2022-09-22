@@ -1,5 +1,6 @@
 worth checking:
 
+* [Ask HN: Do you regret being a generalist? | Hacker News](https://news.ycombinator.com/item?id=32920577)
 * www.abortretry.fail
 * [Project Naptha in-browser OCR](https://projectnaptha.com/)
 * [Upcyling a 40-year-old Tandy Model 100 Portable Computer ](https://spectrum.ieee.org/upcycle-a-vintage-lcd)
