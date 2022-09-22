@@ -1,5 +1,6 @@
 worth checking:
 
+* [Project Naptha in-browser OCR](https://projectnaptha.com/)
 * [Upcyling a 40-year-old Tandy Model 100 Portable Computer ](https://spectrum.ieee.org/upcycle-a-vintage-lcd)
 * [How I’m a Productive Programmer With a Memory of a Fruit Fly](https://hynek.me/articles/productive-fruit-fly-programmer/)
 * [The new standard for interactive graphics](https://rive.app/)
