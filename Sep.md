@@ -1,5 +1,6 @@
 worth checking:
 
+* [nightdrive Stanley](https://incoherency.co.uk/blog/stories/nightdrive.html)
 * [Ask HN: Do you regret being a generalist? | Hacker News](https://news.ycombinator.com/item?id=32920577)
 * www.abortretry.fail
 * [Project Naptha in-browser OCR](https://projectnaptha.com/)
