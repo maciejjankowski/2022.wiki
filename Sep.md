@@ -1,5 +1,6 @@
 worth checking:
 
+* [your-work-matters-build-your-schedule-accordingly Cal Newport](https://www.calnewport.com/blog/2022/09/20/your-work-matters-build-your-schedule-accordingly/)
 * [datasciencefromzero.com](https://datasciencefromzero.com)
 * [nightdrive Stanley](https://incoherency.co.uk/blog/stories/nightdrive.html)
 * [Ask HN: Do you regret being a generalist? | Hacker News](https://news.ycombinator.com/item?id=32920577)
