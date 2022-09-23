@@ -1,5 +1,6 @@
 worth checking:
 
+* [onday-master-class-how-to-reduce-stress-and-get-more-done-by-building-an-autopilot-schedule/ Cal Newport](https://www.calnewport.com/blog/2008/04/07/monday-master-class-how-to-reduce-stress-and-get-more-done-by-building-an-autopilot-schedule/)
 * [your-work-matters-build-your-schedule-accordingly Cal Newport](https://www.calnewport.com/blog/2022/09/20/your-work-matters-build-your-schedule-accordingly/)
 * [datasciencefromzero.com](https://datasciencefromzero.com)
 * [nightdrive Stanley](https://incoherency.co.uk/blog/stories/nightdrive.html)
