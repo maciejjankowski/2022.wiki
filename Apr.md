@@ -1,88 +1,90 @@
-worth checking:
+# Apr 2022
 
-* [How to measure motivation and work flow?](https://forum.quantifiedself.com/t/how-to-measure-motivation-and-work-flow/5719/4)
-* [Dwie rzeczy niezbędne do osiągnięcia sukcesu](https://michalguzowski.pl/sukces/)
-* [A w 2022 chciałbym…](https://michalguzowski.pl/chcialbym/)
-* [12 lekcji które pozwoliły mi być ultra produktywnym i lepiej zarządzać swoimi priorytetami](https://zaprojektujswojezycie.pl/12-lekcji/)
-* [
-zaprojektuj swoje życie](https://www.youtube.com/watch?v=tm48faxbb_w)
-* [Od zera do startupu generującego ponad milion złotych miesięcznie – Dietly.pl](https://zaprojektujswojbiznes.pl/kategoria/zaprojektuj-swoje-zycie/)
-* [Ask HN: Dealing with Career Mistakes | Hacker News](https://news.ycombinator.com/item?id=31203186)
-* [Bowden's Hobby Circuits](http://www.bowdenshobbycircuits.info/)
-* [Cool Things People Do With Their Blogs](https://brainbaking.com/post/2022/04/cool-things-people-do-with-their-blogs/)
-* [Ribs](https://hvoyaaudio.itch.io/ribs) [[audio]] [[music]]
-* [~rabbits/noton](https://git.sr.ht/~rabbits/noton)
-* [VELES New open source tool for binary data analysis](https://codisec.com/veles/)
-* [It Took Me 10 Years to Understand Entropy, Here is What I Learned.](https://www.cantorsparadise.com/it-took-me-10-years-to-understand-entropy-here-is-what-i-learned-b2d51e8ccd4c)
-* [How I Earned $160,000 in Passive Income from Writing Non-fiction Books](https://greglim81.medium.com/how-i-earned-160-000-in-passion-income-from-writing-non-fiction-books-8ce26b6e2635)
-* [Be careful with that thing, it’s a confidential coffee maker](https://devblogs.microsoft.com/oldnewthing/20220426-00/?p=106528)
-* [Researchers develop a paper-thin loudspeaker](https://news.mit.edu/2022/low-power-thin-loudspeaker-0426)
-* [Coordination Headwind - How Organizations Are Like Slime Molds](https://komoroske.com/slime-mold/)
-* [Ask HN: Which small video editor do you use? | Hacker News](https://news.ycombinator.com/item?id=31179678)
-* [learning JQ](https://www.youtube.com/results?search_query=szymon+jq)
-* [zq](https://zed.brimdata.io/docs/commands/zq/)
-* [who's  a new public forum for curious, intriguing, and spirited conversation. ?](https://sqwok.im/)
-* [Google Scanned Objects: A High-Quality Dataset of 3D Scanned Household Items Week!](https://arxiv.org/abs/2204.11918)
-* [Playground for GPT text generation engine](https://textsynth.com/playground.html)
-* [Learning SQL for greater good](https://www.craigkerstiens.com/2019/02/12/sql-one-of-the-most-valuable-skills/)
-* [hexells animation](https://znah.net/hexells/#5)
-* [A simple knob element for react](https://reactjsexample.com/a-simple-knob-element-for-react/) [[nd2]]
-* [Beginners Guide to 0day/CVE AppSec Research](https://0xboku.com/2021/09/14/0dayappsecBeginnerGuide.html) [[hacking]]
-* [Electronics Explained](https://www.sciencedirect.com/book/9780128116418/electronics-explained)
-* [app for restaurant food ready beeper](./ideas.md)
-* [Art of the Teams Maturity Scan](https://www.artofteams.net/art-of-teams-maturity-scan/)
-* [Art of Teams Maturity Scan](https://community.artofteams.net/c/resources/art-of-teams-maturity-scan)
-* [The art of teams book](https://www.amazon.com/dp/9082868822)[[books]]
-* [Why Is Inflammation a Dangerous Necessity?](https://www.quantamagazine.org/why-is-inflammation-a-dangerous-necessity-20220420/)
-* [Caleb sponsorware or make money on software](https://calebporzio.com/i-just-hit-dollar-100000yr-on-github-sponsors-heres-how-i-did-it)
-* [useful websites {](https://www.insanelyusefulwebsites.com/)
-* [Psilocybin study enrolls clinicians with COVID-linked blues](https://newsroom.uw.edu/news/psilocybin-study-enrolls-clinicians-covid-linked-blues)
-* [Setting up the Raspberry Pi for Pd (1) – allocate more RAM to CPU](https://guitarextended.wordpress.com/2012/09/11/setting-up-the-raspberry-pi-for-pd-1-allocate-more-ram-to-cpu/)
-* [
-raspberry pi to guitar ](https://www.youtube.com/watch?v=Fu0Qsz2h3HE)
-* [Getting Started neurosymbolic language ](https://scallop-lang.github.io/tutorial.html#section-0)
-[[programming]]
-* [Software Developer Recruitment From Hell](https://agex.co.zw/software-developer-recruitment-from-hell/)
-* [How to Write More Clearly,
-Think More Clearly, and
-Learn Complex Material More Easily](http://www.covingtoninnovations.com/mc/WriteThinkLearn.pdf)
-* [Introducing a16z START](https://a16z.com/2022/04/18/introducing-a6z-start/)
- [[startup]]
-* [Download Spotify tracks to Ogg Vorbis (with a premium account)](https://github.com/pisto/oggify)
-* [NINJAM is open source (GPL) software to allow people to make real music together via the Internet](https://www.cockos.com/ninjam/)
-* [Ask HN: How to identify niche fields that would flourish with the aid of tech? | Hacker News](https://news.ycombinator.com/item?id=30984690)
-* [PiGlass v2](https://learn.adafruit.com/piglass-v2-wearable-raspberry-pi-computer?view=all)
+59 links - Work 32 · Music 10 · Fun 5 · Life 12
 
-* video-diffusion.github.io
-* [LEVITATE THE NE555 WAY](https://hackaday.com/2022/04/04/levitate-the-ne555-way/)
-* [The Open Graph Viz Platform](https://gephi.org/)
-* [Cascade is a live-coding environment](https://raphaelbastide.com/cascade/)
-* [Tell HN: I run a Google Colab clone in my Basement, and it's great for AI :) | Hacker News](https://news.ycombinator.com/item?id=30909178)
-* [Musical MIDI Accompaniment](https://www.mellowood.ca/mma/) [[music]]
-* [Xanadu Hypertext Documents
-1b](https://sentido-labs.com/en/library/201904240732/Xanadu%20Hypertext%20Documents.html)
-* [x86matthew - AudioTransmit - Transmitting data between computers using audio](https://www.x86matthew.com/view_post?id=audio_transmit)
-* [Refusing to apologize can have psychological benefits (and we issue no mea culpa for this research finding)](https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.1901)
-* [Mataroa blog engine](https://mataroa.blog/)
-* [a-new-wrinkle-on-wooden-ribbon-microphones](https://hackaday.com/2022/03/30/a-new-wrinkle-on-wooden-ribbon-microphones/)
-* [Selfhosted tech starter pack for development of new project or startup tldr-devops
-/
-startpack
-Public](https://github.com/tldr-devops/startpack)
-* [Full Context Software Development](https://www.fullcontextdevelopment.com/)
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **B** [Mataroa: Minimalist Blogging Platform](https://mataroa.blog/) - Simple, clean blogging platform designed for writers wanting distraction-free publishing and sharing.  · [#blogging](Index-by-Tag#blogging) [#content-publishing](Index-by-Tag#content-publishing) [#minimalist](Index-by-Tag#minimalist)
+* **B** [Gephi: Open-Source Graph Visualization Platform](https://gephi.org/) - Leading open-source software for visualizing and exploring network graphs and complex relationships.  · [#graph-viz](Index-by-Tag#graph-viz) [#network-analysis](Index-by-Tag#network-analysis) [#data-visualization](Index-by-Tag#data-visualization)
+* **B** [Introducing a16z START](https://a16z.com/2022/04/18/introducing-a6z-start/) - Funding and mentorship program for early-stage founders with up to $1M funding and network access.  · [#startup-funding](Index-by-Tag#startup-funding) [#venture-capital](Index-by-Tag#venture-capital) [#founder-program](Index-by-Tag#founder-program)
+* **B** [startpack: Selfhosted Tech Starter for Development](https://github.com/tldr-devops/startpack) - Pre-configured starter pack of open-source tools for new project or startup infrastructure setup.  · [#devops](Index-by-Tag#devops) [#infrastructure](Index-by-Tag#infrastructure) [#open-source](Index-by-Tag#open-source)
+* **B** [Coordination Headwind: Organizations as Slime Molds](https://komoroske.com/slime-mold/) - Systems perspective on how organizational dysfunction emerges despite individual competence.  · [#organizational-dynamics](Index-by-Tag#organizational-dynamics) [#systems-thinking](Index-by-Tag#systems-thinking) [#management](Index-by-Tag#management)
+* **B** [Google Scanned Objects: 3D Household Items Dataset](https://arxiv.org/abs/2204.11918) - Open-source dataset of photo-realistic 3D scanned objects for computer vision and robotics.  · [#computer-vision](Index-by-Tag#computer-vision) [#3d-models](Index-by-Tag#3d-models) [#machine-learning](Index-by-Tag#machine-learning) · [M](For-Maciek)
+* **B** [Zaprojektuj Swój Biznes – Business Design](https://zaprojektujswojbiznes.pl/kategoria/zaprojektuj-swoje-zycie/) - Polish entrepreneurship platform covering startup building to seven-figure monthly revenue.  · [#polish](Index-by-Tag#polish) [#startup](Index-by-Tag#startup) [#business-growth](Index-by-Tag#business-growth) · [M](For-Maciek)
+* **B** [TextSynth Playground – LLM Text Completion](https://textsynth.com/playground.html) - Web playground for experimenting with large language model text completion and generation.  · [#llm](Index-by-Tag#llm) [#text-generation](Index-by-Tag#text-generation) [#ai-tools](Index-by-Tag#ai-tools)
+* **B** [Beginners Guide to 0day and CVE AppSec Research](https://0xboku.com/2021/09/14/0dayappsecBeginnerGuide.html) - Introduction to application security vulnerability research and CVE discovery techniques.  · [#security-research](Index-by-Tag#security-research) [#cve](Index-by-Tag#cve) [#appsec](Index-by-Tag#appsec)
+* **B** [SQL: One of the Most Valuable Technical Skills](https://www.craigkerstiens.com/2019/02/12/sql-one-of-the-most-valuable-skills/) - Career perspective on SQL's enduring importance and utility for technical professionals.  · [#sql](Index-by-Tag#sql) [#database](Index-by-Tag#database) [#career-skills](Index-by-Tag#career-skills)
+* **B** [zq – Zed Language Pipeline Analytics Tool](https://zed.brimdata.io/docs/commands/zq/) - Command-line tool using Zed Language for pipeline-style search and data analytics.  · [#zed-language](Index-by-Tag#zed-language) [#data-analytics](Index-by-Tag#data-analytics) [#command-line-tools](Index-by-Tag#command-line-tools)
+* **B** [Ask HN: Dealing with Career Mistakes](https://news.ycombinator.com/item?id=31203186) - Discussion on career pivots and management decisions from Hacker News community.  · [#career](Index-by-Tag#career) [#management](Index-by-Tag#management) [#decision-making](Index-by-Tag#decision-making)
+* **B** [Cool Things People Do With Their Blogs](https://brainbaking.com/post/2022/04/cool-things-people-do-with-their-blogs/) - Exploration of creative and surprising uses found in independent personal blogs.  · [#blogging](Index-by-Tag#blogging) [#web-communities](Index-by-Tag#web-communities) [#independent-web](Index-by-Tag#independent-web)
+* **B** [Scallop – Neurosymbolic Language Tutorial](https://scallop-lang.github.io/tutorial.html#section-0) - Introduction to Scallop language for neurosymbolic AI programming and reasoning.  · [#neurosymbolic-ai](Index-by-Tag#neurosymbolic-ai) [#programming-language](Index-by-Tag#programming-language) [#tutorial](Index-by-Tag#tutorial)
+* **B** [Ask HN: Best Small Video Editor Recommendations](https://news.ycombinator.com/item?id=31179678) - Hacker News discussion of lightweight video editing tools for product creation.  · [#video-editing](Index-by-Tag#video-editing) [#tools](Index-by-Tag#tools) [#software](Index-by-Tag#software) · [M](For-Maciek)
+* **B** [Be Careful With That Thing, It's a Confidential Coffee Maker](https://devblogs.microsoft.com/oldnewthing/20220426-00/?p=106528) - Humorous yet insightful post about confidentiality levels and security mindset.  · [#security](Index-by-Tag#security) [#humor](Index-by-Tag#humor) [#systems-thinking](Index-by-Tag#systems-thinking)
+* **C** [Ask HN: Niche Fields That Would Flourish With Tech](https://news.ycombinator.com/item?id=30984690) - Discussion thread exploring underserved domains and opportunities for technological innovation and disruption.  · [#startup-ideas](Index-by-Tag#startup-ideas) [#market-analysis](Index-by-Tag#market-analysis) [#tech-opportunity](Index-by-Tag#tech-opportunity)
+* **C** [Full Context Development: The Next Level of Programming](https://www.fullcontextdevelopment.com/) - Course or resource teaching profitable software engineering practices and writing code that sells.  · [#software-engineering](Index-by-Tag#software-engineering) [#business](Index-by-Tag#business) [#coding](Index-by-Tag#coding)
+* **C** [Tell HN: Running a Google Colab Clone in My Basement](https://news.ycombinator.com/item?id=30909178) - DIY approach to running cost-effective AI compute infrastructure similar to Google Colab locally.  · [#ai-compute](Index-by-Tag#ai-compute) [#infrastructure](Index-by-Tag#infrastructure) [#cost-optimization](Index-by-Tag#cost-optimization)
+* **C** [Art of Teams Maturity Scan](https://www.artofteams.net/art-of-teams-maturity-scan/) - Diagnostic tool to assess team maturity and suggest organizational development steps.  · [#team-development](Index-by-Tag#team-development) [#organizational-health](Index-by-Tag#organizational-health) [#assessment](Index-by-Tag#assessment)
+* **C** [Xanadu Hypertext Documents](https://sentido-labs.com/en/library/201904240732/Xanadu%20Hypertext%20Documents.html) - Archive of Ted Nelson's visionary hypertext system concepts predating the modern web.  · [#hypertext](Index-by-Tag#hypertext) [#computing-history](Index-by-Tag#computing-history) [#ted-nelson](Index-by-Tag#ted-nelson)
+* **C** [The Art of Teams: Helping Teams Create Value](https://www.amazon.com/dp/9082868822) - Management book on building effective teams and creating organizational value.  · [#teams](Index-by-Tag#teams) [#management](Index-by-Tag#management) [#organizational-dynamics](Index-by-Tag#organizational-dynamics)
+* **C** [React Simple Knob – UI Control Component](https://reactjsexample.com/a-simple-knob-element-for-react/) - Lightweight React component for creating rotary knob and dial UI controls.  · [#react](Index-by-Tag#react) [#ui-components](Index-by-Tag#ui-components) [#web-development](Index-by-Tag#web-development)
+* **C** [Insanely Useful Websites – October 2023](https://www.insanelyusefulwebsites.com/) - Curated list of useful websites and web tools updated regularly.  · [#resource-aggregator](Index-by-Tag#resource-aggregator) [#tools](Index-by-Tag#tools) [#websites](Index-by-Tag#websites)
+* **C** [Learning JQ – Szymon Tutorial Videos](https://www.youtube.com/results?search_query=szymon+jq) - (unverified - page not reachable)  · [#jq](Index-by-Tag#jq) [#json](Index-by-Tag#json) [#command-line-tools](Index-by-Tag#command-line-tools)
+* **D** [Art of Teams Community – Maturity Scan Resources](https://community.artofteams.net/c/resources/art-of-teams-maturity-scan) - (unverified - page not reachable)  · [#team-development](Index-by-Tag#team-development) [#community](Index-by-Tag#community)
+* **D** [AudioTransmit: Transmitting Data Between Computers Using Audio](https://www.x86matthew.com/view_post?id=audio_transmit) - (unverified - page not reachable)  · [#audio-signal-processing](Index-by-Tag#audio-signal-processing) [#networking](Index-by-Tag#networking) [#diy-networking](Index-by-Tag#diy-networking)
+* **D** [How I Earned $160,000 in Passive Income from Writing](https://greglim81.medium.com/how-i-earned-160-000-in-passion-income-from-writing-non-fiction-books-8ce26b6e2635) - (unverified - page not reachable)  · [#writing](Index-by-Tag#writing) [#passive-income](Index-by-Tag#passive-income) [#non-fiction](Index-by-Tag#non-fiction)
+* **D** [How to Write More Clearly, Think More Clearly, and Learn](http://www.covingtoninnovations.com/mc/WriteThinkLearn.pdf) - (unverified - page not reachable)  · [#writing](Index-by-Tag#writing) [#learning](Index-by-Tag#learning) [#productivity](Index-by-Tag#productivity) · `dead`
+* **D** [Software Developer Recruitment From Hell](https://agex.co.zw/software-developer-recruitment-from-hell/) - (unverified - page not reachable)  · [#recruitment](Index-by-Tag#recruitment) [#hiring](Index-by-Tag#hiring) [#career](Index-by-Tag#career)
+* **D** [VELES – Open Source Binary Data Analysis](https://codisec.com/veles/) - (unverified - page not reachable)  · [#binary-analysis](Index-by-Tag#binary-analysis) [#reverse-engineering](Index-by-Tag#reverse-engineering) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **D** [~rabbits/noton – SourceHut Project](https://git.sr.ht/~rabbits/noton) - (unverified - page not reachable)  · [#open-source](Index-by-Tag#open-source) [#tool](Index-by-Tag#tool) [#development](Index-by-Tag#development) · [M](For-Maciek) · [archived](https://web.archive.org/web/20260617182015/https://git.sr.ht/~rabbits/noton)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **B** [NINJAM: Collaborative Internet Music Jam Software](https://www.cockos.com/ninjam/) - Open-source GPL software enabling real-time music collaboration over the internet with latency compensation.  · [#music-collaboration](Index-by-Tag#music-collaboration) [#jam-session](Index-by-Tag#jam-session) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **B** [MMA: Musical MIDI Accompaniment System](https://www.mellowood.ca/mma/) - Software tool for generating automated MIDI accompaniments to musical performances and compositions.  · [#midi](Index-by-Tag#midi) [#music-composition](Index-by-Tag#music-composition) [#accompaniment](Index-by-Tag#accompaniment) · [M](For-Maciek)
+* **B** [A New Wrinkle On Wooden Ribbon Microphones](https://hackaday.com/2022/03/30/a-new-wrinkle-on-wooden-ribbon-microphones/) - DIY microphone construction techniques using wooden materials for custom ribbon microphone design.  · [#diy-audio](Index-by-Tag#diy-audio) [#microphone](Index-by-Tag#microphone) [#audio-hardware](Index-by-Tag#audio-hardware) · [M](For-Maciek)
+* **B** [Lofi: Lo-Fi Music Experience](https://lofi.co/) - Lo-fi music streaming platform providing ambient beats designed for study, focus, and relaxation.  · [#lo-fi-music](Index-by-Tag#lo-fi-music) [#streaming](Index-by-Tag#streaming) [#focus-music](Index-by-Tag#focus-music)
+* **B** [MIT Develops Paper-Thin Loudspeaker Technology](https://news.mit.edu/2022/low-power-thin-loudspeaker-0426) - MIT research on ultrathin loudspeaker fabrication enabling surfaces as active audio sources.  · [#audio](Index-by-Tag#audio) [#speaker-design](Index-by-Tag#speaker-design) [#materials-science](Index-by-Tag#materials-science) · [M](For-Maciek)
+* **B** [Cascade: Live-Coding CSS as Sound](https://raphaelbastide.com/cascade/) - Browser-based live-coding environment converting CSS rules into audio output in real time.  · [#live-coding](Index-by-Tag#live-coding) [#audio-synthesis](Index-by-Tag#audio-synthesis) [#creative-coding](Index-by-Tag#creative-coding) · [M](For-Maciek)
+* **C** [Setting Up Raspberry Pi for Pure Data (Pd)](https://guitarextended.wordpress.com/2012/09/11/setting-up-the-raspberry-pi-for-pd-1-allocate-more-ram-to-cpu/) - Dated tutorial on configuring Raspberry Pi for audio synthesis with Pure Data.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#pure-data](Index-by-Tag#pure-data) [#audio-synthesis](Index-by-Tag#audio-synthesis) · [M](For-Maciek)
+* **C** [Raspberry Pi to Guitar](https://www.youtube.com/watch?v=Fu0Qsz2h3HE) - (unverified - page not reachable)  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#guitar](Index-by-Tag#guitar) [#audio-electronics](Index-by-Tag#audio-electronics) · [M](For-Maciek)
+* **C** [Ribs by hvoya audio](https://hvoyaaudio.itch.io/ribs) - (unverified - page not reachable)  · [#audio](Index-by-Tag#audio) [#music-software](Index-by-Tag#music-software) [#itch-io](Index-by-Tag#itch-io) · [M](For-Maciek)
+* **D** [oggify: Spotify to Ogg Vorbis Downloader](https://github.com/pisto/oggify) - (unverified - page not reachable)  · [#spotify](Index-by-Tag#spotify) [#audio-conversion](Index-by-Tag#audio-conversion) [#ogg-vorbis](Index-by-Tag#ogg-vorbis) · [M](For-Maciek) · [archived](https://web.archive.org/web/20220420002747/https://github.com/pisto/oggify)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Levitate The NE555 Way: Ultrasonic Levitation](https://hackaday.com/2022/04/04/levitate-the-ne555-way/) - NE555-based ultrasonic levitation system creating standing waves to suspend lightweight objects in air.  · [#electronics](Index-by-Tag#electronics) [#ne555](Index-by-Tag#ne555) [#ultrasonic](Index-by-Tag#ultrasonic) · [M](For-Maciek)
+* **B** [PiGlass v2: DIY Wearable Raspberry Pi Computer](https://learn.adafruit.com/piglass-v2-wearable-raspberry-pi-computer?view=all) - Wearable Linux computer with bone-conduction audio, 720p display, POV camera, and gamepad control.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#wearable](Index-by-Tag#wearable) [#diy-hardware](Index-by-Tag#diy-hardware) · [M](For-Maciek)
+* **B** [Hexells – Self-Organizing Cellular System](https://znah.net/hexells/#5) - Interactive generative art exploring emergent behavior from individual cell communication.  · [#generative-art](Index-by-Tag#generative-art) [#cellular-automata](Index-by-Tag#cellular-automata) [#interactive-art](Index-by-Tag#interactive-art) · [M](For-Maciek)
+* **B** [Electronics Explained, Second Edition](https://www.sciencedirect.com/book/9780128116418/electronics-explained) - Systems-based textbook covering electronics fundamentals, circuits, and component types.  · [#electronics](Index-by-Tag#electronics) [#fundamentals](Index-by-Tag#fundamentals) [#reference](Index-by-Tag#reference) · [M](For-Maciek)
+* **D** [Bowden's Hobby Circuits](http://www.bowdenshobbycircuits.info/) - (unverified - page not reachable)  · [#electronics](Index-by-Tag#electronics) [#circuits](Index-by-Tag#circuits) [#hobby](Index-by-Tag#hobby) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/) - Review of ADHD workplace dynamics and strategies for supporting neurodivergent colleagues effectively.  · [#adhd](Index-by-Tag#adhd) [#neurodiversity](Index-by-Tag#neurodiversity) [#workplace](Index-by-Tag#workplace)
+* **B** [Irish Coast: Ocean Waves, Wind and Rain Noise](https://mynoise.net/NoiseMachines/windSeaRainNoiseGenerator.php) - Generative ambient soundscape blending ocean waves, wind, and rain for focus and relaxation.  · [#ambient-sound](Index-by-Tag#ambient-sound) [#focus-tool](Index-by-Tag#focus-tool) [#productivity](Index-by-Tag#productivity)
+* **B** [Psilocybin Study for Clinicians with COVID-Related Depression](https://newsroom.uw.edu/news/psilocybin-study-enrolls-clinicians-covid-linked-blues) - University of Washington clinical trial studying psilocybin for pandemic-induced depression.  · [#mental-health](Index-by-Tag#mental-health) [#research](Index-by-Tag#research) [#psychedelics](Index-by-Tag#psychedelics)
+* **B** [Quantified Self: Measuring Motivation and Flow](https://forum.quantifiedself.com/t/how-to-measure-motivation-and-work-flow/5719/4) - Forum discussion on tracking attention return and flow state using meditation metrics.  · [#quantified-self](Index-by-Tag#quantified-self) [#productivity](Index-by-Tag#productivity) [#flow-state](Index-by-Tag#flow-state)
+* **B** [Why Is Inflammation a Dangerous Necessity? – Quanta](https://www.quantamagazine.org/why-is-inflammation-a-dangerous-necessity-20220420/) - Immunology explainer on inflammation's protective role and risks when unbalanced.  · [#health](Index-by-Tag#health) [#immunology](Index-by-Tag#immunology) [#science](Index-by-Tag#science)
+* **B** [It Took Me 10 Years to Understand Entropy](https://www.cantorsparadise.com/it-took-me-10-years-to-understand-entropy-here-is-what-i-learned-b2d51e8ccd4c) - Deep exploration of entropy from physics perspective, Big Bang to heat death.  · [#entropy](Index-by-Tag#entropy) [#physics](Index-by-Tag#physics) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **C** [Refusing to Apologize Can Have Psychological Benefits](https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.1901) - Academic research examining psychological and social consequences of apologizing versus refusing to apologize.  · [#psychology](Index-by-Tag#psychology) [#social-dynamics](Index-by-Tag#social-dynamics) [#research](Index-by-Tag#research)
+* **C** [Dwie rzeczy niezbędne do osiągnięcia sukcesu](https://michalguzowski.pl/sukces/) - Polish CEO reflection on two essential factors for success: perseverance and people.  · [#polish](Index-by-Tag#polish) [#success](Index-by-Tag#success) [#motivation](Index-by-Tag#motivation)
+* **C** [A w 2022 chciałbym... (And in 2022 I Want...)](https://michalguzowski.pl/chcialbym/) - Polish reflections on personal goals and accepting what cannot be controlled.  · [#polish](Index-by-Tag#polish) [#personal-development](Index-by-Tag#personal-development) [#goals](Index-by-Tag#goals)
+* **C** [sqwok – Public Forum for Curious Conversation](https://sqwok.im/) - Internet forum platform for discussions on intriguing and spirited topics.  · [#social-forum](Index-by-Tag#social-forum) [#community](Index-by-Tag#community) [#conversation](Index-by-Tag#conversation)
+* **C** [Zaprojektuj Swoje Życie (Design Your Life)](https://www.youtube.com/watch?v=tm48faxbb_w) - (unverified - page not reachable)  · [#polish](Index-by-Tag#polish) [#productivity](Index-by-Tag#productivity) [#video](Index-by-Tag#video)
+* **D** [12 Lekcji do Ultra Produktywności](https://zaprojektujswojezycie.pl/12-lekcji/) - (unverified - page not reachable)  · [#polish](Index-by-Tag#polish) [#productivity](Index-by-Tag#productivity) [#self-improvement](Index-by-Tag#self-improvement) · [archived](https://web.archive.org/web/20221205184217/https://zaprojektujswojezycie.pl/12-lekcji/)
 
 
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+<!-- curator-nav -->
 
-## Tools
-* [app to fight depression](https://wuju.app/#!/topics/intro)
-* [job is done](https://jobs-done.vercel.app/)
-* [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
-* [grid goal](https://www.gridgoal.com/) | [I built a web app inspired by the 4 Disciplines of Execution for goal completion (gridgoal.com)](https://news.ycombinator.com/item?id=29621492)
-* [ADHD accomodation guide](https://adhdatwork.add.org/adhd-accommodation-guide/)
-* [#5: Review: Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/)
+**2022**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-* [Z Type typing game](https://zty.pe/)
-* [Irish coast sounds](https://mynoise.net/NoiseMachines/windSeaRainNoiseGenerator.php)
-* [lo-fi cafe](https://lofi.co/)
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

@@ -1,90 +1,86 @@
-worth checking:
+# Mar 2022
 
-* [🎭 The Tragedy of the Logitech Squeezebox](https://tylercipriani.com/blog/2022/03/27/my-home-assistant-music-cube/)
-* [I built a receipt printer for GitHub issues](https://aschmelyun.com/blog/i-built-a-receipt-printer-for-github-issues/)
-* [Out of Context!](https://www.outofcontext.party/lobby/ld9j)
-* [All The Music: the Megamix](https://www.royvanrijn.com/blog/2022/03/all-the-music-megamix/)
-* [Cooking For Engineers®](http://www.cookingforengineers.com/)
-* [Micro startups for sale Microns 🚀](https://www.microns.io//)
-* [So, you want to be a darknet drug lord...](https://pastebin.com/raw/GrV3uYh5)
-* [Building a No-Code Toxicity Classifier — by Chatting with GitHub Copilot](https://www.surgehq.ai/blog/building-a-no-code-toxicity-classifier-by-talking-to-copilot)
-* [e-ink calendar](https://www.engineersneedart.com/systemsix/systemsix.html) [[eink]][[epaper]]
-* [OLD PRINTER BECOMES DIRECT LASER LITHOGRAPHY MACHINE](https://hackaday.com/2022/03/22/old-printer-becomes-direct-laser-lithography-machine/)
-* [Ask HN: Why are some soundtracks of movies so powerful? | Hacker News](https://news.ycombinator.com/item?id=30773294)
-* [Detecting pitch with the Web Audio API and autocorrelation](https://alexanderell.is/posts/tuner/)
-* [Literate programming is much more than commenting code](https://justinmeiners.github.io/literate-programming/)
-* [My guiding principles after 20 years of programming](https://alexewerlof.medium.com/my-guiding-principles-after-20-years-of-programming-a087dc55596c)
-* [LEARN ALL ABOUT WRITING A PUBLISHED TECHNICAL BOOK, FROM IDEA TO PRINT](https://hackaday.com/2022/03/19/learn-all-about-writing-a-published-technical-book-from-idea-to-print/)
-* [A SWEET MINI DESKTOP ROBOT THAT TICKS ALL THE BOXES](https://hackaday.com/2022/03/20/__trashed-6/)
-* [THERMOCHROMIC FOIL](https://hackaday.com/2022/03/21/celebrating-the-infinity-of-pi-day-with-thermochromic-foil/)
-* [A Better Way to Divide the Pie ](https://insights.som.yale.edu/insights/better-way-to-divide-the-pie)
-* [mitmproxy is a free and open source interactive HTTPS proxy.](https://mitmproxy.org/)
-* [Keyboard-controlled music sequencer, sampler, and synth kofigumbs
-/
-typebeat
-Public](https://github.com/kofigumbs/typebeat)
-* [Melrōse, a language to program and play music](http://ernestmicklei.com/melrose/introduction_melrose/)
-* [GLICOL computer music language](https://glicol.org/)
-[[music]]
-* [
-nerf defense system](https://www.youtube.com/watch?v=wF-f_AdCxl0)
-* [Driving TFEL with RP2040: Offloading the CPU step by step](https://www.zephray.me/post/rpi_pico_driving_el/)
-* [GoodVids - Find your next favorite video](https://www.goodvids.so/)
-* [Find More Ways to Be an Outsider](https://www.theatlantic.com/family/archive/2022/03/being-an-outsider-benefits-third-culture-kids/627011/)
-* [Ask the Expert: What Are the Basics of Pricing?](https://www.workshopmag.com/pricing-basics/)
-* [Ask HN: How are you preparing yourself for a recession? | Hacker News](https://news.ycombinator.com/item?id=22527383)
-* [Ask HN: What tips do you have for weathering a recession? | Hacker News](https://news.ycombinator.com/item?id=15798401)
-* [Ask HN: How can I prepare for hard economic times | Hacker News](https://news.ycombinator.com/item?id=30670110)
-* [The Light Herder](https://www.thelightherder.com/)
-* [New GPT-3 Capabilities:
-Edit & Insert](https://openai.com/blog/gpt-3-edit-insert/)
-* [Ask HN: How can I prepare for hard economic times | Hacker News](https://news.ycombinator.com/item?id=30670110)
-* [kindleServer edgartaor
-/
-kindleServer
-Public](https://github.com/edgartaor/kindleServer)
-* [Ask HN: Any weird tips for weight loss? | Hacker News](https://news.ycombinator.com/item?id=30617118)
-* [Learn how to build a profitable microstartup
-as a solo developer](https://microfounder.com/join)
-* [How to get the most out of your 1:1s](https://erik.wiffin.com/posts/how-to-get-the-most-out-of-your-11s/)
-* [Your own digital voice-assistant S.E.P.I.A.](https://sepia-framework.github.io/)
-* [Smile detection with OpenCV, Keras, and TensorFlow](https://pyimagesearch.com/2021/07/14/smile-detection-with-opencv-keras-and-tensorflow/)
-* [Generative Flow Networks](https://yoshuabengio.org/2022/03/05/generative-flow-networks/)
-### * [How To Make (almost) Anything HTMAA 2020](https://fab.cba.mit.edu/classes/863.20/)
-* [led lighting adventures](https://blog.plover.com/tech/corn-bulbs.html)
-* [Tuple's Pair Programming Guide](https://tuple.app/pair-programming-guide/antipatterns)
-* [Ask HN: Are there “regular” SWE jobs that pay $200k+? | Hacker News](https://news.ycombinator.com/item?id=30583030)
-* [Flow-based visual scripting for Python leon-thomm
-/
-Ryven
-Public](https://github.com/leon-thomm/Ryven)
-* [DevTerm | ClockworkPi](https://www.clockworkpi.com/devterm) [[tiny computer]]
-* [job interview](https://twitter.com/catballar/status/1499036814044286977)
-* [degoogle](https://degoogle.jmoore.dev/)
-* [LESSMILK | GAME: ALMOST PONG](https://www.lessmilk.com/almost-pong/)
-* [inkycal-build-v1](https://www.tindie.com/products/aceisace4444/inkycal-build-v1/)
-* [armachat-lora-messenger-with-raspberry-pi-pico](https://www.tindie.com/products/bobricius/armachat-lora-messenger-with-raspberry-pi-pico/?utm_source=hackaday&utm_medium=link&utm_campaign=fromstore)
-* [Interesting Things](https://bengtan.com/interesting-things/)
-* [Ask HN: Single-person creations that have stood the test of time? | Hacker News](https://news.ycombinator.com/item?id=30500188)
-* [history of clojure](https://download.clojure.org/papers/clojure-hopl-iv-final.pdf)
-* [Welcome to Pinboard! social bookmarking](https://pinboard.in/)
-* [How to Grow Stunning Crystals at Home With Fertilizer](https://crystalverse.com/growing-crystals/)
+55 links - Work 24 · Music 6 · Fun 15 · Life 10
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [mitmproxy: Interactive HTTPS Proxy](https://mitmproxy.org/) - Free open-source tool for intercepting and debugging HTTPS traffic in real time.  · [#dev-tools](Index-by-Tag#dev-tools) [#debugging](Index-by-Tag#debugging) [#networking](Index-by-Tag#networking) · [M](For-Maciek)
+* **B** [Literate Programming Is Much More Than Commenting Code](https://justinmeiners.github.io/literate-programming/) - Explains literate programming as interweaving prose and code for superior documentation and comprehension.  · [#literate-programming](Index-by-Tag#literate-programming) [#code-documentation](Index-by-Tag#code-documentation) [#best-practices](Index-by-Tag#best-practices)
+* **B** [My Guiding Principles After 20 Years of Programming](https://alexewerlof.medium.com/my-guiding-principles-after-20-years-of-programming-a087dc55596c) - Experienced programmer distills two decades of development wisdom into core principles.  · [#programming](Index-by-Tag#programming) [#career](Index-by-Tag#career) [#best-practices](Index-by-Tag#best-practices)
+* **B** [Writing a Published Technical Book: Idea to Print](https://hackaday.com/2022/03/19/learn-all-about-writing-a-published-technical-book-from-idea-to-print/) - Step-by-step walkthrough of publishing a technical book from conception to final print.  · [#technical-writing](Index-by-Tag#technical-writing) [#publishing](Index-by-Tag#publishing) [#book-authoring](Index-by-Tag#book-authoring)
+* **B** [A Better Way to Divide the Pie](https://insights.som.yale.edu/insights/better-way-to-divide-the-pie) - Negotiation framework for achieving fairer value distribution in business agreements.  · [#negotiation](Index-by-Tag#negotiation) [#business-strategy](Index-by-Tag#business-strategy) [#decision-making](Index-by-Tag#decision-making)
+* **B** [MicroFounder: Build Profitable Microstartups Solo](https://microfounder.com/join) - Course and community for solo developers building independent profitable businesses.  · [#indie-business](Index-by-Tag#indie-business) [#entrepreneurship](Index-by-Tag#entrepreneurship) [#solo-dev](Index-by-Tag#solo-dev)
+* **B** [Solid.js Feels Like What I Always Wanted React to Be](https://typeofnan.dev/solid-js-feels-like-what-i-always-wanted-react-to-be/) - Developer review of Solid.js framework as superior, more elegant React alternative.  · [#web-dev](Index-by-Tag#web-dev) [#javascript](Index-by-Tag#javascript) [#frameworks](Index-by-Tag#frameworks)
+* **B** [How to Set Prices for Handmade Goods](https://www.workshopmag.com/pricing-basics/) - Practical pricing framework for handmade products using small-business principles.  · [#pricing](Index-by-Tag#pricing) [#small-business](Index-by-Tag#small-business) [#economics](Index-by-Tag#economics)
+* **B** [New GPT-3 Capabilities: Edit & Insert](https://openai.com/blog/gpt-3-edit-insert/) - Announcement of GPT-3 text editing and insertion features beyond basic completion.  · [#llm](Index-by-Tag#llm) [#gpt-3](Index-by-Tag#gpt-3) [#ai-tools](Index-by-Tag#ai-tools)
+* **B** [SEPIA Framework: Open Personal Voice Assistant](https://sepia-framework.github.io/) - Open-source framework for building custom voice-controlled intelligent assistants.  · [#voice-assistant](Index-by-Tag#voice-assistant) [#ai](Index-by-Tag#ai) [#open-source](Index-by-Tag#open-source)
+* **B** [Ask HN: Single-Person Creations That Stood the Test of Time?](https://news.ycombinator.com/item?id=30500188) - Discussion of impressive solo-authored projects and products with lasting impact.  · [#indie-dev](Index-by-Tag#indie-dev) [#solo-projects](Index-by-Tag#solo-projects) [#inspiration](Index-by-Tag#inspiration) · [M](For-Maciek)
+* **B** [How to Get the Most Out of Your 1:1s](https://erik.wiffin.com/posts/how-to-get-the-most-out-of-your-11s/) - Management guide for running effective one-on-one meetings with direct reports.  · [#management](Index-by-Tag#management) [#team-dynamics](Index-by-Tag#team-dynamics) [#productivity](Index-by-Tag#productivity)
+* **B** [KindleServer: HTML Server with Kindle UI](https://github.com/edgartaor/kindleServer) - Self-hosted server displaying HTML on Kindle browsers with optimized read mode.  · [#dev-tools](Index-by-Tag#dev-tools) [#ebook](Index-by-Tag#ebook) [#reading](Index-by-Tag#reading)
+* **B** [Ryven: Flow-Based Visual Scripting for Python](https://github.com/leon-thomm/Ryven) - Node-based visual programming tool for creating Python workflows graphically.  · [#visual-programming](Index-by-Tag#visual-programming) [#dev-tools](Index-by-Tag#dev-tools) [#python](Index-by-Tag#python)
+* **B** [Smile Detection with OpenCV, Keras, TensorFlow](https://pyimagesearch.com/2021/07/14/smile-detection-with-opencv-keras-and-tensorflow/) - End-to-end tutorial for building facial smile detection using deep learning.  · [#computer-vision](Index-by-Tag#computer-vision) [#deep-learning](Index-by-Tag#deep-learning) [#ml](Index-by-Tag#ml)
+* **B** [Pair Programming Antipatterns](https://tuple.app/pair-programming-guide/antipatterns) - Guide identifying common mistakes and poor practices when pair programming.  · [#pair-programming](Index-by-Tag#pair-programming) [#best-practices](Index-by-Tag#best-practices) [#development](Index-by-Tag#development)
+* **B** [Interesting Things: Weekly Tech Newsletter](https://bengtan.com/interesting-things/) - Curated weekly email of technology stories and indie business content.  · [#newsletter](Index-by-Tag#newsletter) [#tech-news](Index-by-Tag#tech-news) [#indie-business](Index-by-Tag#indie-business)
+* **B** [Pinboard: Social Bookmarking for Introverts](https://pinboard.in/) - Fast, privacy-focused bookmark manager and social discovery platform.  · [#bookmarking](Index-by-Tag#bookmarking) [#tools](Index-by-Tag#tools) [#productivity](Index-by-Tag#productivity)
+* **C** [Microns.io: Micro Startups For Sale](https://www.microns.io//) - Marketplace for discovering and acquiring micro-businesses and online side projects commission-free.  · [#business](Index-by-Tag#business) [#startups](Index-by-Tag#startups)
+* **C** [Ask HN: Are There Regular SWE Jobs That Pay $200k+?](https://news.ycombinator.com/item?id=30583030) - Discussion on software engineer compensation and bimodal salary distribution.  · [#career](Index-by-Tag#career) [#compensation](Index-by-Tag#compensation) [#tech](Index-by-Tag#tech)
+* **D** [Building Toxicity Classifier with Copilot](https://www.surgehq.ai/blog/building-a-no-code-toxicity-classifier-by-talking-to-copilot) - (unverified - page not reachable)  · [#ai](Index-by-Tag#ai) [#copilot](Index-by-Tag#copilot) [#nlp](Index-by-Tag#nlp)
+* **D** [Generative Flow Networks](https://yoshuabengio.org/2022/03/05/generative-flow-networks/) - (unverified - page not reachable)  · [#ai](Index-by-Tag#ai) [#deep-learning](Index-by-Tag#deep-learning) [#research](Index-by-Tag#research) · [archived](https://web.archive.org/web/20260202064044/https://yoshuabengio.org/2022/03/05/generative-flow-networks/)
+* **D** [History of Clojure](https://download.clojure.org/papers/clojure-hopl-iv-final.pdf) - (unverified - page not reachable)  · [#clojure](Index-by-Tag#clojure) [#programming-languages](Index-by-Tag#programming-languages) [#history](Index-by-Tag#history) · [archived](https://web.archive.org/web/20230812114607/https://download.clojure.org/papers/clojure-hopl-iv-final.pdf)
+* **D** [Job Interview](https://twitter.com/catballar/status/1499036814044286977) - (unverified - page not reachable)  · [#career](Index-by-Tag#career) [#interviews](Index-by-Tag#interviews) · [archived](https://web.archive.org/web/20220806213350/https://twitter.com/catballar/status/1499036814044286977)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Melrōse: A Language to Program and Play Music](http://ernestmicklei.com/melrose/introduction_melrose/) - Domain-specific language enabling programmatic composition and real-time music playback.  · [#music-production](Index-by-Tag#music-production) [#dsl](Index-by-Tag#dsl) [#programming-music](Index-by-Tag#programming-music) · [M](For-Maciek)
+* **A** [Typebeat: Keyboard-Controlled Music Sequencer](https://github.com/kofigumbs/typebeat) - Live coding music sequencer combining keyboard input with synthesis and sampling.  · [#music-production](Index-by-Tag#music-production) [#sequencer](Index-by-Tag#sequencer) [#synthesis](Index-by-Tag#synthesis) · [M](For-Maciek)
+* **B** [Detecting Pitch with Web Audio API](https://alexanderell.is/posts/tuner/) - Technical article: implementing real-time pitch detection using Web Audio API and autocorrelation.  · [#audio](Index-by-Tag#audio) [#web-audio-api](Index-by-Tag#web-audio-api) [#pitch](Index-by-Tag#pitch) · [M](For-Maciek)
+* **B** [All The Music: Megamix](https://www.royvanrijn.com/blog/2022/03/all-the-music-megamix/) - Article exploring algorithmic DJ techniques: how code generated world's most prolific remixes.  · [#music-generation](Index-by-Tag#music-generation) [#algorithm](Index-by-Tag#algorithm) [#dj](Index-by-Tag#dj) · [M](For-Maciek)
+* **B** [Glicol: Computer Music Language](https://glicol.org/) - Audio DSL for live coding and synthesis in web-based music production.  · [#music-production](Index-by-Tag#music-production) [#dsl](Index-by-Tag#dsl) [#audio](Index-by-Tag#audio) · [M](For-Maciek)
+* **C** [Ask HN: Why Powerful Movie Soundtracks?](https://news.ycombinator.com/item?id=30773294) - HN discussion exploring emotional impact of film scores and music psychology in cinema.  · [#music](Index-by-Tag#music) [#film](Index-by-Tag#film) [#psychology](Index-by-Tag#psychology) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [Old Printer as Laser Lithography Machine](https://hackaday.com/2022/03/22/old-printer-becomes-direct-laser-lithography-machine/) - DIY project converting old printer into direct laser lithography machine for IC fabrication.  · [#hardware](Index-by-Tag#hardware) [#diy](Index-by-Tag#diy) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [ElectronBot: A Sweet Mini Desktop Robot](https://hackaday.com/2022/03/20/__trashed-6/) - DIY miniature emoji-faced desktop robot with entertaining interactions and visual appeal.  · [#robotics](Index-by-Tag#robotics) [#maker-projects](Index-by-Tag#maker-projects) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Home Assistant Music Cube](https://tylercipriani.com/blog/2022/03/27/my-home-assistant-music-cube/) - DIY smart home music control project using Aqara cube with Home Assistant integration.  · [#home-automation](Index-by-Tag#home-automation) [#music](Index-by-Tag#music) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Receipt Printer for GitHub Issues](https://aschmelyun.com/blog/i-built-a-receipt-printer-for-github-issues/) - DIY system converting GitHub issues into physical receipts printed via Raspberry Pi.  · [#hardware](Index-by-Tag#hardware) [#diy](Index-by-Tag#diy) [#github](Index-by-Tag#github) · [M](For-Maciek)
+* **B** [Driving TFEL Display with RP2040: CPU Offloading](https://www.zephray.me/post/rpi_pico_driving_el/) - Deep technical guide to controlling TFEL panels via Raspberry Pi Pico efficiently.  · [#electronics](Index-by-Tag#electronics) [#microcontroller](Index-by-Tag#microcontroller) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [HTMAA 2020: How To Make (Almost) Anything](https://fab.cba.mit.edu/classes/863.20/) - MIT Fab Lab course on digital fabrication, electronics, and project documentation.  · [#electronics](Index-by-Tag#electronics) [#maker-education](Index-by-Tag#maker-education) [#fab-lab](Index-by-Tag#fab-lab) · [M](For-Maciek)
+* **B** [Armachat: Meshtastic LoRa Wireless Messenger](https://www.tindie.com/products/bobricius/armachat-lora-messenger-with-raspberry-pi-pico/?utm_source=hackaday&utm_medium=link&utm_campaign=fromstore) - Off-grid QWERTY messenger using LoRa mesh networking for emergency communication.  · [#electronics](Index-by-Tag#electronics) [#wireless](Index-by-Tag#wireless) [#maker-projects](Index-by-Tag#maker-projects) · [M](For-Maciek)
+* **B** [InkyCal Build v1: E-Ink Calendar Display Kit](https://www.tindie.com/products/aceisace4444/inkycal-build-v1/) - DIY e-ink display project for calendar, weather, and information visualization.  · [#electronics](Index-by-Tag#electronics) [#diy](Index-by-Tag#diy) [#maker-projects](Index-by-Tag#maker-projects) · [M](For-Maciek)
+* **B** [DevTerm: Ultra-Compact Portable Computing Terminal](https://www.clockworkpi.com/devterm) - Portable retro-inspired terminal and keyboard device for developers on the go.  · [#retro-computing](Index-by-Tag#retro-computing) [#hardware](Index-by-Tag#hardware) [#portable](Index-by-Tag#portable) · [M](For-Maciek)
+* **C** [Celebrating Pi Day With Thermochromic Foil](https://hackaday.com/2022/03/21/celebrating-the-infinity-of-pi-day-with-thermochromic-foil/) - Creative thermochromic material project visualizing mathematical infinity interactively.  · [#maker-projects](Index-by-Tag#maker-projects) [#electronics](Index-by-Tag#electronics) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **C** [Growing Crystals: DIY at Home Guide](https://crystalverse.com/growing-crystals/) - Step-by-step instructions for growing crystals as science experiment and craft.  · [#diy](Index-by-Tag#diy) [#science](Index-by-Tag#science) [#maker-projects](Index-by-Tag#maker-projects) · [M](For-Maciek)
+* **C** [Nerf Defense System](https://www.youtube.com/watch?v=wF-f_AdCxl0) - DIY automated foam dart defense system with tracking and firing mechanisms.  · [#diy](Index-by-Tag#diy) [#maker-projects](Index-by-Tag#maker-projects) [#games](Index-by-Tag#games) · [M](For-Maciek)
+* **C** [Out of Context Party Games](https://www.outofcontext.party/lobby/ld9j) - Free browser-based social party games for 2+ players similar to Jackbox.  · [#games](Index-by-Tag#games) [#party](Index-by-Tag#party) [#social](Index-by-Tag#social) · [M](For-Maciek)
+* **C** [Almost Pong: Web-Based Game](https://www.lessmilk.com/almost-pong/) - Simple browser-based Pong remake with tap-to-jump mechanics.  · [#games](Index-by-Tag#games) [#web-dev](Index-by-Tag#web-dev) [#retro](Index-by-Tag#retro) · [M](For-Maciek)
+* **D** [E-Ink Calendar Project](https://www.engineersneedart.com/systemsix/systemsix.html) - (unverified - page not reachable)  · [#hardware](Index-by-Tag#hardware) [#calendar](Index-by-Tag#calendar) [#eink](Index-by-Tag#eink) · [M](For-Maciek) · [archived](https://web.archive.org/web/20260811083138/https://engineersneedart.com/systemsix/systemsix.html)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Cooking For Engineers](http://www.cookingforengineers.com/) - Recipe collection with scientific explanations for analytics-minded cooks and food enthusiasts.  · [#cooking](Index-by-Tag#cooking) [#recipes](Index-by-Tag#recipes)
+* **B** [De-Google Your Digital Life: Privacy-Focused Solutions](https://degoogle.jmoore.dev/) - Comprehensive guide to removing Google and adopting privacy-focused alternatives.  · [#privacy](Index-by-Tag#privacy) [#digital-independence](Index-by-Tag#digital-independence) [#tools](Index-by-Tag#tools)
+* **C** [Find More Ways to Be an Outsider](https://www.theatlantic.com/family/archive/2022/03/being-an-outsider-benefits-third-culture-kids/627011/) - Explores how third-culture-kid and outsider identity yield unique personal advantages.  · [#personal-development](Index-by-Tag#personal-development) [#identity](Index-by-Tag#identity) [#psychology](Index-by-Tag#psychology)
+* **C** [Ask HN: How Can I Prepare for Hard Economic Times?](https://news.ycombinator.com/item?id=30670110) - Discussion thread with strategies for financial and professional resilience planning.  · [#finance](Index-by-Tag#finance) [#economy](Index-by-Tag#economy) [#planning](Index-by-Tag#planning)
+* **C** [Ask HN: How Are You Preparing for a Recession?](https://news.ycombinator.com/item?id=22527383) - Hacker News crowd-sourced financial and career strategies for economic downturns.  · [#finance](Index-by-Tag#finance) [#economy](Index-by-Tag#economy) [#career](Index-by-Tag#career)
+* **C** [Ask HN: Tips for Weathering a Recession?](https://news.ycombinator.com/item?id=15798401) - Community advice on financial resilience and surviving economic hardship.  · [#finance](Index-by-Tag#finance) [#economy](Index-by-Tag#economy)
+* **C** [Quicker and Easier Ways to Get More Light](https://blog.plover.com/tech/corn-bulbs.html) - Exploration of LED lighting solutions and energy-efficient alternatives.  · [#electronics](Index-by-Tag#electronics) [#diy](Index-by-Tag#diy) [#home](Index-by-Tag#home) · [M](For-Maciek)
+* **D** [Ask HN: Any Weird Tips for Weight Loss?](https://news.ycombinator.com/item?id=30617118) - (unverified - page not reachable)  · [#health](Index-by-Tag#health) [#fitness](Index-by-Tag#fitness)
+* **D** [GoodVids: Find Your Next Favorite Video](https://www.goodvids.so/) - (unverified - page not reachable)  · [#video](Index-by-Tag#video) [#discovery](Index-by-Tag#discovery)
+* **D** [The Light Herder](https://www.thelightherder.com/) - (unverified - page not reachable)  · [#blog](Index-by-Tag#blog)
 
 
-* [Solid.js feels like what I always wanted React to be](https://typeofnan.dev/solid-js-feels-like-what-i-always-wanted-react-to-be/)
+<!-- curator-nav -->
 
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+**2022**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-## Tools
-* [app to fight depression](https://wuju.app/#!/topics/intro)
-* [job is done](https://jobs-done.vercel.app/)
-* [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
-
-* [grid goal](https://www.gridgoal.com/) | [I built a web app inspired by the 4 Disciplines of Execution for goal completion (gridgoal.com)](https://news.ycombinator.com/item?id=29621492)
-* [ADHD accomodation guide](https://adhdatwork.add.org/adhd-accommodation-guide/)
-* [#5: Review: Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/)
-
-* [Z Type typing game](https://zty.pe/)
-* [Irish coast sounds](https://mynoise.net/NoiseMachines/windSeaRainNoiseGenerator.php)
-* [lo-fi cafe](https://lofi.co/)
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

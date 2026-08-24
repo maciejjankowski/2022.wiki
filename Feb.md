@@ -1,108 +1,114 @@
-worth checking:
+# Feb 2022
 
-* [The Difference Between Addressable RGBIC LED Strip WS2811, WS2812B, WS2813, WS2815, SK6812, SK9822](https://www.derunledlights.com/the-difference-between-addressable-rgb-led-strip-ws2811-ws2812b-ws2813-ws2815-sk6812-sk9822/)
-* [TEACHING YOU EVERYTHING YOU MIGHT HAVE MISSED ABOUT ADDRESSABLE LEDS](https://hackaday.com/2022/02/27/teaching-you-everything-you-might-have-missed-about-addressable-leds/)
-* [How to Build a Lumenator](https://www.lesswrong.com/posts/hC2NFsuf5anuGadFm/how-to-build-a-lumenator)
-https://news.ycombinator.com/item?id=30467384
-* [Ink/Stitch](https://inkstitch.org/)
-* [A guide to IPFS connectivity in web browsers](https://blog.ipfs.io/2021-06-10-guide-to-ipfs-connectivity-in-browsers/)
-* [COIN CELL ELIMINATOR DOES MORE THAN SAVE BATTERIES](https://hackaday.com/2022/02/23/coin-cell-eliminator-does-more-than-save-batteries/)
-* [e-bike Sphere](https://endless-sphere.com/forums/viewtopic.php?f=6&t=115176&p=1703136#p1703136)
-* [Show HN: Elestio – Managed platform for over 150 open-source software stacks | Hacker News](https://news.ycombinator.com/item?id=30440486)
-* [five-things-you-notice-when-you-quit-the-news ](https://www.raptitude.com/2016/12/five-things-you-notice-when-you-quit-the-news/)
-* [Free Your Thoughts note taking ](https://supernotes.app/?ref=hn)
-* [Ask HN: How do I develop skills to comfort people and offer compassion? | Hacker News](https://news.ycombinator.com/item?id=30412165)
-* [htb-devoop Dev](https://kaizoku.dev/htb-devoops)
-* [things-that-used-to-be-hard-and-are-now-easy Evans](https://jvns.ca/blog/2022/02/20/things-that-used-to-be-hard-and-are-now-easy/)
-* [dune game](https://www.dunegames.com/)
-* [simple way to break a habit](https://www.youtube.com/watch?v=-moW9jvvMr4&list=PL79A8suCuHLCNk_WNP9EuKROeWg5QwPOP&index=16)
-* [smart-response-xe](https://hackaday.com/tag/smart-response-xe/)
-* [Raspberry Pi Pico and LED Arcade Button MIDI Controller](https://learn.adafruit.com/raspberry-pi-pico-led-arcade-button-midi-controller-fighter)
-* [SENDING MIDI WIRELESSLY WITH THE NRF24L01](https://hackaday.com/2022/02/17/sending-midi-wirelessly-with-the-nrf24l01/)
-* [HIGH-POWER LASER SALVAGED FROM HEADLIGHTS](https://hackaday.com/2022/02/17/high-power-laser-salvaged-from-headlights/)
-* [Artistic Style Transfer with TensorFlow Lite 
-/
-tensorflow
-Public](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/lite/g3doc/examples/style_transfer/overview.ipynb)
-* [AI infrastructure](https://goose.ai/)[[AI]]
-* [Getting Started with DeepSpeed for Inferencing Transformer based Models](https://www.deepspeed.ai/tutorials/inference-tutorial/) [[ai]]
-* [The-Eye | Mystic Mirror](https://mystic.the-eye.eu/) [[ai]]
-* [Selfie Segmentation](https://developers.google.com/ml-kit/vision/selfie-segmentation) [[ai]]
-* [Object Detection and Tracking ](https://developers.google.com/ml-kit/vision/object-detection) [[ai]]
-* [Speech recognition](https://coral.ai/models/speech-recognition/) [[music]] [[ai]]
-* [Models for Google Coral Edge TPU - Gravitylink](https://supera.quora.com/Models-for-Google-Coral-Edge-TPU?ch=1&share=a732e4cb)
-* [Have you ever thought about re-training the model... #9](https://githubmemory.com/index.php/repo/wb666greene/AI-Person-Detector/issues/9)
-* [How to put machine learning models into production](https://stackoverflow.blog/2020/10/12/how-to-put-machine-learning-models-into-production/) [[ai]] [[music]]
-* [Pose estimation](https://coral.ai/models/pose-estimation/) [[ai]] [[music]]
-* [Semantic segmentation](https://coral.ai/models/semantic-segmentation/) [[ai]] [[music]]
-* [project-bodypix google-coral
-/
-project-bodypix
-Public](https://github.com/google-coral/project-bodypix) [[ai]] [[music]]
-* [Pose estimation](https://www.tensorflow.org/lite/examples/pose_estimation/overview) [[pose estimation]] [[ai]] [[music]]
-* [Unlocking Live Health Applications with MoveNet](https://blog.tensorflow.org/2021/05/next-generation-pose-detection-with-movenet-and-tensorflowjs.html) [[ai]] [[music]]
-* [YOU CAN SEND MIDI OVER I2C IF YOU REALLY NEED TO](https://hackaday.com/2022/02/15/you-can-send-midi-over-i2c-if-you-really-need-to/)
-* [Ask HN: What's the best way to monetize actual programming? | Hacker News](https://news.ycombinator.com/item?id=30358555)
-* [music-theory-for-nerds ](https://eev.ee/blog/2016/09/15/music-theory-for-nerds/)
-* [pitch tracker crepe 0.0.12](https://pypi.org/project/crepe/) [[music]]
-* [A Non-Hallucinogenic Psychedelic Analog with Therapeutic Potential](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7874389/)
-* [Building an iPod for 2022](https://ellie.wtf/ipod/)
-* [USB host/device implementation using PIO of raspberry pi pico (RP2040). sekigon-gonnoc
-/
-Pico-PIO-USB
-Public](https://github.com/sekigon-gonnoc/Pico-PIO-USB)
-* [Streamline Icons](https://app.streamlinehq.com/icons)
-* [How to write an effective Product Brief](https://rosemarshproduct.medium.com/how-to-write-an-effective-product-brief-6caadb5d010a)
-* [Ask HN: What made your business take off that you wish you'd done much earlier? | Hacker News](https://news.ycombinator.com/item?id=30329762)
-* [penkesu](http://penkesu.computer/) [[pocket computing]]
-* [PPP - Palm IIIx](http://www.pspilot.de/ppppiiix/ppppiiix.html)
-* [palm internals](https://www.ele.uva.es/~jesus/iiix/iiix.pdf) [[palm]]
-* [Palm Pilot LCD screen pinout in progress](https://www.chiefdelphi.com/t/palm-pilot-lcd-screen-pinout-in-progress/99545)
-* [PalmOrb](http://palmorb.sourceforge.net/) [[palm]]
-* [How to design an LCD driver? I've got two ideas.](https://www.reddit.com/r/FPGA/comments/jcsfr9/how_to_design_an_lcd_driver_ive_got_two_ideas/)
-* [Arduino-IRremote
-/
-Arduino-IRremote
-Public](https://github.com/Arduino-IRremote/Arduino-IRremote)
-* [My Approach to Automatic Musical Composition](https://flujoo.github.io/en/my-approach-to-automatic-musical-composition/)
-* [ch-robinson-internal
-/
-HatCHRy
-Internal](https://github.com/ch-robinson-internal/HatCHRy/blob/master/content/frontend/html-and-css.md)
-* [New plant-derived composite is tough as bone and hard as aluminum](https://news.mit.edu/2022/plant-derived-composite-0210) [[nano]] [[manufacturing]] [[3d printing]]
-* [Ask HN: What is your “I don't care if this succeeds” project? | Hacker News](https://news.ycombinator.com/item?id=30283264) [[fighting corruption]] [[hacktivism]]
-* [Top 10 web hacking techniques of 2021](https://portswigger.net/research/top-10-web-hacking-techniques-of-2021) [[security]] [[hacking]]
-* [UX Make me think!](https://ralphammer.com/make-me-think/) [[UX]]
-* [Announcing our Pay Later Program: Don’t pay for mock interviews until you get a job](https://blog.interviewing.io/announcing-our-pay-later-program-dont-pay-for-mock-interviews-until-you-get-a-job/)
-* [raspberry-pi-pico-gets-a-tiny-keyboard-on-its-back](https://hackaday.com/2022/01/10/raspberry-pi-pico-gets-a-tiny-keyboard-on-its-back/)
-* [two-key-keyboard-build-log-starts-small-but-thinks-big](https://hackaday.com/2021/01/23/two-key-keyboard-build-log-starts-small-but-thinks-big/) [[todo]]
-* [portable-pi-powered-music-player](https://hackaday.com/2022/01/09/portable-pi-powered-music-player/)
-* [a-simple-emf-detector-and-electroscope-you-can-make-from-junk-box-parts](https://hackaday.com/2022/01/10/a-simple-emf-detector-and-electroscope-you-can-make-from-junk-box-parts/)
-* [The Kelly criterion: How to size bets](https://explore.paulbutler.org/bet/)
-* [Artist uses AI to perfectly fake 70s science fiction pulp covers – artwork and titles](https://cdm.link/2022/02/artist-uses-ai-to-perfectly-fake-70s-science-fiction-pulp-covers-artwork-and-titles/)
-* adamjhawley.github.io
-* [PLOTTYBOT: A DRAWBOT THAT PLOTS A LOT](https://hackaday.com/2022/02/07/plottybot-a-drawbot-that-plots-a-lot/)
-* [INSTALLING AN ALGAE PANEL](https://hackaday.com/2022/02/07/move-aside-solar-were-installing-an-algae-panel/)
-* https://hackaday.com/2022/02/05/camping-for-25-thrift-store-hacks-to-keep-cozy/
-* [lazier-web-scraping-is-better-web-scraping HACKADAY](https://hackaday.com/2022/02/07/lazier-web-scraping-is-better-web-scraping/)
-* [Badass%20Way%20to%20Connect%20Programs%20Together Joe Armstrong - Erlang and other stuff](https://joearms.github.io/#2016-01-28%20A%20Badass%20Way%20to%20Connect%20Programs%20Together)
-* [AUTOMATED MUSHROOM CULTIVATION YIELDS DELICIOUS FRIED GOODIES](https://hackaday.com/2022/01/09/automated-mushroom-cultivation-yields-delicious-fried-goodies/)
-* [electronic-drum-toy-built-from-scratch/](https://hackaday.com/2022/01/11/electronic-drum-toy-built-from-scratch/)
-* [Ask HN: How do you deal with getting old and feeling lost? | Hacker News](https://news.ycombinator.com/item?id=30230620)
-* [Deskreen](https://deskreen.com/lang-en)
-* [music-mode-for-youtube chrome web store](https://chrome.google.com/webstore/detail/music-mode-for-youtube/abbpaepbpakcpipajigmlpnhlnbennna/related)
-* [Announcing GPT-NeoX-20B](https://blog.eleuther.ai/announcing-20b/)
-* [modular](https://patcher.xyz/)
-* [THE SUMERIAN GAME: THE MOST IMPORTANT VIDEO GAME YOU’VE NEVER HEARD OF](https://www.acriticalhit.com/sumerian-game-most-important-video-game-youve-never-heard/)
-* [Research log: PCB stepper motor](https://kevinlynagh.com/pcb-stepper/)
-* [furiosas-cat-feeder Blondihacks](https://blondihacks.com/furiosas-cat-feeder/)
-* [mmWave radar, you won't see it coming](https://www.joshhorne.com/mmwave-radar-and-ambient-computing/)
-* [Career Advice Nobody Gave Me: Never ignore a recruiter](https://alexchesser.medium.com/career-advice-nobody-gave-me-never-ignore-a-recruiter-4474eac9556)
-* [How I reversed a NodeJS malware and found the author](https://itnext.io/how-i-reversed-a-nodejs-malware-and-found-the-author-7dd9531b389f)
+83 links - Work 36 · Music 10 · Fun 25 · Life 12
 
-* https://www.markpollard.net/how-to-explain-an-idea/
-* https://www.youtube.com/watch?v=ZSRHeXYDLko
-* www.nolific.com
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [How to Put Machine Learning Models into Production](https://stackoverflow.blog/2020/10/12/how-to-put-machine-learning-models-into-production/) - Industry guide on deploying and operationalizing ML models for real-world use.  · [#ml-deployment](Index-by-Tag#ml-deployment) [#production](Index-by-Tag#production) [#mlops](Index-by-Tag#mlops)
+* **B** [Things That Used to Be Hard and Are Now Easy](https://jvns.ca/blog/2022/02/20/things-that-used-to-be-hard-and-are-now-easy/) - Essay reflecting on how developer experience and tooling have evolved to simplify previously difficult tasks.  · [#developer-life](Index-by-Tag#developer-life) [#technology](Index-by-Tag#technology) [#reflection](Index-by-Tag#reflection)
+* **B** [AI Generates Fake 70s Sci-Fi Pulp Covers](https://cdm.link/2022/02/artist-uses-ai-to-perfectly-fake-70s-science-fiction-pulp-covers-artwork-and-titles/) - Artist uses OpenAI image generation to create authentic vintage science fiction book covers and titles.  · [#ai](Index-by-Tag#ai) [#generative-art](Index-by-Tag#generative-art) [#creative](Index-by-Tag#creative) · [M](For-Maciek)
+* **B** [HTB DevOops - HackTheBox CTF Writeup](https://kaizoku.dev/htb-devoops) - Detailed walkthrough of DevOops HackTheBox machine demonstrating exploitation and privilege escalation.  · [#security](Index-by-Tag#security) [#ctf](Index-by-Tag#ctf) [#hacking](Index-by-Tag#hacking)
+* **B** [How to Explain an Idea: A Mega Post](https://www.markpollard.net/how-to-explain-an-idea/) - Comprehensive guide on conceptualizing, structuring, and communicating ideas to different audiences.  · [#communication](Index-by-Tag#communication) [#writing](Index-by-Tag#writing) [#consulting](Index-by-Tag#consulting)
+* **B** [A Guide to IPFS Connectivity in Web Browsers](https://blog.ipfs.io/2021-06-10-guide-to-ipfs-connectivity-in-browsers/) - Tutorial on integrating IPFS into web applications using js-ipfs for decentralized distributed web.  · [#ipfs](Index-by-Tag#ipfs) [#distributed-web](Index-by-Tag#distributed-web) [#browser-api](Index-by-Tag#browser-api)
+* **B** [Announcing GPT-NeoX-20B](https://blog.eleuther.ai/announcing-20b/) - Open-source 20B-parameter language model announcement and benchmarks from EleutherAI and CoreWeave.  · [#llm](Index-by-Tag#llm) [#open-source](Index-by-Tag#open-source) [#models](Index-by-Tag#models)
+* **B** [Elestio - Managed Platform for 150+ Open-Source Stacks](https://news.ycombinator.com/item?id=30440486) - SaaS platform providing pre-configured hosting and management of popular open-source applications.  · [#devops](Index-by-Tag#devops) [#hosting](Index-by-Tag#hosting) [#saas](Index-by-Tag#saas)
+* **B** [Career Advice: Never Ignore a Recruiter](https://alexchesser.medium.com/career-advice-nobody-gave-me-never-ignore-a-recruiter-4474eac9556) - Professional guidance on leveraging recruiters as valuable career resources despite frustration.  · [#career](Index-by-Tag#career) [#recruiting](Index-by-Tag#recruiting) [#advice](Index-by-Tag#advice)
+* **B** [How I Reversed a NodeJS Malware and Found the Author](https://itnext.io/how-i-reversed-a-nodejs-malware-and-found-the-author-7dd9531b389f) - Reverse engineering writeup discovering malicious Node.js code in Discord development community.  · [#security](Index-by-Tag#security) [#nodejs](Index-by-Tag#nodejs) [#malware](Index-by-Tag#malware)
+* **B** [Models for Google Coral Edge TPU](https://supera.quora.com/Models-for-Google-Coral-Edge-TPU?ch=1&share=a732e4cb) - Catalog of pre-trained, Edge-TPU-compiled models (.tflite) ready for Coral device deployment.  · [#edge-ai](Index-by-Tag#edge-ai) [#coral-tpu](Index-by-Tag#coral-tpu) [#tflite](Index-by-Tag#tflite)
+* **B** [Lazier Web Scraping Is Better Web Scraping](https://hackaday.com/2022/02/07/lazier-web-scraping-is-better-web-scraping/) - Practical tips for simpler, more efficient web scraping and data extraction from HTML pages.  · [#web-scraping](Index-by-Tag#web-scraping) [#python](Index-by-Tag#python) [#data](Index-by-Tag#data)
+* **B** [ML Kit Selfie Segmentation](https://developers.google.com/ml-kit/vision/selfie-segmentation) - Google's pre-trained background segmentation model for isolating people from backgrounds.  · [#computer-vision](Index-by-Tag#computer-vision) [#ml-kit](Index-by-Tag#ml-kit) [#segmentation](Index-by-Tag#segmentation)
+* **B** [Ask HN: Your 'I Don't Care If It Succeeds' Project](https://news.ycombinator.com/item?id=30283264) - Discussion where developers share personal passion projects pursued for pure interest.  · [#career](Index-by-Tag#career) [#passion-projects](Index-by-Tag#passion-projects) [#motivation](Index-by-Tag#motivation)
+* **B** [MoveNet: Next Generation Pose Detection](https://blog.tensorflow.org/2021/05/next-generation-pose-detection-with-movenet-and-tensorflowjs.html) - TensorFlow blog on real-time pose estimation enabling health and fitness applications.  · [#computer-vision](Index-by-Tag#computer-vision) [#pose-estimation](Index-by-Tag#pose-estimation) [#tensorflow](Index-by-Tag#tensorflow)
+* **B** [Artistic Style Transfer with TensorFlow Lite](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/lite/g3doc/examples/style_transfer/overview.ipynb) - Jupyter notebook demonstrating real-time neural style transfer using TensorFlow Lite.  · [#tensorflow](Index-by-Tag#tensorflow) [#neural-style-transfer](Index-by-Tag#neural-style-transfer) [#ml-example](Index-by-Tag#ml-example)
+* **B** [Ask HN: What Made Your Business Take Off?](https://news.ycombinator.com/item?id=30329762) - Community thread with entrepreneur stories and advice on early-stage business growth.  · [#entrepreneurship](Index-by-Tag#entrepreneurship) [#business](Index-by-Tag#business) [#growth](Index-by-Tag#growth)
+* **B** [Coral Semantic Segmentation Models](https://coral.ai/models/semantic-segmentation/) - Pixel-level classification models trained for Edge TPU to identify objects in images.  · [#computer-vision](Index-by-Tag#computer-vision) [#segmentation](Index-by-Tag#segmentation) [#edge-ai](Index-by-Tag#edge-ai)
+* **B** [DeepSpeed for Transformer Inference](https://www.deepspeed.ai/tutorials/inference-tutorial/) - Tutorial optimizing transformer model inference speed and throughput using DeepSpeed.  · [#llm-inference](Index-by-Tag#llm-inference) [#performance-optimization](Index-by-Tag#performance-optimization) [#deepspeed](Index-by-Tag#deepspeed)
+* **B** [Top 10 Web Hacking Techniques of 2021](https://portswigger.net/research/top-10-web-hacking-techniques-of-2021) - Annual security research roundup covering cutting-edge web exploitation techniques.  · [#security](Index-by-Tag#security) [#web-security](Index-by-Tag#web-security) [#penetration-testing](Index-by-Tag#penetration-testing)
+* **B** [ML Kit Object Detection and Tracking](https://developers.google.com/ml-kit/vision/object-detection) - Google ML Kit API for detecting and tracking objects in video streams and images.  · [#computer-vision](Index-by-Tag#computer-vision) [#object-detection](Index-by-Tag#object-detection) [#ml-kit](Index-by-Tag#ml-kit)
+* **B** [How to Write an Effective Product Brief](https://rosemarshproduct.medium.com/how-to-write-an-effective-product-brief-6caadb5d010a) - Template and guide for creating concise product discovery and delivery briefs.  · [#product-management](Index-by-Tag#product-management) [#documentation](Index-by-Tag#documentation) [#business-writing](Index-by-Tag#business-writing)
+* **B** [Project BodyPix for Google Coral](https://github.com/google-coral/project-bodypix) - Open-source demo running Google's BodyPix pose/segmentation model on Edge TPU.  · [#computer-vision](Index-by-Tag#computer-vision) [#pose-estimation](Index-by-Tag#pose-estimation) [#edge-ai](Index-by-Tag#edge-ai)
+* **B** [Coral Speech Recognition Models](https://coral.ai/models/speech-recognition/) - Pre-trained speech-to-text models optimized for Edge TPU hardware deployment.  · [#speech-recognition](Index-by-Tag#speech-recognition) [#edge-ai](Index-by-Tag#edge-ai) [#coral-tpu](Index-by-Tag#coral-tpu)
+* **B** [Coral Pose Estimation Models](https://coral.ai/models/pose-estimation/) - Pre-compiled pose detection models for human keypoint tracking on Edge TPU.  · [#computer-vision](Index-by-Tag#computer-vision) [#pose-estimation](Index-by-Tag#pose-estimation) [#edge-ai](Index-by-Tag#edge-ai)
+* **B** [TensorFlow Lite Pose Estimation](https://www.tensorflow.org/lite/examples/pose_estimation/overview) - Overview of pose detection models and implementation in TensorFlow Lite.  · [#computer-vision](Index-by-Tag#computer-vision) [#pose-estimation](Index-by-Tag#pose-estimation) [#tensorflow](Index-by-Tag#tensorflow)
+* **C** [Ask HN: Monetizing Programming Skills](https://news.ycombinator.com/item?id=30358555) - Community discussion on business models, pricing, and career strategies for developers.  · [#career](Index-by-Tag#career) [#business-models](Index-by-Tag#business-models) [#consulting](Index-by-Tag#consulting)
+* **C** [GooseAI – NLP-as-a-Service API](https://goose.ai/) - Fully managed NLP inference API at 30% lower cost than competitors for text generation.  · [#llm-inference](Index-by-Tag#llm-inference) [#api](Index-by-Tag#api) [#cost-optimization](Index-by-Tag#cost-optimization)
+* **C** [Streamline Icon Library](https://app.streamlinehq.com/icons) - Free downloadable PNG and SVG icon sets designed by professionals for UI projects.  · [#design-assets](Index-by-Tag#design-assets) [#icons](Index-by-Tag#icons) [#ui-tools](Index-by-Tag#ui-tools)
+* **C** [Make Me Think: UX Design Philosophy](https://ralphammer.com/make-me-think/) - Essay on designing interfaces that engage users' thinking and reward curiosity.  · [#ux-design](Index-by-Tag#ux-design) [#product-design](Index-by-Tag#product-design) [#user-experience](Index-by-Tag#user-experience)
+* **C** [Interviewing.io Pay Later Program](https://blog.interviewing.io/announcing-our-pay-later-program-dont-pay-for-mock-interviews-until-you-get-a-job/) - Mock interview platform offering pay-later option: pay only after landing job.  · [#career-development](Index-by-Tag#career-development) [#interview-prep](Index-by-Tag#interview-prep) [#service](Index-by-Tag#service)
+* **C** [Supernotes - Free Your Thoughts Note-Taking App](https://supernotes.app/?ref=hn) - Note-taking application for capturing, organizing, and connecting ideas.  · [#note-taking](Index-by-Tag#note-taking) [#productivity](Index-by-Tag#productivity) [#tools](Index-by-Tag#tools)
+* **D** [A Badass Way to Connect Programs Together](https://joearms.github.io/#2016-01-28%20A%20Badass%20Way%20to%20Connect%20Programs%20Together) - (unverified - page not reachable)  · [#erlang](Index-by-Tag#erlang) [#programming](Index-by-Tag#programming) [#systems](Index-by-Tag#systems)
+* **D** [AI Person Detector GitHub Issue (redirected)](https://githubmemory.com/index.php/repo/wb666greene/AI-Person-Detector/issues/9) - (unverified - page not reachable)  · [#computer-vision](Index-by-Tag#computer-vision) [#person-detection](Index-by-Tag#person-detection) [#training](Index-by-Tag#training)
+* **D** [mmWave Radar and Ambient Computing](https://www.joshhorne.com/mmwave-radar-and-ambient-computing/) - (unverified - page not reachable)  · [#radar](Index-by-Tag#radar) [#ambient-computing](Index-by-Tag#ambient-computing) [#sensors](Index-by-Tag#sensors)
+* **F** [HatCHRy Frontend Documentation (archived)](https://github.com/ch-robinson-internal/HatCHRy/blob/master/content/frontend/html-and-css.md) - (unverified - page not reachable)  · [#documentation](Index-by-Tag#documentation) [#frontend](Index-by-Tag#frontend) · `dead`
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Patcher.xyz](https://patcher.xyz/) - Modern tool for recording, visualizing, and sharing Eurorack modular synth patch notes and configurations.  · [#synth](Index-by-Tag#synth) [#eurorack](Index-by-Tag#eurorack) [#modular](Index-by-Tag#modular) · [M](For-Maciek)
+* **A** [CREPE: Deep Learning Pitch Tracker](https://pypi.org/project/crepe/) - Python package for accurate pitch detection using neural networks, useful for music analysis.  · [#pitch-detection](Index-by-Tag#pitch-detection) [#audio-processing](Index-by-Tag#audio-processing) [#dsp](Index-by-Tag#dsp) · [M](For-Maciek)
+* **A** [Music Theory for Nerds](https://eev.ee/blog/2016/09/15/music-theory-for-nerds/) - Accessible explanation of music theory fundamentals written for technical thinkers.  · [#music-theory](Index-by-Tag#music-theory) [#education](Index-by-Tag#education) · [M](For-Maciek)
+* **A** [Automatic Musical Composition with Algorithms](https://flujoo.github.io/en/my-approach-to-automatic-musical-composition/) - Blog post on algorithmic composition and the ch0p1n Python package for AI music.  · [#music-generation](Index-by-Tag#music-generation) [#ai-music](Index-by-Tag#ai-music) [#composition-algorithms](Index-by-Tag#composition-algorithms) · [M](For-Maciek)
+* **A** [Raspberry Pi Pico LED Arcade Button MIDI Controller](https://learn.adafruit.com/raspberry-pi-pico-led-arcade-button-midi-controller-fighter) - DIY MIDI arcade button controller using CircuitPython on Raspberry Pi Pico.  · [#midi-controller](Index-by-Tag#midi-controller) [#raspberry-pi-pico](Index-by-Tag#raspberry-pi-pico) [#circuitpython](Index-by-Tag#circuitpython) · [M](For-Maciek)
+* **B** [Portable Pi Powered Music Player](https://hackaday.com/2022/01/09/portable-pi-powered-music-player/) - Raspberry Pi-based portable music player recreating the iPod era with custom enclosure and controls.  · [#music-tech](Index-by-Tag#music-tech) [#raspberry-pi](Index-by-Tag#raspberry-pi) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Electronic Drum Toy Built From Scratch](https://hackaday.com/2022/01/11/electronic-drum-toy-built-from-scratch/) - DIY drum machine construction using basic electronics to create functional percussion synthesizer.  · [#music-tech](Index-by-Tag#music-tech) [#electronics](Index-by-Tag#electronics) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Sending MIDI Over I2C Protocol](https://hackaday.com/2022/02/15/you-can-send-midi-over-i2c-if-you-really-need-to/) - Creative workaround transmitting MIDI data via I2C bus for constrained embedded systems.  · [#midi](Index-by-Tag#midi) [#i2c](Index-by-Tag#i2c) [#embedded-audio](Index-by-Tag#embedded-audio) · [M](For-Maciek)
+* **B** [Sending MIDI Wirelessly With The NRF24L01](https://hackaday.com/2022/02/17/sending-midi-wirelessly-with-the-nrf24l01/) - DIY wireless MIDI transmission using NRF24L01 RF modules for studio networking.  · [#midi](Index-by-Tag#midi) [#wireless](Index-by-Tag#wireless) [#nrf24l01](Index-by-Tag#nrf24l01) · [M](For-Maciek)
+* **C** [Music Mode for YouTube](https://chrome.google.com/webstore/detail/music-mode-for-youtube/abbpaepbpakcpipajigmlpnhlnbennna/related) - Chrome extension optimizing YouTube for music listening with enhanced audio and interface.  · [#chrome-extension](Index-by-Tag#chrome-extension) [#music](Index-by-Tag#music) [#youtube](Index-by-Tag#youtube) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [Research Log: PCB Stepper Motor](https://kevinlynagh.com/pcb-stepper/) - DIY exploration of creating magnetic stepper motors directly on PCBs using field generation techniques.  · [#electronics](Index-by-Tag#electronics) [#motors](Index-by-Tag#motors) [#pcb](Index-by-Tag#pcb) · [M](For-Maciek)
+* **A** [Everything You Might Have Missed About Addressable LEDs](https://hackaday.com/2022/02/27/teaching-you-everything-you-might-have-missed-about-addressable-leds/) - Comprehensive Hackaday guide covering all practical aspects of addressable LED selection and use.  · [#leds](Index-by-Tag#leds) [#electronics](Index-by-Tag#electronics) [#maker](Index-by-Tag#maker) · [M](For-Maciek)
+* **B** [Ink/Stitch - Open-Source Embroidery Digitizing Platform](https://inkstitch.org/) - Inkscape-based embroidery design software for hobbyists and professionals creating machine embroidery.  · [#embroidery](Index-by-Tag#embroidery) [#maker](Index-by-Tag#maker) [#design-tools](Index-by-Tag#design-tools) · [M](For-Maciek)
+* **B** [The Sumerian Game: Most Important Game You've Never Heard](https://www.acriticalhit.com/sumerian-game-most-important-video-game-youve-never-heard/) - Historical analysis of first edutainment and narrative video game from 1964 predating Carmen Sandiego.  · [#video-games](Index-by-Tag#video-games) [#history](Index-by-Tag#history) [#interactive](Index-by-Tag#interactive) · [M](For-Maciek)
+* **B** [PlottyBot: A DrawBot That Plots](https://hackaday.com/2022/02/07/plottybot-a-drawbot-that-plots-a-lot/) - 3D-printable drawing robot that automates handwriting and sketching with precise mechanical control.  · [#robotics](Index-by-Tag#robotics) [#3d-printing](Index-by-Tag#3d-printing) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [eMTB with Custom Build Drive Kit - Endless Sphere](https://endless-sphere.com/forums/viewtopic.php?f=6&t=115176&p=1703136#p1703136) - Endless-sphere forum post on building custom e-bike mid-motor drive kit from individual components.  · [#ebike](Index-by-Tag#ebike) [#diy](Index-by-Tag#diy) [#maker](Index-by-Tag#maker) · [M](For-Maciek)
+* **B** [Coin Cell Eliminator - DIY Power Management](https://hackaday.com/2022/02/23/coin-cell-eliminator-does-more-than-save-batteries/) - Hackaday project extending coin cell battery life through custom power regulation and management.  · [#electronics](Index-by-Tag#electronics) [#power](Index-by-Tag#power) [#maker](Index-by-Tag#maker) · [M](For-Maciek)
+* **B** [Two-Key Keyboard Build Log](https://hackaday.com/2021/01/23/two-key-keyboard-build-log-starts-small-but-thinks-big/) - Comprehensive guide to building a minimalist two-key custom keyboard with detailed documentation.  · [#keyboard](Index-by-Tag#keyboard) [#diy](Index-by-Tag#diy) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [SMART Response XE – Hackaday](https://hackaday.com/tag/smart-response-xe/) - Retro classroom device now popular with hackers for experimentation and hardware modification.  · [#retro-computing](Index-by-Tag#retro-computing) [#handheld-device](Index-by-Tag#handheld-device) [#hardware-hacking](Index-by-Tag#hardware-hacking) · [M](For-Maciek)
+* **B** [Addressable RGB LED Strip Comparison - WS2812B, SK6812, SK9822](https://www.derunledlights.com/the-difference-between-addressable-rgb-led-strip-ws2811-ws2812b-ws2813-ws2815-sk6812-sk9822/) - Technical comparison of addressable LED types with specifications and performance testing.  · [#leds](Index-by-Tag#leds) [#electronics](Index-by-Tag#electronics) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [Furiosa's Cat Feeder](https://blondihacks.com/furiosas-cat-feeder/) - Clever DIY automated cat feeder that outsmart pets trying to cheat the feeding schedule.  · [#automation](Index-by-Tag#automation) [#pet-tech](Index-by-Tag#pet-tech) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Arduino IR Remote Control Library](https://github.com/Arduino-IRremote/Arduino-IRremote) - Arduino library for sending and receiving infrared signals with common protocols.  · [#arduino](Index-by-Tag#arduino) [#infrared](Index-by-Tag#infrared) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **B** [Penkesu Computer – Retro Handheld PC](http://penkesu.computer/) - Open-source Japanese retro-style handheld computer project with custom hardware.  · [#retro-computing](Index-by-Tag#retro-computing) [#handheld-device](Index-by-Tag#handheld-device) [#diy-hardware](Index-by-Tag#diy-hardware) · [M](For-Maciek)
+* **B** [Pico-PIO-USB: USB Implementation on RP2040](https://github.com/sekigon-gonnoc/Pico-PIO-USB) - Bare-metal USB host/device driver using Raspberry Pi Pico's PIO hardware.  · [#raspberry-pi-pico](Index-by-Tag#raspberry-pi-pico) [#usb](Index-by-Tag#usb) [#embedded-systems](Index-by-Tag#embedded-systems) · [M](For-Maciek)
+* **B** [Tiny Keyboard for Raspberry Pi Pico](https://hackaday.com/2022/01/10/raspberry-pi-pico-gets-a-tiny-keyboard-on-its-back/) - Maker project adding miniature keyboard to Pico for portable computing.  · [#raspberry-pi-pico](Index-by-Tag#raspberry-pi-pico) [#keyboard](Index-by-Tag#keyboard) [#maker-project](Index-by-Tag#maker-project) · [M](For-Maciek)
+* **B** [Building an iPod for 2022](https://ellie.wtf/ipod/) - DIY project documenting construction of a modern iPod-inspired device.  · [#retro-computing](Index-by-Tag#retro-computing) [#maker-project](Index-by-Tag#maker-project) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **C** [Simple EMF Detector from Junk Parts](https://hackaday.com/2022/01/10/a-simple-emf-detector-and-electroscope-you-can-make-from-junk-box-parts/) - Build electromagnetic field detector and electroscope using salvaged electronics and minimal components.  · [#electronics](Index-by-Tag#electronics) [#diy](Index-by-Tag#diy) [#sensors](Index-by-Tag#sensors) · [M](For-Maciek)
+* **C** [Camping For $25: Thrift Store Hacks](https://hackaday.com/2022/02/05/camping-for-25-thrift-store-hacks-to-keep-cozy/) - Creative hacks and modifications of thrift store items to build affordable functional camping gear.  · [#diy](Index-by-Tag#diy) [#camping](Index-by-Tag#camping) [#thrifting](Index-by-Tag#thrifting) · [M](For-Maciek)
+* **C** [High-Power Laser Salvaged From Headlights](https://hackaday.com/2022/02/17/high-power-laser-salvaged-from-headlights/) - Extract and repurpose high-power blue laser diodes from automotive LED headlight assemblies.  · [#laser](Index-by-Tag#laser) [#salvage](Index-by-Tag#salvage) [#hardware-hacking](Index-by-Tag#hardware-hacking) · [M](For-Maciek)
+* **C** [Palm IIIx Technical Review](http://www.pspilot.de/ppppiiix/ppppiiix.html) - Detailed analysis of Palm IIIx PDA including CPU, memory, screen, and power specs.  · [#retro-computing](Index-by-Tag#retro-computing) [#palm-os](Index-by-Tag#palm-os) [#handheld](Index-by-Tag#handheld) · [M](For-Maciek)
+* **C** [PalmOrb – Palm PDA as USB Status Display](http://palmorb.sourceforge.net/) - Software to repurpose old Palm OS PDAs as network-connected LCD status displays.  · [#palm-os](Index-by-Tag#palm-os) [#hardware-hacking](Index-by-Tag#hardware-hacking) [#usb](Index-by-Tag#usb) · [M](For-Maciek)
+* **C** [Funcom's Dune Games - Awakening and Spice Wars](https://www.dunegames.com/) - Funcom strategy and survival games set in Frank Herbert's Dune sci-fi universe.  · [#games](Index-by-Tag#games) [#strategy](Index-by-Tag#strategy) [#scifi](Index-by-Tag#scifi) · [M](For-Maciek)
+* **C** [Palm Pilot LCD Screen Pinout Reference](https://www.chiefdelphi.com/t/palm-pilot-lcd-screen-pinout-in-progress/99545) - Community documentation of LCD display connector pinout for Palm hardware mods.  · [#palm-os](Index-by-Tag#palm-os) [#hardware-hacking](Index-by-Tag#hardware-hacking) [#lcd-displays](Index-by-Tag#lcd-displays) · [M](For-Maciek)
+* **C** [How to Design an LCD Driver](https://www.reddit.com/r/FPGA/comments/jcsfr9/how_to_design_an_lcd_driver_ive_got_two_ideas/) - Reddit discussion on LCD driver circuits and design approaches for displays.  · [#lcd-displays](Index-by-Tag#lcd-displays) [#embedded-systems](Index-by-Tag#embedded-systems) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **D** [Palm Device Internals Documentation](https://www.ele.uva.es/~jesus/iiix/iiix.pdf) - (unverified - page not reachable)  · [#palm-os](Index-by-Tag#palm-os) [#embedded-systems](Index-by-Tag#embedded-systems) [#documentation](Index-by-Tag#documentation) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [The Kelly Criterion: How to Size Bets](https://explore.paulbutler.org/bet/) - Mathematical framework for optimal bet sizing based on win probability—applicable to trading and investing.  · [#finance](Index-by-Tag#finance) [#math](Index-by-Tag#math) [#trading](Index-by-Tag#trading)
+* **B** [Automated Mushroom Cultivation](https://hackaday.com/2022/01/09/automated-mushroom-cultivation-yields-delicious-fried-goodies/) - Automated grow environment for mushrooms using off-the-shelf sensors with step-by-step documentation.  · [#automation](Index-by-Tag#automation) [#biology](Index-by-Tag#biology) [#sensors](Index-by-Tag#sensors) · [M](For-Maciek)
+* **B** [Five Things You Notice When You Quit the News](https://www.raptitude.com/2016/12/five-things-you-notice-when-you-quit-the-news/) - Essay examining psychological and cognitive effects of ceasing news consumption on well-being.  · [#wellness](Index-by-Tag#wellness) [#digital-detox](Index-by-Tag#digital-detox) [#philosophy](Index-by-Tag#philosophy)
+* **B** [How to Build a Lumenator - DIY Bright Light Therapy](https://www.lesswrong.com/posts/hC2NFsuf5anuGadFm/how-to-build-a-lumenator) - LessWrong DIY guide building high-intensity light for seasonal affective disorder treatment.  · [#wellness](Index-by-Tag#wellness) [#diy](Index-by-Tag#diy) [#health](Index-by-Tag#health) · [M](For-Maciek)
+* **C** [Algae Panel as Alternative Energy](https://hackaday.com/2022/02/07/move-aside-solar-were-installing-an-algae-panel/) - Experimental installation exploring algae cultivation as sustainable energy and air-purification system.  · [#biology](Index-by-Tag#biology) [#sustainability](Index-by-Tag#sustainability) [#diy](Index-by-Tag#diy)
+* **C** [Ask HN: How Do I Develop Skills to Comfort People?](https://news.ycombinator.com/item?id=30412165) - Discussion on building empathy, compassion, and emotional support skills through practice and study.  · [#soft-skills](Index-by-Tag#soft-skills) [#personal-development](Index-by-Tag#personal-development) [#empathy](Index-by-Tag#empathy)
+* **C** [Non-Hallucinogenic Psychedelic Analogs in Treatment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7874389/) - NCBI research on ibogaine analogs and therapeutic potential for substance use disorders.  · [#medicine](Index-by-Tag#medicine) [#research](Index-by-Tag#research) [#psychedelics](Index-by-Tag#psychedelics)
+* **C** [Simple Way to Break a Habit](https://www.youtube.com/watch?v=-moW9jvvMr4&list=PL79A8suCuHLCNk_WNP9EuKROeWg5QwPOP&index=16) - Video technique for identifying and disrupting habitual behavioral patterns.  · [#habits](Index-by-Tag#habits) [#behavior-change](Index-by-Tag#behavior-change)
+* **C** [Plant-Derived Composite Materials (Bone-Hard)](https://news.mit.edu/2022/plant-derived-composite-0210) - MIT research on engineered wood composite with strength comparable to bone.  · [#materials-science](Index-by-Tag#materials-science) [#research](Index-by-Tag#research) [#sustainability](Index-by-Tag#sustainability)
+* **D** [Ask HN: How Do You Deal With Getting Old](https://news.ycombinator.com/item?id=30230620) - (unverified - page not reachable)  · [#philosophy](Index-by-Tag#philosophy) [#career](Index-by-Tag#career) [#advice](Index-by-Tag#advice)
+* **D** [The-Eye Mystic Mirror (Archive)](https://mystic.the-eye.eu/) - (unverified - page not reachable)  · [#archive](Index-by-Tag#archive) [#open-directory](Index-by-Tag#open-directory) · [archived](https://web.archive.org/web/20221208135510/https://mystic.the-eye.eu/)
+* **D** [YouTube Banning Accounts That Support Ukraine](https://news.ycombinator.com/item?id=30467384) - (unverified - page not reachable)  · [#news](Index-by-Tag#news) [#youtube](Index-by-Tag#youtube) [#politics](Index-by-Tag#politics)
 
 
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2022**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

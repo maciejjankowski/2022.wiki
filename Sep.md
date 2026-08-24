@@ -1,91 +1,97 @@
-worth checking:
+# Sep 2022
 
-* [onday-master-class-how-to-reduce-stress-and-get-more-done-by-building-an-autopilot-schedule/ Cal Newport](https://www.calnewport.com/blog/2008/04/07/monday-master-class-how-to-reduce-stress-and-get-more-done-by-building-an-autopilot-schedule/)
-* [your-work-matters-build-your-schedule-accordingly Cal Newport](https://www.calnewport.com/blog/2022/09/20/your-work-matters-build-your-schedule-accordingly/)
-* [datasciencefromzero.com](https://datasciencefromzero.com)
-* [nightdrive Stanley](https://incoherency.co.uk/blog/stories/nightdrive.html)
-* [Ask HN: Do you regret being a generalist? | Hacker News](https://news.ycombinator.com/item?id=32920577)
-* www.abortretry.fail
-* [Project Naptha in-browser OCR](https://projectnaptha.com/)
-* [Upcyling a 40-year-old Tandy Model 100 Portable Computer ](https://spectrum.ieee.org/upcycle-a-vintage-lcd)
-* [How I’m a Productive Programmer With a Memory of a Fruit Fly](https://hynek.me/articles/productive-fruit-fly-programmer/)
-* [The new standard for interactive graphics](https://rive.app/)
-* [NEWT-01](https://eu.mouser.com/ProductDetail/Phambili/NEWT-01?qs=Li%252BoUPsLEnueTLbjz6GTXQ%3D%3D)
-* [sma-q2-smart-watch-is-completely-hackable](https://hackaday.com/2020/01/30/sma-q2-smart-watch-is-completely-hackable/)
-* [Color Open Source Smartwatch](https://hackaday.io/project/85463-color-open-source-smartwatch)
-* [An Arduino library for the Phambili Newt - a low power smart display](https://github.com/Phambili-Tech/Newt_Display)
-* [SwiftUI Knobs, Sliders, X-Y Pads, and more](https://github.com/AudioKit/Controls?ref=iosexample.com)
-* [I Increased My Productivity 10x - By Turning My Life Into a Game](https://www.youtube.com/watch?v=s6tLGo9yij0)
-* [COBOL's youth culture](https://techbeacon.com/app-dev-testing/cobols-youth-culture)
-* [Ask HN: How to get out of making CRUD apps? | Hacker News](https://news.ycombinator.com/item?id=32812697)
-* [From Deep Learning Foundations to Stable Diffusion](https://www.fast.ai/posts/part2-2022.html)
-* [Ask HN: What interesting problems are you working on? | Hacker News](https://news.ycombinator.com/item?id=32865428)
-* [One of my hobbies is tax optimisation and finding and exploiting tax loopholes. ... | Hacker News](https://news.ycombinator.com/item?id=32865761)
-* [Ask HN: Name 3-5 books that had the most impact on your career and knowledge? | Hacker News](https://news.ycombinator.com/item?id=32896299)
-* [How to Run an Event That Doesn’t Suck](https://karmanivero.us/blog/how-to-run-an-event-that-doesnt-suck/)
-* [The Negative Space Theory](https://medium.com/@level09/the-negative-space-theory-53ae3028208e)
-* [Flutter Casual Games Toolkit](https://flutter.dev/games?gclid=Cj0KCQjwmouZBhDSARIsALYcouohM2hq-tvDethUGiip5tszD_yYdBwFgAcKbb9-J2CoOVj1pvhtB9caApamEALw_wcB&gclsrc=aw.ds)
-* [Palette - Colorize Photos](https://palette.fm/)
-* [An app can be a home-cooked meal](https://www.robinsloan.com/notes/home-cooked-app/)
-* [this-week-in-security-one-click-upnp-mainframes-and-exploring-the-](https://hackaday.com/2022/09/09/this-week-in-security-one-click-upnp-mainframes-and-exploring-the-fog/#more-551947)
-* [The Strange Behavior of Sound Through Solids](https://www.ias.edu/news/2022/sound-through-solids)
-* [Twine is an open-source tool for telling interactive, nonlinear stories.](https://twinery.org/)
-* [A development process startup founders should use to ship features weirdly fast](https://growing-products.paralect.com/a-development-process-startup-founders-should-use-to-ship-features-weirdly-fast)
-* [Widespread misperceptions of long-term attitude change](https://www.pnas.org/doi/10.1073/pnas.2107260119#abstract)
-* [Your attention span is being robbed!](https://unstructed.tech/2022/09/07/your-attention-span-is-being-robbed/)
-* [The Follower project](https://driesdepoorter.be/thefollower/)
- [[AI]] [[hacking]] [[art]]
-* [GPT-3 prompt-injection](https://simonwillison.net/2022/Sep/12/prompt-injection/)
- [[hacking]]
-* gby.kakoku.online
-* [big-list-of-naughty-strings)](https://github.com/minimaxir/big-list-of-naughty-strings)
-* [PROJECT](https://stackblitz.com/edit/nextjs-qfk2ta?file=README.md)
-* [intuitive React UI tools](https://mui.com/)
-* [Edge Case Poisoning](https://buttondown.email/hillelwayne/archive/edge-case-poisoning/)
-* [The Projectionist](https://pipewrenchmag.com/the-film-projectionist/)
-* [What We Learned From Our Five Failed YC Applications and One Successful One](https://www.relate.so/blog/six-applications-y-combinator/)
-null
-* [The CTO Field Guide](https://ctofieldguide.com/)
-* [Fresh 1.1 - automatic JSX, plugins, DevTools, and more](https://deno.com/blog/fresh-1.1)
-* [Reddit's Favorite Products in One Place](https://looria.com/reddit/overview)
-* [IKEA’s Knowledge Graph and Why It Has Three Layers](https://medium.com/flat-pack-tech/ikeas-knowledge-graph-and-why-it-has-three-layers-a38fca436349)
-* [Explore the world's best AI prompts](https://prompthero.com/)
-* [Increase Focus Space Ambient Synth Study Mix - Beta Isochronic Tones](https://www.youtube.com/watch?v=fmbXN69zTsE)
-* [Choosing Happiness](https://humbledollar.com/2022/09/choosing-happiness/)
-* [Ask HN: How do you find the weird parts of the web? | Hacker News](https://news.ycombinator.com/item?id=32804832)
-* [Making your own e-paper dashboard for home from scratch!](https://lengrand.fr/complete-setup-epaper/)
-* [Three Amazing Caffeine Alternatives for Quick, Clean Energy – And the Science Behind Them](https://scitechdaily.com/three-amazing-caffeine-alternatives-for-quick-clean-energy-and-the-science-behind-them/)
-* [how-to-take-smart-notes-in-obsidian](https://theknowledgeworker.substack.com/p/how-to-take-smart-notes-in-obsidian)
-* [Why Does This Horrifying Woman Keep Appearing in AI-Generated Images?](https://www.vice.com/en/article/g5vjw3/why-does-this-horrifying-woman-keep-appearing-in-ai-generated-images)
-* [Introducing Svelte, and Comparing Svelte with React and Vue](https://joshcollinsworth.com/blog/introducing-svelte-comparing-with-react-vue)
-* [THE POCKET265 IS A POCKET-SIZED 6502 SINGLE-BOARD COMPUTER](https://hackaday.com/2022/09/07/the-pocket265-is-a-pocket-sized-6502-single-board-computer/)
-* [TreeSheets](https://strlen.com/treesheets/)
-* [Ask HN: Which startups have the most interesting pivot stories? | Hacker News](https://news.ycombinator.com/item?id=32740486)
-* [Ask HN: SDR Equivalent for Fiber Optic/Light | Hacker News](https://news.ycombinator.com/item?id=32746174)
-* [VS Code in the browser](https://github.com/coder/code-server)
-* [PROCESSING AUDIO WITH THE RP2040](https://projects-raspberry.com/processing-audio-with-the-rp2040/)
-* [EURORACK SYNTH MODULE RUNS ON ESP32](https://hackaday.com/2019/05/24/eurorack-synth-module-runs-on-esp32/)
-* [A SIMPLE RP2040-BASED AUDIO DSP BOARD](https://hackaday.com/2022/06/21/a-simple-rp2040-based-audio-dsp-board/)
-* [RP2040 USB Sound Card (Pulse Density Modulated Audio)](https://www.instructables.com/RP2040-USB-Sound-Card-Pulse-Density-Modulated-Audi/)
-* [HACKADAY](https://hackaday.com/2022/04/17/processing-audio-with-the-rp2040/)
-* [can-you-build-an-open-source-pocket-operator](https://hackaday.com/2018/10/20/can-you-build-an-open-source-pocket-operator/)
-* [STABLE DIFFUSION AND WHY IT MATTERS](https://hackaday.com/2022/09/06/stable-diffusion-and-why-it-matters/)
-* [vindarel/Common Lisp VS Racket - testimonies.md](https://gist.github.com/vindarel/c1ef5e043773921e3b11d8f4fe1ca7ac)
-* [why-are-d-sharp-and-e-flat-considered-to-be-two-different-notes](https://www.ethanhein.com/wp/2022/why-are-d-sharp-and-e-flat-considered-to-be-two-different-notes/)
-* [Using analog computers in today’s largest computational challenge](https://ars.copernicus.org/articles/19/105/2021/ars-19-105-2021.pdf)
+66 links - Work 35 · Music 10 · Fun 13 · Life 8
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Prompt Injection Attacks Against GPT-3](https://simonwillison.net/2022/Sep/12/prompt-injection/) - Security analysis of prompt injection vulnerabilities allowing attackers to override GPT-3 instructions.  · [#llm-security](Index-by-Tag#llm-security) [#prompt-injection](Index-by-Tag#prompt-injection) [#adversarial](Index-by-Tag#adversarial)
+* **B** [MUI: React Component Library](https://mui.com/) - Material Design React component library providing accessible UI components and design system foundation  · [#react](Index-by-Tag#react) [#ui-components](Index-by-Tag#ui-components) [#design-system](Index-by-Tag#design-system)
+* **B** [Nine Steps to Ship Features Weirdly Fast](https://growing-products.paralect.com/a-development-process-startup-founders-should-use-to-ship-features-weirdly-fast) - Nine-step product development methodology for shipping features faster and keeping teams aligned.  · [#product-dev](Index-by-Tag#product-dev) [#agile](Index-by-Tag#agile) [#startup](Index-by-Tag#startup)
+* **B** [The CTO Field Guide](https://ctofieldguide.com/) - Book for engineering directors CTOs and tech leaders navigating career advancement and management  · [#leadership](Index-by-Tag#leadership) [#cto](Index-by-Tag#cto) [#tech-management](Index-by-Tag#tech-management)
+* **B** [IKEA's Knowledge Graph and Its Three Layers](https://medium.com/flat-pack-tech/ikeas-knowledge-graph-and-why-it-has-three-layers-a38fca436349) - Technical case study examining how IKEA structures product knowledge across physical and digital  · [#knowledge-graph](Index-by-Tag#knowledge-graph) [#data-architecture](Index-by-Tag#data-architecture) [#semantics](Index-by-Tag#semantics)
+* **B** [What We Learned From Six Y Combinator Applications](https://www.relate.so/blog/six-applications-y-combinator/) - Startup founder lessons from multiple YC application attempts and eventual successful acceptance  · [#startups](Index-by-Tag#startups) [#fundraising](Index-by-Tag#fundraising) [#yc](Index-by-Tag#yc)
+* **B** [Why Does This Horrifying Woman Keep Appearing in AI-Generated Images?](https://www.vice.com/en/article/g5vjw3/why-does-this-horrifying-woman-keep-appearing-in-ai-generated-images) - Vice investigation into Loab mysterious figure recurring in AI-generated images across platforms  · [#generative-ai](Index-by-Tag#generative-ai) [#ai-anomalies](Index-by-Tag#ai-anomalies) [#research](Index-by-Tag#research) · [M](For-Maciek)
+* **B** [Rive — The Interactive Experience Engine](https://rive.app/) - Design-to-code platform for interactive graphics animations used by Spotify, Duolingo, Netflix.  · [#design-tools](Index-by-Tag#design-tools) [#animation](Index-by-Tag#animation) [#interactive](Index-by-Tag#interactive)
+* **B** [The Negative Space Theory - Problem Solving by Inversion](https://medium.com/@level09/the-negative-space-theory-53ae3028208e) - Problem-solving framework using negative space and inversion to approach challenges creatively.  · [#problem-solving](Index-by-Tag#problem-solving) [#design-thinking](Index-by-Tag#design-thinking) [#inversion](Index-by-Tag#inversion)
+* **B** [TreeSheets: Hierarchical Spreadsheet Data Organizer](https://strlen.com/treesheets/) - Open-source hierarchical spreadsheet application for organizing complex nested data structures  · [#data-organization](Index-by-Tag#data-organization) [#productivity](Index-by-Tag#productivity) [#open-source](Index-by-Tag#open-source)
+* **B** [Using Analog Computers in Today's Largest Computational Challenge](https://ars.copernicus.org/articles/19/105/2021/ars-19-105-2021.pdf) - Research paper exploring applications of analog computers in modern high-performance computing  · [#analog-computing](Index-by-Tag#analog-computing) [#high-performance-computing](Index-by-Tag#high-performance-computing) [#research](Index-by-Tag#research) · [M](For-Maciek)
+* **B** [Building an Autopilot Schedule to Reduce Stress](https://www.calnewport.com/blog/2008/04/07/monday-master-class-how-to-reduce-stress-and-get-more-done-by-building-an-autopilot-schedule/) - Productivity method automating daily schedule to reduce decision fatigue and boost deep work.  · [#productivity](Index-by-Tag#productivity) [#time-management](Index-by-Tag#time-management) [#focus](Index-by-Tag#focus)
+* **B** [Your Work Matters. Build Your Schedule Accordingly.](https://www.calnewport.com/blog/2022/09/20/your-work-matters-build-your-schedule-accordingly/) - Approach to structuring work calendar around meaningful projects instead of reactive tasks.  · [#productivity](Index-by-Tag#productivity) [#scheduling](Index-by-Tag#scheduling) [#deep-work](Index-by-Tag#deep-work)
+* **B** [Stable Diffusion And Why It Matters](https://hackaday.com/2022/09/06/stable-diffusion-and-why-it-matters/) - Hackaday technical overview of Stable Diffusion generative AI model and its implications  · [#generative-ai](Index-by-Tag#generative-ai) [#stable-diffusion](Index-by-Tag#stable-diffusion) [#ai-models](Index-by-Tag#ai-models) · [M](For-Maciek)
+* **B** [An app can be a home-cooked meal](https://www.robinsloan.com/notes/home-cooked-app/) - Essay on intimate software designed for specific users; example family messaging app.  · [#software-design](Index-by-Tag#software-design) [#personal-apps](Index-by-Tag#personal-apps) [#philosophy](Index-by-Tag#philosophy)
+* **B** [Introducing Svelte: Comparing with React and Vue](https://joshcollinsworth.com/blog/introducing-svelte-comparing-with-react-vue) - Blog post comparing Svelte web framework with React and Vue for building applications  · [#svelte](Index-by-Tag#svelte) [#web-framework](Index-by-Tag#web-framework) [#react](Index-by-Tag#react)
+* **B** [How I'm a Productive Programmer With Fruit Fly Memory](https://hynek.me/articles/productive-fruit-fly-programmer/) - Productivity essay on tools and systems that compensate for imperfect human memory.  · [#productivity](Index-by-Tag#productivity) [#developer-tools](Index-by-Tag#developer-tools) [#memory](Index-by-Tag#memory)
+* **B** [code-server: Run VS Code in the Browser](https://github.com/coder/code-server) - Open-source project enabling Visual Studio Code IDE to run as web application  · [#dev-tools](Index-by-Tag#dev-tools) [#vscode](Index-by-Tag#vscode) [#open-source](Index-by-Tag#open-source)
+* **B** [PromptHero: Search AI Prompts and Image Generation](https://prompthero.com/) - Repository and search engine for AI prompts used with generative image models  · [#prompt-eng](Index-by-Tag#prompt-eng) [#generative-ai](Index-by-Tag#generative-ai) [#tools](Index-by-Tag#tools) · [M](For-Maciek)
+* **C** [Edge Case Poisoning](https://buttondown.email/hillelwayne/archive/edge-case-poisoning/) - TLA+ formal verification workshop announcement with conference discount and advanced concurrency techniques  · [#formal-methods](Index-by-Tag#formal-methods) [#tla](Index-by-Tag#tla) [#concurrency](Index-by-Tag#concurrency)
+* **C** [Ask HN: What interesting problems are you working on?](https://news.ycombinator.com/item?id=32865428) - Ongoing Hacker News discussion showcasing interesting technical problems developers are solving now.  · [#career](Index-by-Tag#career) [#projects](Index-by-Tag#projects) [#community](Index-by-Tag#community)
+* **C** [COBOL's Youth Culture](https://techbeacon.com/app-dev-testing/cobols-youth-culture) - Analysis of COBOL resurgence attracting younger developers and modernizing legacy system ecosystems.  · [#cobol](Index-by-Tag#cobol) [#legacy-systems](Index-by-Tag#legacy-systems) [#career](Index-by-Tag#career)
+* **C** [Ask HN: Name 3-5 books that impacted your career?](https://news.ycombinator.com/item?id=32896299) - Hacker News thread collecting influential books that shaped software engineer careers and thinking.  · [#books](Index-by-Tag#books) [#learning](Index-by-Tag#learning) [#career](Index-by-Tag#career)
+* **C** [Fresh 1.1: Automatic JSX, Plugins, and DevTools](https://deno.com/blog/fresh-1.1) - Fresh web framework release announcement covering automatic JSX plugins and DevTools integration  · [#deno](Index-by-Tag#deno) [#web-framework](Index-by-Tag#web-framework) [#jsx](Index-by-Tag#jsx)
+* **C** [This Week In Security: UPnP, Mainframes, Fog Computing](https://hackaday.com/2022/09/09/this-week-in-security-one-click-upnp-mainframes-and-exploring-the-fog/#more-551947) - Weekly security digest covering emerging threats: in-app browsers, UPnP, mainframe exploitation.  · [#security](Index-by-Tag#security) [#browser-privacy](Index-by-Tag#browser-privacy) [#infrastructure](Index-by-Tag#infrastructure)
+* **C** [Ask HN: How to get out of making CRUD apps?](https://news.ycombinator.com/item?id=32812697) - Developer discussion on escaping CRUD-only work toward more interesting and varied programming.  · [#career](Index-by-Tag#career) [#development](Index-by-Tag#development) [#specialization](Index-by-Tag#specialization)
+* **C** [Ask HN: Do you regret being a generalist?](https://news.ycombinator.com/item?id=32920577) - Community discussion on generalist versus specialist paths in software engineering careers.  · [#career](Index-by-Tag#career) [#generalist](Index-by-Tag#generalist) [#specialization](Index-by-Tag#specialization)
+* **C** [Ask HN: Which Startups Have the Most Interesting Pivot Stories?](https://news.ycombinator.com/item?id=32740486) - Hacker News discussion of notable startup pivots and strategic direction changes for growth  · [#startups](Index-by-Tag#startups) [#pivots](Index-by-Tag#pivots) [#business-strategy](Index-by-Tag#business-strategy)
+* **C** [I Increased My Productivity 10x - Gamification](https://www.youtube.com/watch?v=s6tLGo9yij0) - Video on gamification strategies for productivity: turning daily life and goals into games.  · [#productivity](Index-by-Tag#productivity) [#gamification](Index-by-Tag#gamification) [#motivation](Index-by-Tag#motivation)
+* **C** [Common Lisp VS Racket: Feedback From Common Lispers](https://gist.github.com/vindarel/c1ef5e043773921e3b11d8f4fe1ca7ac) - Comparison of Common Lisp and Racket programming languages gathering developer experiences  · [#lisp](Index-by-Tag#lisp) [#racket](Index-by-Tag#racket) [#programming-languages](Index-by-Tag#programming-languages)
+* **C** [Next.js Starter on StackBlitz](https://stackblitz.com/edit/nextjs-qfk2ta?file=README.md) - StackBlitz hosted Next.js project fork for browser-based testing of React web framework  · [#nextjs](Index-by-Tag#nextjs) [#react](Index-by-Tag#react) [#dev-tools](Index-by-Tag#dev-tools)
+* **D** [Data Science from Zero](https://datasciencefromzero.com) - (unverified - page not reachable)  · [#data-science](Index-by-Tag#data-science) [#education](Index-by-Tag#education)
+* **D** [From Deep Learning Foundations to Stable Diffusion](https://www.fast.ai/posts/part2-2022.html) - (unverified - page not reachable)  · [#deep-learning](Index-by-Tag#deep-learning) [#ai](Index-by-Tag#ai) [#education](Index-by-Tag#education) · [archived](https://web.archive.org/web/20230405175920/https://www.fast.ai/posts/part2-2022.html)
+* **D** [How to Run an Event That Doesn't Suck](https://karmanivero.us/blog/how-to-run-an-event-that-doesnt-suck/) - (unverified - page not reachable)  · [#events](Index-by-Tag#events) [#workshop](Index-by-Tag#workshop) [#management](Index-by-Tag#management)
+* **D** [How to Take Smart Notes in Obsidian](https://theknowledgeworker.substack.com/p/how-to-take-smart-notes-in-obsidian) - (unverified - page not reachable)  · [#obsidian](Index-by-Tag#obsidian) [#zettelkasten](Index-by-Tag#zettelkasten) [#note-taking](Index-by-Tag#note-taking) · [archived](https://web.archive.org/web/20230603053931/https://theknowledgeworker.substack.com/p/how-to-take-smart-notes-in-obsidian)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Eurorack Synth Module Runs On ESP32](https://hackaday.com/2019/05/24/eurorack-synth-module-runs-on-esp32/) - Hackaday article on building music synthesizer module using affordable ESP32 microcontroller  · [#synth](Index-by-Tag#synth) [#eurorack](Index-by-Tag#eurorack) [#esp32](Index-by-Tag#esp32) · [M](For-Maciek)
+* **A** [A Simple RP2040-Based Audio DSP Board](https://hackaday.com/2022/06/21/a-simple-rp2040-based-audio-dsp-board/) - DIY audio DSP circuit using RP2040 for musicians interested in building their own equipment  · [#audio-dsp](Index-by-Tag#audio-dsp) [#rp2040](Index-by-Tag#rp2040) [#synth](Index-by-Tag#synth) · [M](For-Maciek)
+* **A** [Processing Audio With the RP2040](https://projects-raspberry.com/processing-audio-with-the-rp2040/) - Tutorial on using Raspberry Pi RP2040 microcontroller for real-time audio DSP applications  · [#audio-dsp](Index-by-Tag#audio-dsp) [#rp2040](Index-by-Tag#rp2040) [#microcontroller](Index-by-Tag#microcontroller) · [M](For-Maciek)
+* **A** [AudioKit Controls - SwiftUI Knobs and Sliders](https://github.com/AudioKit/Controls?ref=iosexample.com) - Open-source SwiftUI components (knobs, sliders, XY pads) for building audio applications.  · [#audio-app](Index-by-Tag#audio-app) [#swiftui](Index-by-Tag#swiftui) [#ui-controls](Index-by-Tag#ui-controls) · [M](For-Maciek)
+* **A** [RP2040 USB Sound Card With Pulse Density Modulated Audio](https://www.instructables.com/RP2040-USB-Sound-Card-Pulse-Density-Modulated-Audi/) - Instructables guide to building USB audio interface using RP2040 with PDM audio encoding  · [#audio-interface](Index-by-Tag#audio-interface) [#rp2040](Index-by-Tag#rp2040) [#usb-audio](Index-by-Tag#usb-audio) · [M](For-Maciek)
+* **A** [Processing Audio With the RP2040](https://hackaday.com/2022/04/17/processing-audio-with-the-rp2040/) - Hackaday tutorial on audio signal processing techniques using RP2040 for musicians  · [#audio-dsp](Index-by-Tag#audio-dsp) [#rp2040](Index-by-Tag#rp2040) [#music-tech](Index-by-Tag#music-tech) · [M](For-Maciek)
+* **B** [Can You Build An Open Source Pocket Operator?](https://hackaday.com/2018/10/20/can-you-build-an-open-source-pocket-operator/) - Exploration of creating DIY clone of Pocket Operators portable music production hardware  · [#synth](Index-by-Tag#synth) [#pocket-operator](Index-by-Tag#pocket-operator) [#diy-music](Index-by-Tag#diy-music) · [M](For-Maciek)
+* **B** [Why Are D-Sharp and E-Flat Considered Different Notes?](https://www.ethanhein.com/wp/2022/why-are-d-sharp-and-e-flat-considered-to-be-two-different-notes/) - Music theory explanation of enharmonic equivalence and pitch naming conventions on piano  · [#music-theory](Index-by-Tag#music-theory) [#pedagogy](Index-by-Tag#pedagogy) [#pitch](Index-by-Tag#pitch) · [M](For-Maciek)
+* **C** [The Strange Behavior of Sound Through Solids](https://www.ias.edu/news/2022/sound-through-solids) - Physics research on acoustic wave behavior through solid materials and scattering amplitudes.  · [#acoustics](Index-by-Tag#acoustics) [#physics](Index-by-Tag#physics) [#sound](Index-by-Tag#sound)
+* **D** [Increase Focus Space Ambient Synth Study Mix](https://www.youtube.com/watch?v=fmbXN69zTsE) - (unverified - page not reachable)  · [#ambient](Index-by-Tag#ambient) [#synth](Index-by-Tag#synth) [#study-music](Index-by-Tag#study-music) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Phambili Newt - Low Power Smart Display](https://eu.mouser.com/ProductDetail/Phambili/NEWT-01?qs=Li%252BoUPsLEnueTLbjz6GTXQ%3D%3D) - Low-power smart display module from Phambili, specifications and availability through electronics distributor.  · [#hardware](Index-by-Tag#hardware) [#display](Index-by-Tag#display) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [The Pocket265: A Pocket-Sized 6502 Single-Board Computer](https://hackaday.com/2022/09/07/the-pocket265-is-a-pocket-sized-6502-single-board-computer/) - DIY miniature 6502-based retro computing project creating pocket-sized single-board computer device  · [#retro-computing](Index-by-Tag#retro-computing) [#6502](Index-by-Tag#6502) [#diy-electronics](Index-by-Tag#diy-electronics) · [M](For-Maciek)
+* **B** [Making Your Own E-Paper Dashboard From Scratch](https://lengrand.fr/complete-setup-epaper/) - Tutorial building Raspberry Pi e-ink dashboard using Node.js for home automation monitoring  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#epaper](Index-by-Tag#epaper) [#diy-electronics](Index-by-Tag#diy-electronics) [#iot](Index-by-Tag#iot) · [M](For-Maciek)
+* **B** [Color Open Source Smartwatch (SMA-Q2)](https://hackaday.io/project/85463-color-open-source-smartwatch) - SMA-Q2 smartwatch firmware project, color Memory LCD with NRF52832 Bluetooth SoC hacking.  · [#smartwatch](Index-by-Tag#smartwatch) [#firmware](Index-by-Tag#firmware) [#open-source](Index-by-Tag#open-source) · [M](For-Maciek)
+* **B** [SMA-Q2 Smart Watch Is Completely Hackable](https://hackaday.com/2020/01/30/sma-q2-smart-watch-is-completely-hackable/) - Chinese smartwatch with Memory LCD and NRF52832 SoC fully hackable with open firmware.  · [#smartwatch](Index-by-Tag#smartwatch) [#hardware-hacking](Index-by-Tag#hardware-hacking) [#soc](Index-by-Tag#soc) · [M](For-Maciek)
+* **B** [Upcycling a 40-year-old Tandy Model 100](https://spectrum.ieee.org/upcycle-a-vintage-lcd) - Hardware restoration project interfacing with 40-year-old Tandy Model 100 LCD display.  · [#retro-computing](Index-by-Tag#retro-computing) [#hardware](Index-by-Tag#hardware) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [Newt Display - Arduino Library](https://github.com/Phambili-Tech/Newt_Display) - Arduino library for interfacing with Phambili Newt low-power smart display modules.  · [#arduino](Index-by-Tag#arduino) [#display](Index-by-Tag#display) [#embedded-systems](Index-by-Tag#embedded-systems) · [M](For-Maciek)
+* **C** [Twine - Interactive Nonlinear Storytelling Tool](https://twinery.org/) - Open-source tool for creating branching interactive stories without code; community storytelling platform.  · [#interactive-fiction](Index-by-Tag#interactive-fiction) [#storytelling](Index-by-Tag#storytelling) [#game-dev](Index-by-Tag#game-dev)
+* **C** [Nightdrive - JavaScript Motorway Simulation](https://incoherency.co.uk/blog/stories/nightdrive.html) - Procedural JavaScript simulation of driving at night on motorway; meditative, generative experience.  · [#javascript](Index-by-Tag#javascript) [#generative-art](Index-by-Tag#generative-art) [#simulation](Index-by-Tag#simulation)
+* **C** [Ask HN: SDR Equivalent for Fiber Optic/Light?](https://news.ycombinator.com/item?id=32746174) - Technical question about optical signal processing approaches equivalent to software-defined radio  · [#signal-processing](Index-by-Tag#signal-processing) [#optics](Index-by-Tag#optics) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **C** [Palette - Colorize Black & White Photos with AI](https://palette.fm/) - AI tool for automatically colorizing black-and-white photographs with minimal user input.  · [#ai](Index-by-Tag#ai) [#image-processing](Index-by-Tag#image-processing) [#creative-tools](Index-by-Tag#creative-tools)
+* **C** [Flutter Casual Games Toolkit](https://flutter.dev/games?gclid=Cj0KCQjwmouZBhDSARIsALYcouohM2hq-tvDethUGiip5tszD_yYdBwFgAcKbb9-J2CoOVj1pvhtB9caApamEALw_wcB&gclsrc=aw.ds) - Free, open-source multiplatform 2D game engine framework built on Flutter ecosystem.  · [#game-dev](Index-by-Tag#game-dev) [#flutter](Index-by-Tag#flutter) [#open-source](Index-by-Tag#open-source)
+* **C** [The Follower (2023-2026) - Surveillance Art Project](https://driesdepoorter.be/thefollower/) - Art project tracking algorithmic behavior of social media followers over time.  · [#art](Index-by-Tag#art) [#surveillance](Index-by-Tag#surveillance) [#social-media](Index-by-Tag#social-media)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **C** [Ask HN: How Do You Find the Weird Parts of the Web?](https://news.ycombinator.com/item?id=32804832) - Hacker News discussion thread with community recommendations for discovering unusual internet subcultures  · [#internet-culture](Index-by-Tag#internet-culture) [#community](Index-by-Tag#community) [#discovery](Index-by-Tag#discovery)
+* **C** [Looria: Reddit's Favorite Products](https://looria.com/reddit/overview) - Aggregator of trending products and recommendations discovered across Reddit community discussions  · [#reddit](Index-by-Tag#reddit) [#product-discovery](Index-by-Tag#product-discovery) [#recommendations](Index-by-Tag#recommendations)
+* **C** [Choosing Happiness](https://humbledollar.com/2022/09/choosing-happiness/) - Article exploring philosophical and psychological definitions of happiness and its distinct types  · [#psychology](Index-by-Tag#psychology) [#happiness](Index-by-Tag#happiness) [#philosophy](Index-by-Tag#philosophy)
+* **C** [Three Amazing Caffeine Alternatives for Clean Energy](https://scitechdaily.com/three-amazing-caffeine-alternatives-for-quick-clean-energy-and-the-science-behind-them/) - Science article exploring natural caffeine alternatives and their physiological effects on energy  · [#health](Index-by-Tag#health) [#nutrition](Index-by-Tag#nutrition) [#science](Index-by-Tag#science)
+* **C** [Widespread Misperceptions of Long-Term Attitude Change](https://www.pnas.org/doi/10.1073/pnas.2107260119#abstract) - Research paper on cognitive biases in perceiving own and others' long-term attitude shifts.  · [#psychology](Index-by-Tag#psychology) [#behavior](Index-by-Tag#behavior) [#research](Index-by-Tag#research)
+* **C** [Tax Optimization and Loopholes as a Hobby](https://news.ycombinator.com/item?id=32865761) - Software engineer discussing tax optimization and exploitation of loopholes as hobby.  · [#tax](Index-by-Tag#tax) [#finance](Index-by-Tag#finance) [#optimization](Index-by-Tag#optimization)
+* **C** [The Projectionist: On the Best Job That No Longer Exists](https://pipewrenchmag.com/the-film-projectionist/) - Essay about disappearing profession of film projection and its tactile craft heritage  · [#essay](Index-by-Tag#essay) [#nostalgia](Index-by-Tag#nostalgia) [#craftsmanship](Index-by-Tag#craftsmanship)
+* **D** [Your Attention Span is Being Robbed](https://unstructed.tech/2022/09/07/your-attention-span-is-being-robbed/) - (unverified - page not reachable)  · [#attention](Index-by-Tag#attention) [#digital-wellness](Index-by-Tag#digital-wellness)
 
 
-### [[Home]] || [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+<!-- curator-nav -->
 
-## Tools
-* [app to fight depression](https://wuju.app/#!/topics/intro)
-* [job is done](https://jobs-done.vercel.app/)
-* [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
-* [grid goal](https://www.gridgoal.com/) | [I built a web app inspired by the 4 Disciplines of Execution for goal completion (gridgoal.com)](https://news.ycombinator.com/item?id=29621492)
-* [ADHD accomodation guide](https://adhdatwork.add.org/adhd-accommodation-guide/)
-* [#5: Review: Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/)
+**2022**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-* [Z Type typing game](https://zty.pe/)
-* [Irish coast sounds](https://mynoise.net/NoiseMachines/windSeaRainNoiseGenerator.php)
-* [lo-fi cafe](https://lofi.co/)
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

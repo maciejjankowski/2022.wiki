@@ -1,86 +1,89 @@
-worth checking:
+# May 2022
 
-* [Stepper POC4 ](https://www.youtube.com/watch?v=-X5VyPOTz5s)
-* [plotter from scrap dvd](https://hackaday.com/2019/04/29/build-a-plotter-using-scrap-dvd-drives/)
-* [Firefly personal finance manager](https://www.firefly-iii.org/)
-* www.wowto.ai
-* [Implementation of Imagen, Google's Text-to-Image Neural Network, in Pytorch](https://github.com/lucidrains/imagen-pytorch)
-* [Learnings from 5 years of tech startup code audits](https://kenkantzer.com/learnings-from-5-years-of-tech-startup-code-audits/)
-* [Nootropics](https://astralcodexten.substack.com/p/link-troof-on-nootropics?s=r)
-* [The forgotten benefits of “low tech” user interfaces](https://uxdesign.cc/the-forgotten-benefits-of-low-tech-user-interfaces-57fdbb6ac83)
-* [The Story of ARP Instruments](https://www.youtube.com/watch?v=l31RXiVSI9s)
-* [Quite a different way to make an app](https://jasonette.com/)
-* [Stripe App Marketplace](https://marketplace.stripe.com/)
-* [Life Monitor](https://kevinkle.in/posts/2022-05-21-life_monitor/)
-* [Scrapism](https://scrapism.lav.io/)
-* [#5: Review: Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/)
-* [Irish coast sounds](https://mynoise.net/NoiseMachines/windSeaRainNoiseGenerator.php)
-* [hardcode gardening](https://www.unprepared.life/p/how-one-woman-grows-food-in-hard?s=r)
-* [Visual explanations of core machine learning concepts-EXPLAIN](https://mlu-explain.github.io/)
-* [THIS ELECTRIC GUITAR IS A MIDI CONTROLLER THAT TURNS YOU INTO A MUSIC WIZARD](https://www.yankodesign.com/2022/05/09/this-electric-guitar-is-a-midi-controller-that-turns-you-into-a-music-wizard/)
-* [feather wiki knowledge management system](https://feather.wiki/)
-* [collection of Navy Training Courses NAVPERS Collection](https://archive.org/details/navpers)
-* [Locality of Behaviour (LoB)](https://htmx.org/essays/locality-of-behaviour/)
-* [Adaptive cards - Getting started - JavaScript](https://docs.microsoft.com/en-us/adaptive-cards/sdk/rendering-cards/javascript/getting-started)
-* [shared element transitions ](https://github.com/WICG/shared-element-transitions/)
-* [Back/forward cache](https://web.dev/bfcache/)
-* [RThe balance has shifted away from SPAs ead the Tea Leaves
-SOFTWARE AND OTHER DARK ARTS, BY NOLAN LAWSON](https://nolanlawson.com/2022/05/21/the-balance-has-shifted-away-from-spas/)
-* [Install and debug iPhone apps from the command line, without using Xcode ](https://github.com/unprompted/fruitstrap)
-* [How do you get in touch with VCs in SV or other serious ecosystems? | Hacker News](https://news.ycombinator.com/item?id=31350852)
-* [Sell digital
-products the
-easy-peasy way](https://www.lemonsqueezy.com/)
-* [Earn $200K by fuzzing for a weekend: Part 1](https://secret.club/2022/05/11/fuzzing-solana.html)
-* [Modernizing AWK, a 45-year old language, by adding CSV support](https://benhoyt.com/writings/goawk-csv/?m)
-* [Your app,
-‍Enterprise Ready.](https://workos.com/)
-* [Swimlanes for Trello](https://www.bluecatreports.com/swimlanes/)
-* [We Need A Middle Class For Startups](https://neilthanedar.com/we-need-a-middle-class-for-startups/)
-* [Live Visualization Studio](https://viz.intelligence.rocks/)
-* [Channel/ofer fit instead of product market fit](https://jakobgreenfeld.com/channel-offer-fit)
-* [Remote companies](https://himalayas.app/companies)
-* [A CEO's Guide to Emacs](https://www.fugue.co/blog/2015-11-11-guide-to-emacs.html)
-* [engine of joy](https://mikelevins.github.io/tags/stoicism/page/2/)
-* [When Negotiating a Price, Never Bid with a Round Number](https://hbswk.hbs.edu/item/when-negotiating-a-price-never-bid-with-a-round-number)
-* [
- jpeg explained  ](https://www.youtube.com/watch?v=0me3guauqOU)
-* [Mono no aware](https://en.wikipedia.org/wiki/Mono_no_aware)
-* [Play with amplitude and pitch](https://learningsynths.ableton.com/en/making-changes/play-with-amplitude-and-pitch)
-* [Simple and powerful voice changer for Linux, written in GTK 3.](https://github.com/lyrebird-voice-changer/lyrebird)
-* [Topline Resumes](https://www.toplineresumes.com/)
-* [how I learned to program](https://alexcwatt.com/learning-to-program/)
-* [Resumes generated using the GitHub informations](https://github.com/resume/resume.github.com)
-* [Composable HTML components in Golang](https://github.com/stevelacy/daz)
-* [Tailwind CSS vs Pico CSS](https://edofic.com/posts/2022-01-18-tailwind-vs-pico/)
-* [informative animated beutiful explanations in html/js](https://ciechanow.ski/archives/)
-* [Htmx in a Nutshell](https://htmx.org/docs/#extensions)
-* [high power tools for HTML](https://htmx.org/)
-* [§
-hyperscript is an easy & approachable language designed for modern front-end web development](https://hyperscript.org/)
-* [Your new, lightweight, JavaScript framework.](https://alpinejs.dev/)
-* [The unobtrusive JavaScript framework
-for server-side web applications](https://unpoly.com/)
-* [YOU MIGHT NOT NEED JAVASCRIPT](http://youmightnotneedjs.com/)
-* [Best Raspberry Pi Projects](https://www.tomshardware.com/features/best-raspberry-pi-projects)
-* [Experimental History](https://experimentalhistory.substack.com/p/pop-culture-has-become-an-oligopoly?s=r)
-* [mending clothes](https://www3.nhk.or.jp/nhkworld/en/ondemand/video/5003184/)
-* [The olfactive pyramid](https://www.sylvaine-delacourte.com/en-int/guide/the-olfactive-pyramid)
-* [WORLD'S GREATEST CON](https://worldsgreatestcon.fireside.fm/)
-* [Tutorial WatchThis - Software Jailbreak for any Kindle <= 5.14.1 - MobileRead Forums](https://www.mobileread.com/forums/showthread.php?t=346037)
-* [A modular drum machine for you to play with - NoiseCraft](https://noisecraft.app/557)
+58 links - Work 36 · Music 5 · Fun 6 · Life 11
 
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
 
-## Tools
-* [app to fight depression](https://wuju.app/#!/topics/intro)
-* [job is done](https://jobs-done.vercel.app/)
-* [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
+<a name="work"></a>
+## Work - AI, code, business
 
-* [grid goal](https://www.gridgoal.com/) | [I built a web app inspired by the 4 Disciplines of Execution for goal completion (gridgoal.com)](https://news.ycombinator.com/item?id=29621492)
-* [ADHD accomodation guide](https://adhdatwork.add.org/adhd-accommodation-guide/)
-* [#5: Review: Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/)
+* **A** [MLU-Explain - Visual Machine Learning Explanations](https://mlu-explain.github.io/) - Interactive visual guides to core machine learning concepts and algorithms from Amazon's ML University.  · [#machine-learning](Index-by-Tag#machine-learning) [#education](Index-by-Tag#education) [#visualization](Index-by-Tag#visualization) [#tutorial](Index-by-Tag#tutorial)
+* **A** [Earn $200K by Fuzzing for a Weekend - Solana Bug Bounty](https://secret.club/2022/05/11/fuzzing-solana.html) - Technical walkthrough of fuzzing techniques discovering Solana vulnerabilities worth $200K bounty.  · [#security](Index-by-Tag#security) [#fuzzing](Index-by-Tag#fuzzing) [#bug-bounty](Index-by-Tag#bug-bounty) [#solana](Index-by-Tag#solana)
+* **A** [The Balance Has Shifted Away From SPAs](https://nolanlawson.com/2022/05/21/the-balance-has-shifted-away-from-spas/) - Analysis of shifting web architecture trends toward multi-page apps and away from SPA dominance.  · [#web-architecture](Index-by-Tag#web-architecture) [#spa](Index-by-Tag#spa) [#frontend](Index-by-Tag#frontend)
+* **B** [htmx Documentation](https://htmx.org/docs/#extensions) - Lightweight framework adding AJAX, events, and WebSockets directly to HTML markup without JavaScript framework overhead.  · [#web-dev](Index-by-Tag#web-dev) [#html-attributes](Index-by-Tag#html-attributes) [#hypermedia](Index-by-Tag#hypermedia)
+* **B** [Learnings from 5 Years of Tech Startup Code Audits](https://kenkantzer.com/learnings-from-5-years-of-tech-startup-code-audits/) - Security audit patterns from Series A/B startups revealing common vulnerabilities and remediation strategies.  · [#security](Index-by-Tag#security) [#code-audit](Index-by-Tag#code-audit) [#startups](Index-by-Tag#startups) [#best-practices](Index-by-Tag#best-practices)
+* **B** [Unpoly - Progressive Enhancement for HTML](https://unpoly.com/) - Server-side framework for progressive enhancement via dynamic HTML attributes, MVC-friendly SPA alternative.  · [#web-dev](Index-by-Tag#web-dev) [#progressive-enhancement](Index-by-Tag#progressive-enhancement) [#server-side](Index-by-Tag#server-side)
+* **B** [Channel/Offer Fit vs Product/Market Fit](https://jakobgreenfeld.com/channel-offer-fit) - Framework arguing founders should optimize distribution fit before seeking product/market alignment.  · [#business-strategy](Index-by-Tag#business-strategy) [#product-strategy](Index-by-Tag#product-strategy) [#startups](Index-by-Tag#startups)
+* **B** [Precise Bids Beat Round Numbers in Negotiations](https://hbswk.hbs.edu/item/when-negotiating-a-price-never-bid-with-a-round-number) - Harvard research showing negotiators achieve better outcomes using specific rather than round bids.  · [#negotiation](Index-by-Tag#negotiation) [#business-strategy](Index-by-Tag#business-strategy) [#psychology](Index-by-Tag#psychology)
+* **B** [You Might Not Need JavaScript](http://youmightnotneedjs.com/) - Practical examples of UI components built with HTML/CSS alone to minimize JavaScript dependencies.  · [#web-dev](Index-by-Tag#web-dev) [#css](Index-by-Tag#css) [#minimalist](Index-by-Tag#minimalist)
+* **B** [Locality of Behaviour - Software Design Principle](https://htmx.org/essays/locality-of-behaviour/) - Essay exploring how code clarity improves when behavior is obvious without reading distant files.  · [#software-design](Index-by-Tag#software-design) [#code-quality](Index-by-Tag#code-quality) [#architecture](Index-by-Tag#architecture)
+* **B** [Alpine.js - Lightweight JavaScript Framework](https://alpinejs.dev/) - Minimal reactive framework (~10KB) for building interactive UIs in HTML without framework bloat.  · [#web-dev](Index-by-Tag#web-dev) [#javascript](Index-by-Tag#javascript) [#reactive](Index-by-Tag#reactive)
+* **B** [How I Learned to Program](https://alexcwatt.com/learning-to-program/) - Personal reflections on 20 years of programming experience and lessons learned about the craft.  · [#programming](Index-by-Tag#programming) [#education](Index-by-Tag#education) [#career](Index-by-Tag#career) [#learning](Index-by-Tag#learning)
+* **B** [Hyperscript - Scripting Language for Web](https://hyperscript.org/) - Scripting language for DOM manipulation and events, no async/await complexity, 10ms load time.  · [#web-dev](Index-by-Tag#web-dev) [#scripting](Index-by-Tag#scripting) [#minimalist](Index-by-Tag#minimalist)
+* **B** [View Transitions API - WICG Specification](https://github.com/WICG/shared-element-transitions/) - Browser standard for animating page transitions between states with smooth element animations.  · [#web-api](Index-by-Tag#web-api) [#animations](Index-by-Tag#animations) [#browser-standard](Index-by-Tag#browser-standard) [#frontend](Index-by-Tag#frontend)
+* **B** [We Need A Middle Class For Startups](https://neilthanedar.com/we-need-a-middle-class-for-startups/) - Argument for building sustainable mid-market startups inspired by European Mittelstand model.  · [#startups](Index-by-Tag#startups) [#business-model](Index-by-Tag#business-model) [#economics](Index-by-Tag#economics) [#venture](Index-by-Tag#venture)
+* **B** [Feather Wiki - Lightweight Knowledge Base](https://feather.wiki/) - Minimal, self-contained wiki tool for building simple personal knowledge management systems.  · [#wiki](Index-by-Tag#wiki) [#knowledge-management](Index-by-Tag#knowledge-management) [#productivity](Index-by-Tag#productivity) [#tools](Index-by-Tag#tools)
+* **B** [JPEG Explained](https://www.youtube.com/watch?v=0me3guauqOU) - Video explaining JPEG compression algorithm, encoding process, and visual quality tradeoffs.  · [#jpeg](Index-by-Tag#jpeg) [#compression](Index-by-Tag#compression) [#video](Index-by-Tag#video) [#image-processing](Index-by-Tag#image-processing) · [M](For-Maciek)
+* **B** [The Forgotten Benefits of Low-Tech User Interfaces](https://uxdesign.cc/the-forgotten-benefits-of-low-tech-user-interfaces-57fdbb6ac83) - Analysis of how older interface paradigms sometimes outperform modern high-tech approaches.  · [#ux-design](Index-by-Tag#ux-design) [#interface-design](Index-by-Tag#interface-design) [#simplicity](Index-by-Tag#simplicity)
+* **B** [Imagen PyTorch - Text-to-Image Neural Network](https://github.com/lucidrains/imagen-pytorch) - PyTorch implementation of Google's Imagen diffusion model for generating images from text.  · [#generative-ai](Index-by-Tag#generative-ai) [#text-to-image](Index-by-Tag#text-to-image) [#pytorch](Index-by-Tag#pytorch) [#diffusion](Index-by-Tag#diffusion)
+* **B** [Tailwind CSS vs Pico CSS Comparison](https://edofic.com/posts/2022-01-18-tailwind-vs-pico/) - Analysis comparing two CSS frameworks covering practical tradeoffs and use cases for each.  · [#css](Index-by-Tag#css) [#frontend](Index-by-Tag#frontend) [#frameworks](Index-by-Tag#frameworks)
+* **B** [Lemon Squeezy - Digital Product Payment Platform](https://www.lemonsqueezy.com/) - Merchant-of-record processor handling tax compliance for digital product and SaaS sales.  · [#payments](Index-by-Tag#payments) [#saas](Index-by-Tag#saas) [#business](Index-by-Tag#business) [#merchant](Index-by-Tag#merchant)
+* **B** [Back/Forward Cache Optimization](https://web.dev/bfcache/) - Guide to optimizing web pages for instant historical navigation using browser cache.  · [#web-performance](Index-by-Tag#web-performance) [#browser-optimization](Index-by-Tag#browser-optimization) [#frontend](Index-by-Tag#frontend)
+* **B** [Modernizing AWK with CSV Support](https://benhoyt.com/writings/goawk-csv/?m) - Technical deep-dive adding CSV parsing to GoAWK, a POSIX-compatible AWK interpreter.  · [#awk](Index-by-Tag#awk) [#csv](Index-by-Tag#csv) [#programming](Index-by-Tag#programming) [#tool-design](Index-by-Tag#tool-design)
+* **B** [WorkOS - Enterprise Authentication Platform](https://workos.com/) - Developer APIs for enterprise features like SSO, directory sync, and audit logging.  · [#auth](Index-by-Tag#auth) [#sso](Index-by-Tag#sso) [#enterprise](Index-by-Tag#enterprise) [#devtools](Index-by-Tag#devtools)
+* **B** [Stripe App Marketplace](https://marketplace.stripe.com/) - Marketplace of integrations and extensions for Stripe payment platform.  · [#payments](Index-by-Tag#payments) [#stripe](Index-by-Tag#stripe) [#integrations](Index-by-Tag#integrations) [#business](Index-by-Tag#business)
+* **C** [DAZ - HTML Components in Go](https://github.com/stevelacy/daz) - Go framework for building composable, reusable HTML components with component-oriented architecture.  · [#golang](Index-by-Tag#golang) [#web-framework](Index-by-Tag#web-framework) [#html-components](Index-by-Tag#html-components)
+* **C** [GitHub Resume Generator](https://github.com/resume/resume.github.com) - Tool that generates professional resumes directly from GitHub profile information and activity.  · [#resume](Index-by-Tag#resume) [#github](Index-by-Tag#github) [#career](Index-by-Tag#career) [#automation](Index-by-Tag#automation)
+* **C** [How to Contact VCs in Silicon Valley](https://news.ycombinator.com/item?id=31350852) - Discussion on effective strategies for reaching out to venture capitalists in major ecosystems.  · [#venture-capital](Index-by-Tag#venture-capital) [#business](Index-by-Tag#business) [#networking](Index-by-Tag#networking) [#fundraising](Index-by-Tag#fundraising)
+* **C** [Jasonette - App Development Framework](https://jasonette.com/) - JSON-based declarative framework for building mobile apps with minimal programming knowledge.  · [#mobile-dev](Index-by-Tag#mobile-dev) [#framework](Index-by-Tag#framework) [#json](Index-by-Tag#json)
+* **C** [Himalayas - Remote Companies Directory](https://himalayas.app/companies) - Directory of remote-first companies with profiles, culture, tech stack, and open positions.  · [#remote-work](Index-by-Tag#remote-work) [#jobs](Index-by-Tag#jobs) [#career](Index-by-Tag#career)
+* **C** [Trello Swimlanes Power-Up](https://www.bluecatreports.com/swimlanes/) - Free Trello extension adding horizontal swimlanes for organizing boards by member or label.  · [#trello](Index-by-Tag#trello) [#project-management](Index-by-Tag#project-management) [#productivity](Index-by-Tag#productivity)
+* **C** [Fruitstrap - iOS Command-Line Debugging Tool](https://github.com/unprompted/fruitstrap) - Utility for installing and debugging iPhone applications without requiring Xcode.  · [#ios](Index-by-Tag#ios) [#debugging](Index-by-Tag#debugging) [#devtools](Index-by-Tag#devtools) [#mobile](Index-by-Tag#mobile)
+* **C** [Live Visualization Studio](https://viz.intelligence.rocks/) - Interactive tool for building and styling data visualizations in real-time.  · [#dataviz](Index-by-Tag#dataviz) [#tools](Index-by-Tag#tools) [#visualization](Index-by-Tag#visualization)
+* **D** [Adaptive Cards JavaScript SDK](https://docs.microsoft.com/en-us/adaptive-cards/sdk/rendering-cards/javascript/getting-started) - Microsoft documentation for rendering Adaptive Cards UI components in JavaScript applications.  · [#adaptive-cards](Index-by-Tag#adaptive-cards) [#ui-framework](Index-by-Tag#ui-framework) [#javascript](Index-by-Tag#javascript)
+* **D** [A CEO's Guide to Emacs](https://www.fugue.co/blog/2015-11-11-guide-to-emacs.html) - (unverified - page not reachable)  · [#emacs](Index-by-Tag#emacs) [#editor](Index-by-Tag#editor) [#productivity](Index-by-Tag#productivity) · [archived](https://web.archive.org/web/20240817101446/https://www.fugue.co/blog/2015-11-11-guide-to-emacs.html)
+* **D** [Topline Resumes](https://www.toplineresumes.com/) - (unverified - page not reachable)  · [#career](Index-by-Tag#career) [#resumes](Index-by-Tag#resumes) [#job-search](Index-by-Tag#job-search)
 
-* [Z Type typing game](https://zty.pe/)
-* [Irish coast sounds](https://mynoise.net/NoiseMachines/windSeaRainNoiseGenerator.php)
-* [lo-fi cafe](https://lofi.co/)
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Learning Synths - Ableton Interactive Tutorial](https://learningsynths.ableton.com/en/making-changes/play-with-amplitude-and-pitch) - Interactive guide teaching synthesizer fundamentals through hands-on exploration of oscillators.  · [#synths](Index-by-Tag#synths) [#music-education](Index-by-Tag#music-education) [#tutorial](Index-by-Tag#tutorial) [#dsp](Index-by-Tag#dsp) · [M](For-Maciek)
+* **A** [NoiseCraft - Visual Music Synthesis Platform](https://noisecraft.app/557) - Open-source visual programming platform for sound synthesis inspired by Max/MSP and PureData.  · [#synthesis](Index-by-Tag#synthesis) [#music-production](Index-by-Tag#music-production) [#visual-programming](Index-by-Tag#visual-programming) · [M](For-Maciek)
+* **B** [The Story of ARP Instruments](https://www.youtube.com/watch?v=l31RXiVSI9s) - Documentary history of ARP synthesizer company and its iconic instruments from the 1960s–70s.  · [#synths](Index-by-Tag#synths) [#history](Index-by-Tag#history) [#hardware](Index-by-Tag#hardware) [#arp](Index-by-Tag#arp) · [M](For-Maciek)
+* **B** [Lyrebird - Voice Changer for Linux](https://github.com/lyrebird-voice-changer/lyrebird) - Python/GTK open-source tool for real-time voice modification and audio effects processing.  · [#voice-processing](Index-by-Tag#voice-processing) [#audio](Index-by-Tag#audio) [#linux](Index-by-Tag#linux) [#python](Index-by-Tag#python) · [M](For-Maciek)
+* **B** [Electric Guitar as MIDI Controller](https://www.yankodesign.com/2022/05/09/this-electric-guitar-is-a-midi-controller-that-turns-you-into-a-music-wizard/) - Concept guitar functioning as a full MIDI controller for electronic music production.  · [#midi](Index-by-Tag#midi) [#guitar](Index-by-Tag#guitar) [#music-tech](Index-by-Tag#music-tech) [#controllers](Index-by-Tag#controllers) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [Bartosz Ciechanowski Archives - Technical Explanations](https://ciechanow.ski/archives/) - Collection of beautifully illustrated, interactive technical articles explaining mechanical concepts.  · [#education](Index-by-Tag#education) [#interactive](Index-by-Tag#interactive) [#technology](Index-by-Tag#technology) [#visualization](Index-by-Tag#visualization) · [M](For-Maciek)
+* **B** [Best Raspberry Pi Projects](https://www.tomshardware.com/features/best-raspberry-pi-projects) - Curated hardware projects using Raspberry Pi for prototyping, education, and maker experimentation.  · [#raspberry-pi](Index-by-Tag#raspberry-pi) [#maker](Index-by-Tag#maker) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [Build A Plotter Using Scrap DVD Drives](https://hackaday.com/2019/04/29/build-a-plotter-using-scrap-dvd-drives/) - DIY CNC plotter built from salvaged DVD drives and stepper motors for drawing and engraving.  · [#diy-cnc](Index-by-Tag#diy-cnc) [#maker-projects](Index-by-Tag#maker-projects) [#stepper-motors](Index-by-Tag#stepper-motors) [#electronics](Index-by-Tag#electronics) · [M](For-Maciek)
+* **B** [WatchThis - Kindle Software Jailbreak Tutorial](https://www.mobileread.com/forums/showthread.php?t=346037) - Tutorial for jailbreaking Kindle devices up to firmware 5.14.2 for custom development.  · [#kindle](Index-by-Tag#kindle) [#jailbreak](Index-by-Tag#jailbreak) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **C** [Scrapism - Web Scraping as Artistic Practice](https://scrapism.lav.io/) - Educational guide treating web scraping as a form of artistic and cultural commentary.  · [#web-scraping](Index-by-Tag#web-scraping) [#art](Index-by-Tag#art) [#critical-practice](Index-by-Tag#critical-practice) [#data](Index-by-Tag#data) · [M](For-Maciek)
+* **D** [Stepper POC4](https://www.youtube.com/watch?v=-X5VyPOTz5s) - (unverified - page not reachable)  · [#electronics](Index-by-Tag#electronics) [#maker-projects](Index-by-Tag#maker-projects) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Firefly III - Personal Finance Manager](https://www.firefly-iii.org/) - Open-source double-entry bookkeeping system for personal finance tracking and transaction management.  · [#finance](Index-by-Tag#finance) [#open-source](Index-by-Tag#open-source) [#budgeting](Index-by-Tag#budgeting) [#accounting](Index-by-Tag#accounting)
+* **C** [Mending Your Cherished Clothes - Kaketsugi Technique](https://www3.nhk.or.jp/nhkworld/en/ondemand/video/5003184/) - Japanese invisible mending technique documentary from family-run workshop, kaketsugi fabric repair mastery.  · [#craft](Index-by-Tag#craft) [#japan](Index-by-Tag#japan) [#repair](Index-by-Tag#repair)
+* **C** [Life Monitor - Tracking Blind Spots](https://kevinkle.in/posts/2022-05-21-life_monitor/) - Personal system for identifying and monitoring overlooked aspects of life through behavioral tracking.  · [#self-monitoring](Index-by-Tag#self-monitoring) [#productivity](Index-by-Tag#productivity) [#personal-development](Index-by-Tag#personal-development)
+* **C** [How One Woman Grows Food in Hard Clay](https://www.unprepared.life/p/how-one-woman-grows-food-in-hard?s=r) - Practical guide to amending poor soil conditions and developing self-sufficient food production.  · [#gardening](Index-by-Tag#gardening) [#soil](Index-by-Tag#soil) [#homesteading](Index-by-Tag#homesteading) [#agriculture](Index-by-Tag#agriculture)
+* **C** [The Olfactory Pyramid: Understanding Perfume Architecture](https://www.sylvaine-delacourte.com/en-int/guide/the-olfactive-pyramid) - Guide to perfume structure and construction through olfactory pyramid (top/heart/base notes).  · [#perfume](Index-by-Tag#perfume) [#craft](Index-by-Tag#craft) [#design](Index-by-Tag#design)
+* **C** [Pop Culture Has Become an Oligopoly](https://experimentalhistory.substack.com/p/pop-culture-has-become-an-oligopoly?s=r) - Analysis of how corporate cartel dominates modern pop culture and creative industries today.  · [#media](Index-by-Tag#media) [#culture](Index-by-Tag#culture) [#business](Index-by-Tag#business)
+* **C** [Stoicism Essays - Mikel Evins](https://mikelevins.github.io/tags/stoicism/page/2/) - Collection of philosophical essays on stoicism and related personal development topics.  · [#stoicism](Index-by-Tag#stoicism) [#philosophy](Index-by-Tag#philosophy) [#personal-development](Index-by-Tag#personal-development)
+* **C** [Mono no Aware - Japanese Aesthetic Concept](https://en.wikipedia.org/wiki/Mono_no_aware) - Wikipedia article on Japanese philosophy of beauty in transience and impermanence.  · [#philosophy](Index-by-Tag#philosophy) [#japanese-culture](Index-by-Tag#japanese-culture) [#aesthetics](Index-by-Tag#aesthetics)
+* **C** [Link: Troof On Nootropics](https://astralcodexten.substack.com/p/link-troof-on-nootropics?s=r) - Curated link examining nootropic research, efficacy claims, and evidence quality.  · [#nootropics](Index-by-Tag#nootropics) [#health](Index-by-Tag#health) [#cognition](Index-by-Tag#cognition) [#research](Index-by-Tag#research)
+* **C** [NAVPERS Collection - Navy Training Materials Archive](https://archive.org/details/navpers) - Digital archive of US Navy training courses and educational materials.  · [#navy](Index-by-Tag#navy) [#training](Index-by-Tag#training) [#archive](Index-by-Tag#archive) [#education](Index-by-Tag#education) · [M](For-Maciek)
+* **D** [World's Greatest Con (Podcast Archive)](https://worldsgreatestcon.fireside.fm/) - (unverified - page not reachable)  · [#podcast](Index-by-Tag#podcast) [#archive](Index-by-Tag#archive) · [archived](https://web.archive.org/web/20260222041912/https://worldsgreatestcon.fireside.fm/)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2022**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

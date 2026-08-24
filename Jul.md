@@ -1,136 +1,90 @@
-worth checking:
+# Jul 2022
 
-* [My newsletter is making $2k per month with 7k subscribers – AMA | Hacker News](https://news.ycombinator.com/item?id=32265223)
-* [Applying the hacker / engineering mindset to Spirituality | Hacker News](https://news.ycombinator.com/item?id=32273711)
-* [Seven megatrends that will shape the next 20 years](https://www.csiro.au/en/news/news-releases/2022/seven-megatrends-that-will-shape-the-next-20-years)
-* [How to create an online course: The insanely complete guide](https://schoolmaker.com/course-creation-guide)
-* [?](notes.ghed.in)
+59 links - Work 21 · Music 9 · Fun 14 · Life 15
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **B** [My Newsletter Makes $2k Per Month With 7k Subscribers](https://news.ycombinator.com/item?id=32265223) - Creator explains revenue model, subscriber count, and monetization strategy for profitable newsletter.  · [#content-monetization](Index-by-Tag#content-monetization) [#indie-business](Index-by-Tag#indie-business) [#revenue](Index-by-Tag#revenue)
+* **B** [How to Create an Online Course: Complete Guide](https://schoolmaker.com/course-creation-guide) - Step-by-step framework for course planning, content creation, marketing, and monetization strategy.  · [#course-creation](Index-by-Tag#course-creation) [#education](Index-by-Tag#education) [#business](Index-by-Tag#business)
+* **B** [Plunk: Open-Source Transactional Email Platform](https://www.useplunk.com/) - Self-hostable email service for transactional messages and marketing automation workflows.  · [#email-service](Index-by-Tag#email-service) [#dev-tools](Index-by-Tag#dev-tools) [#open-source](Index-by-Tag#open-source)
+* **B** [Becoming a Full-Time Creator as a Software Engineer](https://blog.pragmaticengineer.com/how-to-become-a-full-time-creator/) - Career guide for transitioning from engineering to full-time independent creative work.  · [#creator-economy](Index-by-Tag#creator-economy) [#career-transition](Index-by-Tag#career-transition)
+* **B** [3 Tribes of Programming](https://josephg.com/blog/3-tribes/) - Essay on distinct cultures, values, and approaches within programming communities.  · [#programming-culture](Index-by-Tag#programming-culture) [#developer-philosophy](Index-by-Tag#developer-philosophy) · [M](For-Maciek)
+* **B** [Project Naptha](https://projectnaptha.com/) - Browser tool enabling text extraction, copying, and translation from any image.  · [#computer-vision](Index-by-Tag#computer-vision) [#ocr](Index-by-Tag#ocr) [#browser-extension](Index-by-Tag#browser-extension)
+* **B** [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) - GitHub collection teaching programming by recreating real tools from scratch.  · [#programming-learning](Index-by-Tag#programming-learning) [#project-based-learning](Index-by-Tag#project-based-learning) · [M](For-Maciek)
+* **B** [Nadia Asparouhova](https://nadia.xyz) - Personal essays on founders, business strategy, and organizational thinking.  · [#writing](Index-by-Tag#writing) [#founders](Index-by-Tag#founders) [#business](Index-by-Tag#business)
+* **B** [Trane: Deliberate Practice Engine](https://github.com/trane-project/trane) - GitHub tool automating deliberate practice for mastering complex skills.  · [#learning](Index-by-Tag#learning) [#deliberate-practice](Index-by-Tag#deliberate-practice) [#skill-building](Index-by-Tag#skill-building) · [M](For-Maciek)
+* **B** [TinyLisp: Lisp in 99 Lines of C](https://github.com/Robert-van-Engelen/tinylisp) - Minimal Lisp implementation with garbage collection, tutorial included.  · [#programming-languages](Index-by-Tag#programming-languages) [#lisp](Index-by-Tag#lisp) [#minimalism](Index-by-Tag#minimalism) · [M](For-Maciek)
+* **B** [OneNoteExporter: Migrate to Obsidian/Logseq](https://github.com/alopezrivera/owo) - Tool converting OneNote collections to plain text note-taking systems.  · [#note-taking](Index-by-Tag#note-taking) [#automation](Index-by-Tag#automation) [#obsidian](Index-by-Tag#obsidian)
+* **B** [Functional Programming is Finally Going Mainstream](https://github.com/readme/featured/functional-programming) - GitHub article on functional programming adoption in large codebases.  · [#functional-programming](Index-by-Tag#functional-programming) [#programming-paradigms](Index-by-Tag#programming-paradigms) · [M](For-Maciek)
+* **B** [Our Search for the Best OCR Tool](https://source.opennews.org/articles/so-many-ocr-options/) - Side-by-side comparison of seven OCR tools on various document types.  · [#ocr](Index-by-Tag#ocr) [#tools](Index-by-Tag#tools) [#text-recognition](Index-by-Tag#text-recognition)
+* **B** [How Much Money Do Indie Hackers Products Make?](https://scrapingfish.com/blog/indie-hackers-revenue) - Statistical analysis of verified Indie Hackers product revenue data.  · [#indie-hacking](Index-by-Tag#indie-hacking) [#startup-revenue](Index-by-Tag#startup-revenue) [#data-analysis](Index-by-Tag#data-analysis)
+* **C** [Making Podcasts From Project Gutenberg E-Books](https://www.charlieharrington.com/flow-and-creative-computing/) - Automation for converting public domain books into podcast feeds via text-to-speech generation.  · [#podcast-automation](Index-by-Tag#podcast-automation) [#content-creation](Index-by-Tag#content-creation) [#automation](Index-by-Tag#automation)
+* **C** [Weekly Geekly](https://weekly-geekly.imtqy.com) - Russian tech news digest featuring infrastructure, hosting, and development community reviews.  · [#tech-news](Index-by-Tag#tech-news) [#community](Index-by-Tag#community)
+* **C** [Ask HN: Frontend Development Toolset](https://news.ycombinator.com/item?id=32011439) - Hacker News discussion of tools and frameworks for simple frontend development.  · [#web-development](Index-by-Tag#web-development) [#frontend](Index-by-Tag#frontend) [#tools](Index-by-Tag#tools)
+* **D** [From Idea to Paying Customers](https://www.linen.dev/s/linen-community/t/545988/from-idea-to-paying-customers) - (unverified - page not reachable)  · [#startup](Index-by-Tag#startup) [#indie-hacking](Index-by-Tag#indie-hacking)
+* **D** [How Normal Am I?](https://www.hownormalami.eu/) - (unverified - page not reachable)  · [#ai](Index-by-Tag#ai) [#experimental-tool](Index-by-Tag#experimental-tool)
+* **D** [Seven Megatrends That Will Shape the Next 20 Years](https://www.csiro.au/en/news/news-releases/2022/seven-megatrends-that-will-shape-the-next-20-years) - (unverified - page not reachable)  · [#strategy](Index-by-Tag#strategy) [#trends](Index-by-Tag#trends) [#forecasting](Index-by-Tag#forecasting) · [archived](https://web.archive.org/web/20230325005600/https://www.csiro.au/en/news/News-releases/2022/Seven-megatrends-that-will-shape-the-next-20-years)
+* **D** [Want to Start Hacking? Here's How to Quickly Dive In](https://about.gitlab.com/blog/2022/07/27/cracking-our-bug-bounty-top-10/) - (unverified - page not reachable)  · [#security](Index-by-Tag#security) [#bug-bounty](Index-by-Tag#bug-bounty) · [archived](https://web.archive.org/web/20250322213022/https://about.gitlab.com/blog/2022/07/27/cracking-our-bug-bounty-top-10/)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **A** [Warp: Python Music-Theory-Aware MIDI Sequencer](https://news.ycombinator.com/item?id=24090959) - Python MIDI sequencer with music theory awareness for composing and performing with constraints.  · [#midi-sequencer](Index-by-Tag#midi-sequencer) [#music-production](Index-by-Tag#music-production) [#daw](Index-by-Tag#daw) · [M](For-Maciek)
+* **A** [Astrofox](https://astrofox.io/) - Free open-source audio-reactive motion graphics tool for music visualization.  · [#audio-visual](Index-by-Tag#audio-visual) [#motion-graphics](Index-by-Tag#motion-graphics) [#music-video](Index-by-Tag#music-video) · [M](For-Maciek)
+* **A** [Astrofox (GitHub Repository)](https://github.com/astrofox-io/astrofox) - Open-source audio-reactive motion graphics engine with video export.  · [#audio-visual](Index-by-Tag#audio-visual) [#open-source](Index-by-Tag#open-source) [#motion-graphics](Index-by-Tag#motion-graphics) · [M](For-Maciek)
+* **A** [JJazzLab: MIDI Backing Track Framework](https://github.com/jjazzboss/JJazzLab-X) - Open-source MIDI framework generating automatic jazz backing tracks.  · [#midi](Index-by-Tag#midi) [#jazz](Index-by-Tag#jazz) [#backing-tracks](Index-by-Tag#backing-tracks) · [M](For-Maciek)
+* **B** [NDLR Alternative in Software](https://www.elektronauts.com/t/ndlr-alternative-in-software/140702/21) - Elektronauts forum discussion of software sequencer alternatives for Ableton users.  · [#sequencer](Index-by-Tag#sequencer) [#ndlr](Index-by-Tag#ndlr) [#ableton](Index-by-Tag#ableton) · [M](For-Maciek)
+* **B** [Any Apps Like NDLR?](https://forum.audiob.us/discussion/36556/any-apps-like-ndlr) - Loopy Pro forum discussion of NDLR hardware sequencer and software alternatives.  · [#sequencer](Index-by-Tag#sequencer) [#ndlr](Index-by-Tag#ndlr) [#midi](Index-by-Tag#midi) · [M](For-Maciek)
+* **B** [Help Me Find My Perfect Sequencer!](https://modwiggler.com/forum/viewtopic.php?t=257030) - MOD WIGGLER forum discussion of choosing sequencers for modular synthesis.  · [#sequencer](Index-by-Tag#sequencer) [#synthesis](Index-by-Tag#synthesis) [#modular](Index-by-Tag#modular) · [M](For-Maciek) · [archived](https://web.archive.org/web/20240618023031/https://www.modwiggler.com/forum/viewtopic.php?t=257030)
+* **B** [12 Books That Changed How I Hear Music](https://tedgioia.substack.com/p/12-books-that-changed-how-i-heard) - Essays by music theorist on non-music books that shaped listening habits.  · [#music-theory](Index-by-Tag#music-theory) [#music-learning](Index-by-Tag#music-learning) [#reading](Index-by-Tag#reading) · [M](For-Maciek)
+* **B** [Software Alternatives to the NDLR](https://gearspace.com/board/electronic-music-instruments-and-electronic-music-production/1307983-software-alternatives-ndlr.html) - Gearspace forum comparing NDLR sequencer with Max for Live options.  · [#sequencer](Index-by-Tag#sequencer) [#ndlr](Index-by-Tag#ndlr) [#music-production](Index-by-Tag#music-production) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Automated Hotend Swapping For Less Wasteful Multicolor Printing](https://hackaday.com/2022/07/24/automated-hotend-swapping-for-less-wasteful-multicolor-printing/) - Hardware modification for 3D printers enabling efficient multicolor printing with minimal waste.  · [#3d-printing](Index-by-Tag#3d-printing) [#maker-tech](Index-by-Tag#maker-tech) [#diy-hardware](Index-by-Tag#diy-hardware) · [M](For-Maciek)
+* **B** [STM32 Emulator for 3D Printers](https://github.com/nviennot/stm32-emulator) - Software emulator for STM32 microcontroller firmware testing offline without physical hardware.  · [#3d-printing](Index-by-Tag#3d-printing) [#embedded-systems](Index-by-Tag#embedded-systems) [#reverse-engineering](Index-by-Tag#reverse-engineering) · [M](For-Maciek)
+* **B** [Making PCBs With 3D-Printed Stencil and UV Paint](https://hackaday.io/project/186467-making-pcbs-with-3d-printed-stencil-and-uv-paint) - DIY PCB fabrication method using 3D-printed masks and UV-curable paint instead of chemicals.  · [#pcb-fabrication](Index-by-Tag#pcb-fabrication) [#electronics](Index-by-Tag#electronics) [#maker-tech](Index-by-Tag#maker-tech) · [M](For-Maciek)
+* **B** [Water Integrator: Early Soviet Analog Computer](https://en.wikipedia.org/wiki/Water_integrator) - Wikipedia article on 1936 Soviet analog computer using water flow for calculations.  · [#analog-computers](Index-by-Tag#analog-computers) [#computing-history](Index-by-Tag#computing-history) [#retro-tech](Index-by-Tag#retro-tech) · [M](For-Maciek)
+* **B** [V1 Engineering: CNC Machines and Maker Parts](https://shop.v1engineering.com/) - Shop for low-cost customizable 3D-printed CNC machines and precision parts.  · [#cnc](Index-by-Tag#cnc) [#maker-tools](Index-by-Tag#maker-tools) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **B** [Scorched Earth: The Mother of All Games](http://www.whicken.com/scorch/) - Classic DOS-era turn-based strategy game with artillery combat mechanics.  · [#retro-games](Index-by-Tag#retro-games) [#dos-games](Index-by-Tag#dos-games) · [M](For-Maciek)
+* **B** [What Can You Realistically Manufacture in Your Garage?](https://news.ycombinator.com/item?id=32141962) - Hacker News discussion of practical DIY manufacturing and maker projects.  · [#diy](Index-by-Tag#diy) [#maker-projects](Index-by-Tag#maker-projects) [#manufacturing](Index-by-Tag#manufacturing) · [M](For-Maciek)
+* **B** [Hexaflexagon Series](https://www.youtube.com/watch?v=VIVIegSt81k&list=PLaNzoFtkQ7rbt5ac9qdi76iNKuqZWQkB3) - Mathematical video tutorial series on paper-folding toys and geometry.  · [#mathematics](Index-by-Tag#mathematics) [#maker-projects](Index-by-Tag#maker-projects) [#toys](Index-by-Tag#toys) · [M](For-Maciek)
+* **B** [MacintoshPi: Classic Mac OS on Raspberry Pi](https://github.com/jaromaz/MacintoshPi) - Emulate Mac OS 7, 8, 9 with full sound and networking on Raspberry Pi.  · [#retro-mac](Index-by-Tag#retro-mac) [#emulation](Index-by-Tag#emulation) [#raspberry-pi](Index-by-Tag#raspberry-pi) · [M](For-Maciek)
+* **B** [Overwhelmed By Odd Inputs: Contest Winners](https://hackaday.com/2022/07/13/overwhelmed-by-odd-inputs-the-contest-winners-and-more/) - Hackaday showcase of electronics and hardware contest entries.  · [#hardware](Index-by-Tag#hardware) [#electronics](Index-by-Tag#electronics) [#maker-projects](Index-by-Tag#maker-projects) · [M](For-Maciek)
+* **C** [How to Grow Concrete and Other Bio Hacks](https://www.architectmagazine.com/design/exhibits-books-etc/how-to-grow-concrete-and-other-bio-hacks_o) - Article exploring innovative mineral-based and biological building materials beyond traditional concrete.  · [#materials-science](Index-by-Tag#materials-science) [#diy-building](Index-by-Tag#diy-building) [#biohacking](Index-by-Tag#biohacking) · [M](For-Maciek)
+* **C** [Pointer Pointer](https://pointerpointer.com/) - Interactive web toy showing an animated finger pointing at your cursor.  · [#interactive-art](Index-by-Tag#interactive-art) [#web-toy](Index-by-Tag#web-toy)
+* **D** [Essential Hardware Tools](https://www.youtube.com/watch?v=xI3mB0x24x0) - (unverified - page not reachable)  · [#tools](Index-by-Tag#tools) [#hardware](Index-by-Tag#hardware) [#workshop](Index-by-Tag#workshop) · [M](For-Maciek)
+* **D** [Orbital mechanics and control systems](https://www.youtube.com/watch?v=avO75HITKTE) - (unverified - page not reachable)  · [#orbital-mechanics](Index-by-Tag#orbital-mechanics) [#control-systems](Index-by-Tag#control-systems) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Blue Zones: Lessons From the World's Longest Lived](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6125071/) - Academic research on five geographic regions where people consistently live over 100.  · [#longevity](Index-by-Tag#longevity) [#health](Index-by-Tag#health) [#lifestyle](Index-by-Tag#lifestyle)
+* **B** [High-Intensity Exercise: Some New News](https://statmodeling.stat.columbia.edu/2022/06/23/high-intensity-exercise-some-new-news/) - Statistical analysis of recent research on high-intensity interval training benefits.  · [#exercise](Index-by-Tag#exercise) [#training](Index-by-Tag#training) [#health](Index-by-Tag#health)
+* **B** [Buddhism Found a New Institutional Home: The Corporation](https://www.guernicamag.com/carolyn-chen-buddhism-has-found-a-new-institutional-home-in-the-west-the-corporation/) - Essay on Silicon Valley appropriation and commodification of Buddhist meditation.  · [#buddhism](Index-by-Tag#buddhism) [#meditation](Index-by-Tag#meditation) [#culture](Index-by-Tag#culture)
+* **B** [Steelmanning: Find Truth by Helping Your Opponent](https://themindcollection.com/steelmanning-how-to-discover-the-truth-by-helping-your-opponent/) - Argumentation technique of strengthening opponent's case to discover truth.  · [#argumentation](Index-by-Tag#argumentation) [#critical-thinking](Index-by-Tag#critical-thinking) [#rhetoric](Index-by-Tag#rhetoric)
+* **B** [The Feynman Technique 2.0: Level Up Your Learning](https://themindcollection.com/the-feynman-technique/) - Enhanced framework for learning through teaching with teaching principles.  · [#learning](Index-by-Tag#learning) [#teaching](Index-by-Tag#teaching) [#feynman-technique](Index-by-Tag#feynman-technique)
+* **B** [UCLA Health: Creative Brain Connectivity Research](https://www.uclahealth.org/news/CreativeBrain2022) - Study showing creative people bypass hub structures in brain connectivity.  · [#creativity](Index-by-Tag#creativity) [#neuroscience](Index-by-Tag#neuroscience) [#brain-research](Index-by-Tag#brain-research)
+* **B** [Against The Stream: Dharma Talk & Meditation Podcast](https://www.againstthestream.com/dharma-talk-and-meditation-podcast) - Buddhist dharma talks and meditation guidance from Noah Levine's lineage.  · [#meditation](Index-by-Tag#meditation) [#buddhism](Index-by-Tag#buddhism) [#podcast](Index-by-Tag#podcast)
+* **B** [Does the Past Still Exist?](http://backreaction.blogspot.com/2022/07/does-past-still-exist.html) - Philosophy and physics essay on metaphysics of time and existence.  · [#philosophy](Index-by-Tag#philosophy) [#physics](Index-by-Tag#physics) [#metaphysics](Index-by-Tag#metaphysics)
+* **B** [Standard Ebooks: Free Ebook Library](https://standardebooks.org/ebooks) - High-quality public domain ebooks curated for serious readers.  · [#ebooks](Index-by-Tag#ebooks) [#free-books](Index-by-Tag#free-books) [#reading](Index-by-Tag#reading) · [M](For-Maciek)
+* **C** [Applying the Hacker/Engineering Mindset to Spirituality](https://news.ycombinator.com/item?id=32273711) - Philosophical discussion on applying engineering problem-solving and hacker culture to spiritual growth.  · [#spirituality](Index-by-Tag#spirituality) [#philosophy](Index-by-Tag#philosophy) [#personal-dev](Index-by-Tag#personal-dev)
+* **C** [A Visit To Emmaüs](https://lamelonne.substack.com/p/a-visit-to-emmaus) - Personal essay describing travel experience visiting the Community of Emmaüs in France.  · [#travel](Index-by-Tag#travel) [#culture](Index-by-Tag#culture) [#personal](Index-by-Tag#personal)
+* **C** [Book Summary: How to Know Everything](https://markgreville.ie/2022/06/22/book-summary-how-to-know-everything-by-elke-wiss/) - Summary of Elke Wiss's book on knowledge acquisition and learning systems.  · [#book-summary](Index-by-Tag#book-summary) [#learning](Index-by-Tag#learning)
+* **C** [Why Walking on Legos Hurts More Than Fire or Ice](https://www.smithsonianmag.com/science-nature/why-walking-legos-hurts-more-walking-fire-or-ice-180970784/) - Smithsonian science article on pain perception and stepping on toy blocks.  · [#science](Index-by-Tag#science) [#pain-perception](Index-by-Tag#pain-perception) [#toys](Index-by-Tag#toys)
+* **C** [Delayed Messages on iOS](http://caleb.software/posts/ios-delayed-messages.html) - Technical walkthrough of scheduling iMessage sends on iPhone.  · [#ios](Index-by-Tag#ios) [#productivity](Index-by-Tag#productivity) [#messaging](Index-by-Tag#messaging)
+* **D** [A Simple Way to Break a Bad Habit](https://www.youtube.com/watch?v=-moW9jvvMr4&list=PL79A8suCuHLCNk_WNP9EuKROeWg5QwPOP) - (unverified - page not reachable)  · [#habits](Index-by-Tag#habits) [#neuroscience](Index-by-Tag#neuroscience) [#behavioral-change](Index-by-Tag#behavioral-change)
 
 
-* [Warp, a Python based music-theory aware MIDI sequencer](https://news.ycombinator.com/item?id=24090959) [[music]]
-* [How to Grow Concrete, and Other Bio Hacks](https://www.architectmagazine.com/design/exhibits-books-etc/how-to-grow-concrete-and-other-bio-hacks_o)
-* [Making podcasts from Project Gutenberg e-books](https://www.charlieharrington.com/flow-and-creative-computing/)
-* [Want to start hacking? Here's how to quickly dive in](https://about.gitlab.com/blog/2022/07/27/cracking-our-bug-bounty-top-10/) [[hacking]] [[security]]
-* https://forum.audiob.us/discussion/36556/any-apps-like-ndlr
-* https://forum.audiob.us/discussion/35160/is-there-an-ios-sequencer-app-that-comes-close-to-what-ndlr-does
-* https://gearspace.com/board/electronic-music-instruments-and-electronic-music-production/1307983-software-alternatives-ndlr.html
-* https://www.elektronauts.com/t/ndlr-alternative-in-software/140702/21
-* https://modwiggler.com/forum/viewtopic.php?t=257030
-* [Making PCBs with 3D printed stencil and UV paint](https://hackaday.io/project/186467-making-pcbs-with-3d-printed-stencil-and-uv-paint)
-* [AUTOMATED HOTEND SWAPPING FOR LESS WASTEFUL MULTICOLOR PRINTING](https://hackaday.com/2022/07/24/automated-hotend-swapping-for-less-wasteful-multicolor-printing/) [[3d printing]] [[3d]]
-* [STM32 Emulator for 3d printers](https://github.com/nviennot/stm32-emulator)
-* [The Easiest
-Behavioural Email Tool](https://www.useplunk.com/)
-* [La Melonne a-visit-to-emmaus](https://lamelonne.substack.com/p/a-visit-to-emmaus)
-* https://nadia.xyz
-* [Becoming a Full-Time Creator as a Software Engineer: Controversial Advice](https://blog.pragmaticengineer.com/how-to-become-a-full-time-creator/)
-* https://weekly-geekly.imtqy.com
-* [orbital how they control stuff](https://www.youtube.com/watch?v=avO75HITKTE)
-* [does past still exist?](http://backreaction.blogspot.com/2022/07/does-past-still-exist.html)
-* [Browse FREE Ebooks](https://standardebooks.org/ebooks)
-* [Hexaflexagon Series](https://www.youtube.com/watch?v=VIVIegSt81k&list=PLaNzoFtkQ7rbt5ac9qdi76iNKuqZWQkB3)
-* [Top 10 web hacking techniques of 2021](https://portswigger.net/research/top-10-web-hacking-techniques-of-2021)
-* [How Much Money Do Indie Hackers Products Make?](https://scrapingfish.com/blog/indie-hackers-revenue)
-* [Master programming by recreating your favorite technologies from scratch.](https://github.com/codecrafters-io/build-your-own-x)
-* [A complete Midi-based framework for automatic backing tracks generation.](https://github.com/jjazzboss/JJazzLab-X)
-* [Longevity study Blue Zones](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6125071/)
-* [Ask HN: What can you realistically manufacture in your garage? | Hacker News](https://news.ycombinator.com/item?id=32141962)
-* [Mostly printed CNC](https://shop.v1engineering.com/)
-* [Scorched Earth](http://www.whicken.com/scorch/)
-* [Lisp in 99 lines of C and how to write one yourself](https://github.com/Robert-van-Engelen/tinylisp)
+<!-- curator-nav -->
 
-* [#blog - *From idea to paying customer*](https://www.linen.dev/s/linen-community/t/545988/from-idea-to-paying-customers)
-* [OVERWHELMED BY ODD INPUTS: THE CONTEST WINNERS AND MORE](https://hackaday.com/2022/07/13/overwhelmed-by-odd-inputs-the-contest-winners-and-more/)
-* [Pointer Pointer](https://pointerpointer.com/)
-* [Functional programming is finally going mainstream](https://github.com/readme/featured/functional-programming)
-* [meditation for corporations](https://www.guernicamag.com/carolyn-chen-buddhism-has-found-a-new-institutional-home-in-the-west-the-corporation/)
-* [comparison of OCR Tools](https://source.opennews.org/articles/so-many-ocr-options/)
-* [
-A simple way to break a bad habit | Judson Brewer](https://www.youtube.com/watch?v=-moW9jvvMr4&list=PL79A8suCuHLCNk_WNP9EuKROeWg5QwPOP)
-* [Dharma Talk and Meditation Podcast](https://www.againstthestream.com/dharma-talk-and-meditation-podcast)
-* [12 Books That Changed How I Hear Music - The Honest Broker](https://tedgioia.substack.com/p/12-books-that-changed-how-i-heard)
-* [Water integrator computer](https://en.wikipedia.org/wiki/Water_integrator)
-* [Esential hardware tools](https://www.youtube.com/watch?v=xI3mB0x24x0)
-* [Project Naptha automatically applies state-of-the-art computer vision algorithms on every image you see while browsing the web. The result is a seamless and intuitive experience, where you can highlight as well as copy and paste and even edit and translate the text formerly trapped within an image.](https://projectnaptha.com/)
-* [Turn audio into amazing videos](https://astrofox.io/)
-* [Ask HN: What's is your go to toolset for simple front end development? | Hacker News](https://news.ycombinator.com/item?id=32011439)
-* [Why Walking on Legos Hurts More Than Walking on Fire or Ice](https://www.smithsonianmag.com/science-nature/why-walking-legos-hurts-more-walking-fire-or-ice-180970784/)
-* [Astrofox is a motion graphics program that lets you turn audio into amazing videos.](https://github.com/astrofox-io/astrofox)
-* [macintoshpi](https://github.com/jaromaz/MacintoshPi)
-* [how to know everything](https://markgreville.ie/2022/06/22/book-summary-how-to-know-everything-by-elke-wiss/)
-* [high intensity training ](https://statmodeling.stat.columbia.edu/2022/06/23/high-intensity-exercise-some-new-news/)
-* [Layover or nonstop? UCLA Health research says unique pattern of connectivity lets highly creative people’s brains take road less traveled to their destination](https://www.uclahealth.org/news/CreativeBrain2022)
-* [3 tribes of programming](https://josephg.com/blog/3-tribes/)
-* [how normal AI](https://www.hownormalami.eu/)
-* [An automated system for learning complex skills](https://github.com/trane-project/trane)
-* [Export your OneNote note collection to plain text](https://github.com/alopezrivera/owo)
-* [delayed messages iphone - A New Calendar](http://caleb.software/posts/ios-delayed-messages.html)
-* [Ask HN: Which book would you pick to re-read for the rest of your life? | Hacker News](https://news.ycombinator.com/item?id=31968169)
-* [The Feynman Technique 2.0: How to Take Your Learning to the Next Level](https://themindcollection.com/the-feynman-technique/)
-* [Steelmanning: How to Discover the Truth by Helping Your Opponent](https://themindcollection.com/steelmanning-how-to-discover-the-truth-by-helping-your-opponent/)
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
 
+**2022**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
 
-1. TinyWOW:
-
-Get free versions of tools you usually pay for. Includes free versions of:
-
-• Adobe Acrobat Pro (PDF editor)
-• Photoshop (image editor)
-
-2. Jenni AI:
-
-An AI auto-writing tool that automatically writes your essays and emails for you.
-
-All you have to do is give it a title and a couple of sentences.
-
-3. Temp-mail
-
-Temp-mail gives you a temporary email and inbox to help you sign up for websites and avoid all the spam down the line.
-
-4. Quillbot:
-
-Quillbot is a paraphrasing website that rewrites everything as plagiarism free text.
-
-Super handy if you're in college.
-
-5. Loom
-
-A nifty little tool that lets you record your screen and yourself at the same time, so you can explain things just the way you want to.
-
-6. Otter AI:
-Have trouble taking notes in meetings?
-
-Otter records your meetings and automatically transcribes them to text.
-
-7. Pexels:
-
-An awesome website that lets you download high quality stock images for all your work and personal projects.
-
-8. Removebg:
-
-An insane tool that lets you easily remove the background from your image and add in any background you like.
-
-9. Convertio:
-
-This website lets you convert files to any format you want for free.
-
-10. Microcopy
-
-An awesome resource that helps you find persuasive headlines and slogans for your emails, websites, and much more.
-
-Thanks for reading! If you found this helpful, follow me for more tips on productivity and marketing.
-
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
-
-## Tools
-* [app to fight depression](https://wuju.app/#!/topics/intro)
-* [job is done](https://jobs-done.vercel.app/)
-* [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
-
-* [grid goal](https://www.gridgoal.com/) | [I built a web app inspired by the 4 Disciplines of Execution for goal completion (gridgoal.com)](https://news.ycombinator.com/item?id=29621492)
-* [ADHD accomodation guide](https://adhdatwork.add.org/adhd-accommodation-guide/)
-* [#5: Review: Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/)
-
-* [Z Type typing game](https://zty.pe/)
-* [Irish coast sounds](https://mynoise.net/NoiseMachines/windSeaRainNoiseGenerator.php)
-* [lo-fi cafe](https://lofi.co/)
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)

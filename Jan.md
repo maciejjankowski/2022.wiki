@@ -1,85 +1,78 @@
-worth checking:
+# Jan 2022
 
-* [Jetson Nano Convolution Reverb](https://hackaday.io/project/183681-jetson-nano-convolution-reverb)
-* [prism laser scanner](https://hackaday.io/project/21933-prism-laser-scanner)
-* [harvard-ceramics-program-recreates-art-museums-pieces](https://news.harvard.edu/gazette/story/2021/09/harvard-ceramics-program-recreates-art-museums-pieces/)
-* [How I Discovered Thousands of Open Databases on AWS](https://infosecwriteups.com/how-i-discovered-thousands-of-open-databases-on-aws-764729aa7f32)
-* [Music Reactive Led Matrix](https://aradaelli.com/blog/music-reactive-led-matrix/)
-* [portable-pizza-oven](https://hackaday.com/2022/01/24/portable-pizza-oven-has-temperature-level-over-900/)
-* [injection molders](https://hackaday.com/2022/01/24/tiny-homemade-injection-molder/)
-* [naimo84
-/
-awesome-nodered
-Public](https://github.com/naimo84/awesome-nodered) [[visual coding]]
-* [some old buried game ](http://sc2.sourceforge.net/)
-* [ code editor for mac nova
-®](https://nova.app/)
-* [how-to-optimize-your-workspace-analyze-how-you-work](https://hackaday.com/2022/01/24/how-to-optimize-your-workspace-analyze-how-you-work/)
-* [AI poop detector ](https://www.youtube.com/watch?v=uWZu3rnj-kQ&t=2s) [[AI]]
-* [POTENTIOMETER CLEANING SHOWDOWN](https://hackaday.com/2022/01/19/giving-vintage-synths-new-life-in-a-potentiometer-cleaning-showdown/) [[electronics diy]]
-* [USB dial SETUP MENU USES TEXT EDITOR HACK](https://hackaday.com/2022/01/20/setup-menu-uses-text-editor-hack/#more-516312)
-* [printing silicone](https://hackaday.com/2022/01/22/printing-in-silicone/#more-516668)
-* [IUMA (Internet Underground Music Archive) Collection](https://archive.org/details/iuma-archive)
- [[music]]
-* [uLisp](http://www.ulisp.com/show?3KN3) [[raspberry pi nano lisp]]
-* [ROCK5 Model B RK3588 single board computer is up for pre-order for $79 and up](https://www.cnx-software.com/2022/01/09/rock5-model-b-rk3588-single-board-computer/) [[buy]]
-* [Control WS2812B and many more types of digital RGB LEDs with an ESP8266 or ESP32 over WiFi! 
-/
-WLED
-Public](https://github.com/Aircoookie/WLED)
-* [(Saving...) Solving problems by mapping them to other problems that we know how to solve | Hacker News](https://news.ycombinator.com/item?id=29965282)
-* [ideasman42
-/
-nerd-dictation
-Public](https://github.com/ideasman42/nerd-dictation) [[speech]]
-* [Mental Models: The Best Way to Make Intelligent Decisions (~100 Models Explained)](https://fs.blog/mental-models/)
-* [bladecoder
-/
-bladecoder-adventure-engine
-Public](https://github.com/bladecoder/bladecoder-adventure-engine)
-* [mjrusso
-/
-scoot
-Public](https://github.com/mjrusso/scoot)
-* [Let's start with gravity](https://www.multiplanetary.website/rocketscience)
-* [A (mostly) Marketing and Ideology-Free Guide to Fitness & Nutrition in 2021](https://learnaifromscratch.github.io/getinshape.html)
-* [burnout self care](https://openpunk.com/journal/burnout/)
-* [My Evaluation of SvelteKit for Full-Stack Web App Development](https://cprimozic.net/blog/trying-out-sveltekit/)
-* [Tony Dinh’s Newsletter](https://newsletter.tonydinh.com/issues/i-make-3k-mo-from-a-browser-extension-december-2021-updates-966892)
-* [Neural Network From Scratch](https://sirupsen.com/napkin/neural-net)
-* [ROGÉRIO CHAVES](https://rchaves.app/pragmatic-pragmatic-programmer/)
-* [Leetcode has taught me that I'm a bad engineer | Hacker News](https://news.ycombinator.com/item?id=29804607)
-* [Real-life Rupees: How to Grow Green Potassium Ferrioxalate Crystals From Iron Rust](https://crystalverse.com/potassium-ferrioxalate-crystals/) [[fun]]
-* [the openwheel - a diy onewheel xr self balancing skateboard](https://www.bytesizedengineering.com/projects/openwheel)
-* [Show HN: I Launched a “Fun” Web App for Developers | Hacker News](https://news.ycombinator.com/item?id=29798077)
-* [Ask HN: Which software jobs involve time outdoors? | Hacker News](https://news.ycombinator.com/item?id=29806628)
-* [Insider guide to tech interviews](https://bartwronski.com/2022/01/04/insider-guide-to-tech-interviews/)
-* [NoStupidQuestions](https://old.reddit.com/r/NoStupidQuestions/comments/rxtl22/whatsapp_just_downloaded_12k_photos_of_other/)
-* [Ask HN: My boss doesn't think I'm doing good work, how to proceed? | Hacker News](https://news.ycombinator.com/item?id=29830770)
-* [This Keyboard Lets People Type So Fast It’s Banned From Typing Competitions](https://www.vice.com/en/article/3abavv/this-keyboard-lets-people-type-so-fast-its-banned-from-typing-competitions)
-* [✧ witchcraft.computer ✧](https://witchcraft.computer/)
-* [Ask HN: How do I deal with not being able to build products | Hacker News](https://news.ycombinator.com/item?id=29795558)
-* [(Saving...) Ask HN: How do you deal with the powerlessness feeling of coding? | Hacker News](https://news.ycombinator.com/item?id=29793673)
-* [How can introverts become comfortable in social situations | Hacker News](https://news.ycombinator.com/item?id=29794978)
-* [Tips for making writing more fun](https://davnicwil.com/tips-for-making-writing-more-fun/)
-* [Tell HN: My Microstartups make $500/day while I'm sleeping | Hacker News](https://news.ycombinator.com/item?id=29790964)
-* [Speaking in Tongues](https://coqui.ai/)
+47 links - Work 21 · Music 4 · Fun 13 · Life 9
 
-* [Building Generative Glitch Art Tools](https://adamfuhrer.com/building-generative-glitch-art-tools)
-* [Ask HN: How do you produce product/feature demo videos? | Hacker News](https://news.ycombinator.com/item?id=29706533)
-* [How to mentor software engineers](https://xdg.me/mentor-engineers/)
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
 
-### [[Jan]] | [[Feb]] | [[Mar]] | [[Apr]] | [[May]] | [[Jun]] | [[Jul]] | [[Aug]] | [[Sep]] | [[Oct]] | [[Nov]] | [[Dec]]
+<a name="work"></a>
+## Work - AI, code, business
 
-## Tools
-* [app to fight depression](https://wuju.app/#!/topics/intro)
-* [job is done](https://jobs-done.vercel.app/)
-* [deck](https://docs.google.com/presentation/d/1YtXKCcSfMPr3UzuMENaZnE_kWku4mRnFoiTQ5H9W1u0/view)
+* **B** [How I Discovered Thousands of Open Databases on AWS](https://infosecwriteups.com/how-i-discovered-thousands-of-open-databases-on-aws-764729aa7f32) - Security research documenting discovery and responsible disclosure of misconfigured Fortune-500 databases.  · [#security](Index-by-Tag#security) [#aws](Index-by-Tag#aws) [#infosec](Index-by-Tag#infosec)
+* **B** [nerd-dictation: Offline Speech-to-Text](https://github.com/ideasman42/nerd-dictation) - Privacy-focused offline speech recognition engine using VOSK; no cloud dependencies or internet required.  · [#speech-to-text](Index-by-Tag#speech-to-text) [#accessibility](Index-by-Tag#accessibility) [#open-source](Index-by-Tag#open-source)
+* **B** [The Pragmatic Pragmatic Programmer](https://rchaves.app/pragmatic-pragmatic-programmer/) - Philosophy of practical, results-oriented software engineering versus academic or theoretical approaches.  · [#software-engineering](Index-by-Tag#software-engineering) [#best-practices](Index-by-Tag#best-practices) [#career](Index-by-Tag#career)
+* **B** [My Evaluation of SvelteKit for Full-Stack Development](https://cprimozic.net/blog/trying-out-sveltekit/) - Technical assessment comparing SvelteKit's developer experience and suitability for full-stack apps.  · [#sveltekit](Index-by-Tag#sveltekit) [#web-framework](Index-by-Tag#web-framework) [#javascript](Index-by-Tag#javascript)
+* **B** [scoot: Keyboard-Driven macOS Cursor Control](https://github.com/mjrusso/scoot) - macOS utility enabling hands-free cursor control and interaction without touching trackpad or mouse.  · [#macos-tools](Index-by-Tag#macos-tools) [#productivity](Index-by-Tag#productivity) [#accessibility](Index-by-Tag#accessibility)
+* **B** [Insider Guide to Tech Interviews](https://bartwronski.com/2022/01/04/insider-guide-to-tech-interviews/) - Interview preparation strategies from experienced engineers covering common patterns and mindsets.  · [#interviews](Index-by-Tag#interviews) [#career](Index-by-Tag#career) [#preparation](Index-by-Tag#preparation)
+* **B** [How to Mentor Software Engineers](https://xdg.me/mentor-engineers/) - Framework for mentoring engineers at three levels: strategic goals, situational judgment, skills.  · [#mentoring](Index-by-Tag#mentoring) [#leadership](Index-by-Tag#leadership) [#career-dev](Index-by-Tag#career-dev)
+* **B** [Awesome Node-RED: Resources and Nodes](https://github.com/naimo84/awesome-nodered) - Curated collection of Node-RED nodes, resources, and integrations for flow-based IoT automation.  · [#node-red](Index-by-Tag#node-red) [#iot](Index-by-Tag#iot) [#automation](Index-by-Tag#automation)
+* **B** [uLisp: Lisp for Raspberry Pi and Microcontrollers](http://www.ulisp.com/show?3KN3) - Lisp programming language implementation for embedded boards with interactive REPL development.  · [#lisp](Index-by-Tag#lisp) [#microcontroller](Index-by-Tag#microcontroller) [#programming](Index-by-Tag#programming) · [M](For-Maciek)
+* **B** [Setup Menu Uses Text Editor Hack](https://hackaday.com/2022/01/20/setup-menu-uses-text-editor-hack/#more-516312) - Clever embedded systems trick controlling device setup menus via standard USB serial terminal.  · [#embedded](Index-by-Tag#embedded) [#usb](Index-by-Tag#usb) [#hardware-hacking](Index-by-Tag#hardware-hacking)
+* **B** [Tell HN: My Microstartups Make $500/Day While Sleeping](https://news.ycombinator.com/item?id=29790964) - Founder shares profit breakdown and growth strategy for building passive income microproducts.  · [#indie-business](Index-by-Tag#indie-business) [#revenue](Index-by-Tag#revenue) [#monetization](Index-by-Tag#monetization)
+* **B** [How to Optimize Your Workspace: Analyze How You Work](https://hackaday.com/2022/01/24/how-to-optimize-your-workspace-analyze-how-you-work/) - Practical guidance on designing efficient home workspace layout for multitasking and focus.  · [#productivity](Index-by-Tag#productivity) [#ergonomics](Index-by-Tag#ergonomics) [#workspace](Index-by-Tag#workspace)
+* **B** [Neural Network From Scratch](https://sirupsen.com/napkin/neural-net) - Interactive mental model for understanding neural network fundamentals using napkin math.  · [#neural-networks](Index-by-Tag#neural-networks) [#ml-basics](Index-by-Tag#ml-basics) [#ai](Index-by-Tag#ai)
+* **B** [Nova: Native Mac Code Editor](https://nova.app/) - Modern macOS code editor from Panic with language server support and native performance.  · [#code-editor](Index-by-Tag#code-editor) [#macos](Index-by-Tag#macos) [#dev-tools](Index-by-Tag#dev-tools)
+* **C** [AI Poop Detector](https://www.youtube.com/watch?v=uWZu3rnj-kQ&t=2s) - Novelty AI project applying machine learning detection to identify animal waste—humorous application.  · [#ai](Index-by-Tag#ai) [#novelty](Index-by-Tag#novelty) [#computer-vision](Index-by-Tag#computer-vision) · [M](For-Maciek)
+* **C** [Solving Problems by Mapping to Known Solutions](https://news.ycombinator.com/item?id=29965282) - Problem-solving strategy of reducing unfamiliar challenges to domains you already understand deeply.  · [#problem-solving](Index-by-Tag#problem-solving) [#strategy](Index-by-Tag#strategy) [#meta](Index-by-Tag#meta)
+* **C** [Leetcode Has Taught Me I'm a Bad Engineer](https://news.ycombinator.com/item?id=29804607) - Critique questioning whether competitive programming preparation predicts real engineering ability.  · [#interviews](Index-by-Tag#interviews) [#career](Index-by-Tag#career) [#education](Index-by-Tag#education)
+* **C** [Ask HN: How Do You Produce Product Demo Videos](https://news.ycombinator.com/item?id=29706533) - Crowdsourced advice for producing effective short-form product demo and feature showcase videos.  · [#video-production](Index-by-Tag#video-production) [#content-creation](Index-by-Tag#content-creation) [#marketing](Index-by-Tag#marketing)
+* **C** [Tony Dinh's Newsletter](https://newsletter.tonydinh.com/issues/i-make-3k-mo-from-a-browser-extension-december-2021-updates-966892) - Monthly indie hacking case studies and business strategies from serial microproduct founder.  · [#indie-business](Index-by-Tag#indie-business) [#revenue](Index-by-Tag#revenue) [#entrepreneurship](Index-by-Tag#entrepreneurship)
+* **C** [Show HN: I Launched a Fun Web App for Developers](https://news.ycombinator.com/item?id=29798077) - Indie web app launch discussion capturing community reaction and feedback on product.  · [#indie-projects](Index-by-Tag#indie-projects) [#web-dev](Index-by-Tag#web-dev) [#startup](Index-by-Tag#startup)
+* **D** [Coqui.ai Text-to-Speech Platform](https://coqui.ai/) - (unverified - page not reachable)  · [#text-to-speech](Index-by-Tag#text-to-speech) [#ai-tools](Index-by-Tag#ai-tools) · [archived](https://web.archive.org/web/20260622014312/https://coqui.ai/)
 
-* [grid goal](https://www.gridgoal.com/) | [I built a web app inspired by the 4 Disciplines of Execution for goal completion (gridgoal.com)](https://news.ycombinator.com/item?id=29621492)
-* [ADHD accomodation guide](https://adhdatwork.add.org/adhd-accommodation-guide/)
-* [#5: Review: Understanding and Supporting ADHD Colleagues in the Workplace](https://www.linkedin.com/pulse/5-review-understanding-supporting-adhd-colleagues-workplace-chung/)
+<a name="music"></a>
+## Music - synths, MIDI, audio
 
-* [Z Type typing game](https://zty.pe/)
-* [Irish coast sounds](https://mynoise.net/NoiseMachines/windSeaRainNoiseGenerator.php)
-* [lo-fi cafe](https://lofi.co/)
+* **A** [Music Reactive LED Matrix](https://aradaelli.com/blog/music-reactive-led-matrix/) - LED matrix installation responding to music in real-time with synchronized light animations and patterns.  · [#music-tech](Index-by-Tag#music-tech) [#led](Index-by-Tag#led) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **A** [Jetson Nano Convolution Reverb](https://hackaday.io/project/183681-jetson-nano-convolution-reverb) - Real-time audio convolution reverb effect module using NVIDIA Jetson Nano GPU with CUDA optimization.  · [#audio-dsp](Index-by-Tag#audio-dsp) [#jetson](Index-by-Tag#jetson) [#effects](Index-by-Tag#effects) · [M](For-Maciek)
+* **A** [Giving Vintage Synths New Life: Potentiometer Cleaning](https://hackaday.com/2022/01/19/giving-vintage-synths-new-life-in-a-potentiometer-cleaning-showdown/) - Maintenance guide for restoring sticky potentiometers and controls in classic synthesizers.  · [#synth](Index-by-Tag#synth) [#maintenance](Index-by-Tag#maintenance) [#restoration](Index-by-Tag#restoration) · [M](For-Maciek)
+* **B** [IUMA Archive: Internet Underground Music Archive](https://archive.org/details/iuma-archive) - Digital library preserving rare and independent music recordings from the early internet era.  · [#music](Index-by-Tag#music) [#archive](Index-by-Tag#archive) [#history](Index-by-Tag#history) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **A** [WLED LED Control Firmware](https://github.com/Aircoookie/WLED) - Firmware for controlling addressable RGB LED strips via WiFi using ESP32/ESP8266 microcontroller.  · [#led-control](Index-by-Tag#led-control) [#embedded-systems](Index-by-Tag#embedded-systems) [#music-tech](Index-by-Tag#music-tech) · [M](For-Maciek)
+* **B** [PRISM: Polygon Laser Scanning System](https://hackaday.io/project/21933-prism-laser-scanner) - Open-hardware high-speed laser direct imaging system for PCB photolithography and resin 3D printing.  · [#laser](Index-by-Tag#laser) [#pcb](Index-by-Tag#pcb) [#3d-printing](Index-by-Tag#3d-printing) · [M](For-Maciek)
+* **B** [The Openwheel: DIY Self-Balancing Skateboard](https://www.bytesizedengineering.com/projects/openwheel) - Complete illustrated build guide for DIY Onewheel using readily available electrical components.  · [#diy-robotics](Index-by-Tag#diy-robotics) [#electronics](Index-by-Tag#electronics) [#maker](Index-by-Tag#maker) · [M](For-Maciek)
+* **B** [Building Generative Glitch Art Tools](https://adamfuhrer.com/building-generative-glitch-art-tools) - Tutorial on creating algorithmic glitch art using generative techniques and image manipulation.  · [#generative-art](Index-by-Tag#generative-art) [#creative-coding](Index-by-Tag#creative-coding) [#art](Index-by-Tag#art) · [M](For-Maciek)
+* **B** [The Ur-Quan Masters: Open Source Star Control 2](http://sc2.sourceforge.net/) - Fan-maintained open-source port of classic Star Control 2 3DO game with modern compatibility.  · [#retro-gaming](Index-by-Tag#retro-gaming) [#open-source](Index-by-Tag#open-source) [#scifi](Index-by-Tag#scifi) · [M](For-Maciek)
+* **B** [ROCK5 Model B RK3588 Single Board Computer](https://www.cnx-software.com/2022/01/09/rock5-model-b-rk3588-single-board-computer/) - ARM single-board computer with RK3588 processor for under $80; ideal for robotics projects.  · [#sbc](Index-by-Tag#sbc) [#embedded-hardware](Index-by-Tag#embedded-hardware) [#maker](Index-by-Tag#maker) · [M](For-Maciek)
+* **B** [Tiny Homemade Injection Molder](https://hackaday.com/2022/01/24/tiny-homemade-injection-molder/) - DIY plastic injection molding machine for small-scale manufacturing and prototyping.  · [#manufacturing](Index-by-Tag#manufacturing) [#diy](Index-by-Tag#diy) [#plastic](Index-by-Tag#plastic) · [M](For-Maciek)
+* **C** [Bladecoder Adventure Engine](https://github.com/bladecoder/bladecoder-adventure-engine) - Open-source game engine for building and playing retro point-and-click adventure games cross-platform.  · [#game-engine](Index-by-Tag#game-engine) [#creative-tools](Index-by-Tag#creative-tools) [#retro](Index-by-Tag#retro) · [M](For-Maciek)
+* **C** [Printing in Silicone: 3D Printing Technique](https://hackaday.com/2022/01/22/printing-in-silicone/#more-516668) - Exploration of 3D printing directly into silicone materials and custom casting techniques.  · [#3d-printing](Index-by-Tag#3d-printing) [#materials](Index-by-Tag#materials) [#diy](Index-by-Tag#diy) · [M](For-Maciek)
+* **C** [How to Grow Potassium Ferrioxalate Crystals](https://crystalverse.com/potassium-ferrioxalate-crystals/) - Step-by-step guide for growing striking green crystals at home with simple, safe methods.  · [#chemistry](Index-by-Tag#chemistry) [#diy-project](Index-by-Tag#diy-project) [#science](Index-by-Tag#science) · [M](For-Maciek)
+* **C** [This Keyboard Lets People Type So Fast It's Banned From Competitions](https://www.vice.com/en/article/3abavv/this-keyboard-lets-people-type-so-fast-its-banned-from-typing-competitions) - Article on ultra-fast gaming keyboard so competitive it was banned from competitions.  · [#gaming-peripherals](Index-by-Tag#gaming-peripherals) [#keyboard-tech](Index-by-Tag#keyboard-tech) [#hardware](Index-by-Tag#hardware) · [M](For-Maciek)
+* **D** [multiplanetary.website](https://www.multiplanetary.website/rocketscience) - (unverified - page not reachable)  · [#unknown](Index-by-Tag#unknown)
+* **D** [witchcraft.computer](https://witchcraft.computer/) - (unverified - page not reachable)  · [#unknown](Index-by-Tag#unknown)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **B** [Burnout, Self-Care and Being Productive](https://openpunk.com/journal/burnout/) - Developer strategies for recognizing burnout, implementing self-care, maintaining long-term productivity.  · [#burnout](Index-by-Tag#burnout) [#self-care](Index-by-Tag#self-care) [#mental-health](Index-by-Tag#mental-health)
+* **C** [2024 Nutrition and Fitness Review](https://learnaifromscratch.github.io/getinshape.html) - Comprehensive nutrition and fitness reference covering energy balance, diet models, exercise science.  · [#fitness](Index-by-Tag#fitness) [#nutrition](Index-by-Tag#nutrition) [#health](Index-by-Tag#health)
+* **C** [Portable Pizza Oven Over 900°F](https://hackaday.com/2022/01/24/portable-pizza-oven-has-temperature-level-over-900/) - DIY mobile pizza oven build reaching authentic wood-fired temperatures with portable engineering.  · [#cooking](Index-by-Tag#cooking) [#diy](Index-by-Tag#diy) [#hardware](Index-by-Tag#hardware)
+* **C** [Ask HN: How Do You Deal With the Powerlessness of Coding](https://news.ycombinator.com/item?id=29793673) - Developer mental health discussion on maintaining agency, impact, and motivation in programming.  · [#career](Index-by-Tag#career) [#mental-health](Index-by-Tag#mental-health) [#motivation](Index-by-Tag#motivation)
+* **C** [Harvard Ceramics Program Recreates Art Museum Pieces](https://news.harvard.edu/gazette/story/2021/09/harvard-ceramics-program-recreates-art-museums-pieces/) - Digital art collaboration recreating historic ceramics from museum collections via Zoom pottery.  · [#art](Index-by-Tag#art) [#ceramics](Index-by-Tag#ceramics) [#museums](Index-by-Tag#museums)
+* **C** [Ask HN: How Do I Deal With Not Being Able to Build Products](https://news.ycombinator.com/item?id=29795558) - Discussion on overcoming psychological barriers to shipping; perfectionism, fear, momentum.  · [#productivity](Index-by-Tag#productivity) [#motivation](Index-by-Tag#motivation) [#psychology](Index-by-Tag#psychology)
+* **C** [Ask HN: My Boss Doesn't Think I'm Doing Good Work](https://news.ycombinator.com/item?id=29830770) - Workplace advice for addressing performance concerns from managers; communication strategy.  · [#career](Index-by-Tag#career) [#workplace](Index-by-Tag#workplace) [#communication](Index-by-Tag#communication)
+* **C** [How Can Introverts Become Comfortable in Social Situations](https://news.ycombinator.com/item?id=29794978) - Introvert strategies for building social confidence and comfort in professional networking.  · [#social-skills](Index-by-Tag#social-skills) [#introversion](Index-by-Tag#introversion) [#personal-dev](Index-by-Tag#personal-dev)
+* **D** [Ask HN: Which Software Jobs Involve Time Outdoors](https://news.ycombinator.com/item?id=29806628) - Discussion exploring tech roles with outdoor elements; remote work, field work, travel.  · [#career](Index-by-Tag#career) [#work-life-balance](Index-by-Tag#work-life-balance) [#lifestyle](Index-by-Tag#lifestyle)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2022**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)
